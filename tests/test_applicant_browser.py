@@ -9,7 +9,7 @@ playwright = pytest.importorskip("playwright.sync_api")
 from playwright.sync_api import sync_playwright
 
 from scout_engine.applications.browser import (
-    AssistedHandoffRequired, GreenhouseAdapter, open_form, validate_navigation_url,
+    AshbyAdapter, AssistedHandoffRequired, GreenhouseAdapter, LeverAdapter, open_form, validate_navigation_url,
 )
 
 
@@ -101,4 +101,35 @@ def test_site_policy_blocks_hosts_even_when_allowlisted(browser, tmp_path):
     page = browser.new_page()
     with pytest.raises(PermissionError, match="site policy blocks"):
         open_form(page, "https://boards.greenhouse.io/example", allowed_hosts={"greenhouse.io"}, site_policy_path=policy)
+    page.close()
+
+
+@pytest.mark.parametrize("adapter,markup,answers", [
+    (LeverAdapter(), "<form><label>Email</label><input name='email' type='email' required></form>", {"email": "a@example.com"}),
+    (AshbyAdapter(), "<form><label for='school'>University</label><input id='school' required></form>", {"school": "IIIT Manipur"}),
+])
+def test_lever_and_ashby_patterns_fill_deterministically(browser, tmp_path, adapter, markup, answers):
+    page = browser.new_page()
+    page.set_content(markup)
+    result = adapter.prepare(page, answers=answers, resume_path=str(tmp_path / "resume.pdf"))
+    assert result.validated is True
+    assert result.submitted is False
+    page.close()
+
+
+def test_client_side_multi_step_form_fills_both_steps_without_submit(browser, tmp_path):
+    resume = tmp_path / "resume.pdf"
+    resume.write_bytes(b"%PDF-fixture")
+    page = browser.new_page()
+    page.set_content("""<form>
+      <section id='one'><label for='first'>First name</label><input id='first' required>
+        <button type='button' data-next-step id='next'>Next</button></section>
+      <section id='two' hidden><label for='email'>Email</label><input id='email' type='email' required>
+        <input id='resume' type='file' required></section></form>
+      <script>document.querySelector('#next').addEventListener('click',()=>{document.querySelector('#one').hidden=true;document.querySelector('#two').hidden=false})</script>""")
+    result = GreenhouseAdapter().prepare(page, answers={"first_name": "Test", "email": "test@example.com"}, resume_path=str(resume))
+    assert result.validated is True
+    assert result.fields_filled == 3
+    assert result.resume_uploaded is True
+    assert page.locator("#next").count() == 1
     page.close()

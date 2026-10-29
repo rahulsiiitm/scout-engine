@@ -55,6 +55,9 @@ def open_form(page, url: str, *, allowed_hosts: set[str], fixture_mode: bool = F
 
     def guard(route, request):
         try:
+            if request.method not in {"GET", "HEAD"}:
+                route.abort("blockedbyclient")
+                return
             if request.is_navigation_request():
                 validate_navigation_url(request.url, allowed_hosts, fixture_mode=fixture_mode)
             else:
@@ -72,6 +75,7 @@ def open_form(page, url: str, *, allowed_hosts: set[str], fixture_mode: bool = F
 
 
 FIELD_ALIASES = {
+    "name": {"full name", "name"},
     "first_name": {"first name", "first_name", "firstname"},
     "last_name": {"last name", "last_name", "lastname"},
     "email": {"email", "email address"},
@@ -101,52 +105,79 @@ class FillResult:
     submitted: bool = False
 
 
-class GreenhouseAdapter:
-    """Deterministic fixture-first Greenhouse mapper. It intentionally has no submit action."""
+class ATSFormAdapter:
+    """Deterministic fixture-first form mapper. It has no final-submit action."""
+    provider = "ATS"
 
     def prepare(self, page, *, answers: dict[str, str], resume_path: str,
                 mode: str = "DRY_RUN") -> FillResult:
         if mode != "DRY_RUN":
-            raise PermissionError("Greenhouse fixture adapter only permits DRY_RUN")
-        url = page.url
-        if page.locator("iframe[src*='captcha'], [class*='captcha'], [id*='captcha']").count():
-            raise AssistedHandoffRequired("captcha", url, "CAPTCHA detected; manual completion required", resume_path=resume_path, answers=answers)
-        if page.locator("input[type=password]").count() or "sign in" in (page.title() or "").lower():
-            raise AssistedHandoffRequired("login_required", url, "login or authentication required", resume_path=resume_path, answers=answers)
+            raise PermissionError(f"{self.provider} adapter only permits DRY_RUN")
         fields_filled = 0
         uploaded = False
-        for control in page.locator("input, textarea, select").all():
-            if not control.is_visible():
-                continue
-            input_type = (control.get_attribute("type") or "text").lower()
-            required = bool(control.evaluate("el => el.required"))
-            if input_type in {"hidden", "submit", "button", "reset", "checkbox", "radio"}:
-                if required and input_type in {"checkbox", "radio"}:
-                    raise AssistedHandoffRequired("unsupported_required_control", url, "required checkbox/radio needs review", resume_path=resume_path, answers=answers)
-                continue
-            if input_type == "file":
-                control.set_input_files(resume_path)
-                uploaded = True
+        for step in range(10):
+            url = page.url
+            if page.locator("iframe[src*='captcha'], [class*='captcha'], [id*='captcha']").count():
+                raise AssistedHandoffRequired("captcha", url, "CAPTCHA detected; manual completion required", resume_path=resume_path, answers=answers)
+            if page.locator("input[type=password]").count() or "sign in" in (page.title() or "").lower():
+                raise AssistedHandoffRequired("login_required", url, "login or authentication required", resume_path=resume_path, answers=answers)
+            for control in page.locator("input, textarea, select").all():
+                if not control.is_visible():
+                    continue
+                input_type = (control.get_attribute("type") or "text").lower()
+                required = bool(control.evaluate("el => el.required"))
+                if input_type in {"hidden", "submit", "button", "reset", "checkbox", "radio"}:
+                    if required and input_type in {"checkbox", "radio"}:
+                        raise AssistedHandoffRequired("unsupported_required_control", url, "required checkbox/radio needs review", resume_path=resume_path, answers=answers)
+                    continue
+                if input_type == "file":
+                    if not uploaded:
+                        control.set_input_files(resume_path)
+                        uploaded = True
+                        fields_filled += 1
+                    continue
+                label = control.evaluate("el => el.labels?.[0]?.innerText || ''")
+                label = label or control.get_attribute("aria-label") or control.get_attribute("name") or control.get_attribute("placeholder") or ""
+                key = _field_key(label)
+                if not key:
+                    if required:
+                        raise AssistedHandoffRequired("unknown_required_field", url, f"unrecognized required field: {label or '<unlabeled>'}", resume_path=resume_path, answers=answers)
+                    continue
+                if key not in answers:
+                    if required:
+                        raise AssistedHandoffRequired("missing_verified_answer", url, f"no verified answer for {key}", resume_path=resume_path, answers=answers)
+                    continue
+                control.fill(answers[key])
                 fields_filled += 1
+            invalid = [control for control in page.locator("input, textarea, select").all()
+                       if control.is_visible() and control.evaluate("el => el.required && !el.checkValidity()")]
+            if invalid:
+                raise AssistedHandoffRequired("form_validation_failed", url, "visible required fields are incomplete or invalid", resume_path=resume_path, answers=answers)
+            next_button = page.locator("button[data-next-step]").first
+            if next_button.count() and next_button.is_visible() and next_button.get_attribute("type") == "button":
+                before = page.url
+                next_button.click()
+                page.wait_for_timeout(25)
+                if page.url != before:
+                    raise AssistedHandoffRequired("unexpected_navigation", page.url, "multi-step form changed URL; manual review required", resume_path=resume_path, answers=answers)
                 continue
-            label = ""
-            label = control.evaluate("el => el.labels?.[0]?.innerText || ''")
-            label = label or control.get_attribute("aria-label") or control.get_attribute("name") or control.get_attribute("placeholder") or ""
-            key = _field_key(label)
-            if not key:
-                if required:
-                    raise AssistedHandoffRequired("unknown_required_field", url, f"unrecognized required field: {label or '<unlabeled>'}",
-                                                  resume_path=resume_path, answers=answers)
-                continue
-            if key not in answers:
-                if required:
-                    raise AssistedHandoffRequired("missing_verified_answer", url, f"no verified answer for {key}",
-                                                  resume_path=resume_path, answers=answers)
-                continue
-            control.fill(answers[key])
-            fields_filled += 1
-        form = page.locator("form").first
-        if not form.count() or not form.evaluate("form => form.checkValidity()"):
-            raise AssistedHandoffRequired("form_validation_failed", url, "required fields are incomplete or invalid", resume_path=resume_path, answers=answers)
+            form = page.locator("form").first
+            if not form.count() or not form.evaluate("form => form.checkValidity()"):
+                raise AssistedHandoffRequired("form_validation_failed", url, "required fields are incomplete or invalid", resume_path=resume_path, answers=answers)
+            break
+        else:
+            raise AssistedHandoffRequired("step_limit_exceeded", page.url, "form exceeded ten steps", resume_path=resume_path, answers=answers)
         return FillResult(validated=True, fields_filled=fields_filled, resume_uploaded=uploaded)
+
+
+class GreenhouseAdapter(ATSFormAdapter):
+    provider = "Greenhouse"
+
+
+class LeverAdapter(ATSFormAdapter):
+    provider = "Lever"
+
+
+class AshbyAdapter(ATSFormAdapter):
+    provider = "Ashby"
 
