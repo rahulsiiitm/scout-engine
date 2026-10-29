@@ -7,6 +7,7 @@
 - V4 intake requires current V3 schema v3, complete required fields, verified-open status and a fresh `last_verified_utc`. Doctor currently finds no usable record because the checked-in ledger is not freshly verified.
 - SQLite WAL is the initial repository implementation; the repository boundary must keep the state machine independent from SQLite. Browser work uses Playwright Chromium; supported adapters are Greenhouse, Lever and Ashby in that order.
 - Default run mode is DRY_RUN. Unknown hosts are blocked. No host is set to `auto_allowed`; platform terms review and user authorization remain prerequisites.
+- Gmail is an optional Google API integration with only `gmail.readonly` and `gmail.compose` scopes; it fetches metadata and snippets, never full message bodies, and has no send method.
 - Private candidate data, evidence, screenshots, OAuth credentials and application history must never enter the public repository. Logs and evidence must be redacted.
 
 ## V3 contract

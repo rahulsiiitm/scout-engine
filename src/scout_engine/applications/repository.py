@@ -42,6 +42,15 @@ ALTER TABLE attempts ADD COLUMN completed_at TEXT;
 """), (3, """
 CREATE TABLE adapter_health(source TEXT PRIMARY KEY, consecutive_failures INTEGER NOT NULL DEFAULT 0,
   paused INTEGER NOT NULL DEFAULT 0, updated_at TEXT NOT NULL);
+"""), (4, """
+ALTER TABLE messages ADD COLUMN job_id INTEGER REFERENCES jobs(id);
+"""), (5, """
+ALTER TABLE exceptions RENAME TO exceptions_old;
+CREATE TABLE exceptions(id INTEGER PRIMARY KEY, job_id INTEGER REFERENCES jobs(id), code TEXT NOT NULL,
+  detail TEXT NOT NULL, resolved INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL);
+INSERT INTO exceptions(id,job_id,code,detail,resolved,created_at)
+  SELECT id,job_id,code,detail,resolved,created_at FROM exceptions_old;
+DROP TABLE exceptions_old;
 """)]
 
 
@@ -221,6 +230,32 @@ class ApplicantRepository:
         with self.conn:
             self.conn.execute("INSERT INTO evidence(attempt_id,kind,path,created_at) VALUES(?,?,?,?)",
                               (attempt_id, kind, path, _now()))
+
+    def save_message(self, message_id: str, thread_id: str | None, classification: str,
+                     sender_domain: str, snippet: str, job_id: int | None = None) -> bool:
+        with self.conn:
+            cursor = self.conn.execute("INSERT OR IGNORE INTO messages(message_id,thread_id,classification,sender_domain,snippet,created_at,job_id) VALUES(?,?,?,?,?,?,?)",
+                                       (message_id, thread_id, classification, sender_domain, snippet, _now(), job_id))
+        return cursor.rowcount == 1
+
+    def confirm_pending_attempt(self, job_id: int, message_id: str) -> bool:
+        with self.conn:
+            row = self.conn.execute("SELECT attempt_id FROM attempts WHERE job_id=? AND state='PENDING_VERIFICATION' ORDER BY created_at DESC LIMIT 1", (job_id,)).fetchone()
+            job = self.conn.execute("SELECT state FROM jobs WHERE id=?", (job_id,)).fetchone()
+            if not row or not job or job["state"] != "PENDING_VERIFICATION":
+                return False
+            now = _now()
+            self.conn.execute("UPDATE attempts SET state='CONFIRMED',confirmation_level='L2',completed_at=? WHERE attempt_id=?", (now, row["attempt_id"]))
+            self.conn.execute("UPDATE jobs SET state='CONFIRMED',updated_at=? WHERE id=?", (now, job_id))
+            self.conn.execute("INSERT INTO events(job_id,attempt_id,from_state,to_state,detail_json,created_at) VALUES(?,?,?,?,?,?)",
+                              (job_id, row["attempt_id"], "PENDING_VERIFICATION", "CONFIRMED", json.dumps({"confirmation_level": "L2", "message_id": message_id}), now))
+            self.conn.execute("INSERT INTO evidence(attempt_id,kind,path,created_at) VALUES(?,?,?,?)", (row["attempt_id"], "L2", message_id, now))
+            return True
+
+    def add_exception(self, job_id: int | None, code: str, detail: str) -> None:
+        with self.conn:
+            self.conn.execute("INSERT INTO exceptions(job_id,code,detail,created_at) VALUES(?,?,?,?)",
+                              (job_id, code, detail, _now()))
 
     def close(self):
         self.conn.close()

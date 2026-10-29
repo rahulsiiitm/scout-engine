@@ -13,6 +13,27 @@ class SignalKind(StrEnum):
     INTERVIEW = "interview"
     REJECTION = "rejection"
     OFFER = "offer"
+    DELIVERY_FAILURE = "delivery_failure"
+    RECRUITER_FOLLOW_UP = "recruiter_follow_up"
+
+
+EMAIL_CLASSIFICATION_PATTERNS: list[tuple[SignalKind, tuple[str, ...]]] = [
+    (SignalKind.OFFER, ("offer of employment", "pleased to offer", "offer letter")),
+    (SignalKind.REJECTION, ("will not be moving forward", "decided not to proceed", "not moving forward with your application")),
+    (SignalKind.INTERVIEW, ("schedule an interview", "interview availability", "interview invitation", "invite you to interview")),
+    (SignalKind.DELIVERY_FAILURE, ("delivery status notification", "undelivered mail", "mail delivery subsystem", "address not found")),
+    (SignalKind.ASSESSMENT, ("online assessment", "coding assessment", "take-home assignment", "take home assignment")),
+    (SignalKind.APPLICATION_CONFIRMATION, ("thank you for applying", "application received", "received your application")),
+    (SignalKind.RECRUITER_FOLLOW_UP, ("following up on your application", "next steps", "checking in about your application")),
+]
+
+
+def classify_email(subject: str, snippet: str) -> SignalKind | None:
+    text = re.sub(r"\s+", " ", f"{subject} {snippet}").lower()
+    for kind, patterns in EMAIL_CLASSIFICATION_PATTERNS:
+        if any(pattern in text for pattern in patterns):
+            return kind
+    return None
 
 
 @dataclass(frozen=True, slots=True)

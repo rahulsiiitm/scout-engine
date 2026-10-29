@@ -21,6 +21,10 @@ dependencies = [
 browser = [
   "playwright>=1.50,<2",
 ]
+gmail = [
+  "google-api-python-client>=2.150,<3",
+  "google-auth-oauthlib>=1.2,<2",
+]
 dev = [
   "pytest>=8.0",
 ]

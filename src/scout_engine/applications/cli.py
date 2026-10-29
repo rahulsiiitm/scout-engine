@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 import typer
+import yaml
 
 from .doctor import inspect_v3_ledger
 from .intake import ingest_v3
@@ -13,6 +14,7 @@ from .repository import ApplicantRepository
 from .answers import check_claims, resolve_answer
 from .profile import ApprovedTemplate, EncryptedProfileStore, extract_resume_draft, verify_fact, _fernet
 from .reconcile import export_confirmed
+from .gmail_sync import create_gmail_client, sync_messages
 
 app = typer.Typer(no_args_is_help=True, help="Scout Engine V4 application workflow")
 profile_app = typer.Typer(no_args_is_help=True)
@@ -104,6 +106,22 @@ def reconcile(output: Path | None = typer.Option(None, "--output")):
     repo = ApplicantRepository(_db())
     typer.echo(json.dumps(export_confirmed(repo, output), sort_keys=True))
     repo.close()
+
+
+@app.command("inbox-sync")
+def inbox_sync():
+    """Read application-labeled Gmail metadata/snippets; never send mail."""
+    repo = ApplicantRepository(_db())
+    try:
+        client = create_gmail_client()
+        config = yaml.safe_load(Path("config/gmail.yaml").read_text(encoding="utf-8"))
+        messages = client.fetch(config["search_query"], int(config.get("max_results_per_sync", 100)))
+        typer.echo(json.dumps(sync_messages(repo, messages), sort_keys=True))
+    except RuntimeError as exc:
+        typer.echo(json.dumps({"ok": False, "error": str(exc)}, sort_keys=True))
+        raise typer.Exit(2) from exc
+    finally:
+        repo.close()
 
 
 @profile_app.command("init")
