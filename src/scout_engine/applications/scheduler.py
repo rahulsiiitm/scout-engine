@@ -13,6 +13,7 @@ import yaml
 from .intake import ingest_v3
 from .gmail_sync import create_gmail_client, sync_messages
 from .reporting import write_daily_report
+from .apply_now import write_digest
 from .repository import ApplicantRepository
 
 IST = ZoneInfo("Asia/Kolkata")
@@ -27,6 +28,11 @@ def due_tasks(now: datetime, schedule: dict, done: set[str]) -> list[str]:
     day = local.date().isoformat()
     if local.time() >= start and f"ingest:{day}" not in done:
         tasks.append("ingest")
+    digest_time = schedule.get("apply_now_time")
+    if digest_time:
+        digest_due = datetime.strptime(digest_time, "%H:%M").time()
+        if local.time() >= max(digest_due, start) and f"apply_now:{day}" not in done:
+            tasks.append("apply_now")
     gmail_time = schedule.get("gmail_sync_time")
     if schedule.get("gmail_sync_enabled", False) and gmail_time:
         gmail_due = datetime.strptime(gmail_time, "%H:%M").time()
@@ -56,6 +62,9 @@ def run_worker(database: str | Path, ledger: str | Path, schedule_path: str | Pa
                 if task == "ingest":
                     result = ingest_v3(ledger, db_path=database)
                     _log(task, "completed", counts=result)
+                elif task == "apply_now":
+                    result = write_digest(repo, limit=int(config.get("apply_now_limit", 10)))
+                    _log(task, "completed", pending=result["pending_total"], urgent=result["urgent_total"])
                 elif task == "report":
                     result = write_daily_report(repo)
                     _log(task, "completed", confirmed=result["confirmed"])

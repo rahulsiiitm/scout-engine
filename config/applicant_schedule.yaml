@@ -3,6 +3,9 @@ timezone: Asia/Kolkata
 v3_discovery_time: "07:37"
 application_delay_minutes: 30
 report_time: "20:00"
+# Daily list of jobs still waiting for you to apply; runs after ingest.
+apply_now_time: "08:30"
+apply_now_limit: 10
 gmail_sync_enabled: false
 gmail_sync_time: "19:30"
 # Enable only after interactive OAuth has saved an encrypted token in private data.

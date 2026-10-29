@@ -17,6 +17,7 @@ from .profile import ApprovedTemplate, EncryptedProfileStore, extract_resume_dra
 from .reconcile import export_confirmed
 from .gmail_sync import create_gmail_client, sync_messages
 from .reporting import write_daily_report
+from .apply_now import mark as mark_job, parse_until, write_digest
 from .backup import backup_database, restore_database
 from .health import inspect_health
 from .scheduler import run_worker
@@ -101,6 +102,34 @@ def report():
         typer.echo(json.dumps(write_daily_report(repo), sort_keys=True))
     finally:
         repo.close()
+
+
+@app.command("apply-now")
+def apply_now(limit: int = typer.Option(10, min=1)):
+    """Write and print today's ranked list of jobs still waiting for you to apply."""
+    repo = ApplicantRepository(_db())
+    try:
+        result = write_digest(repo, limit=limit)
+        typer.echo(Path(result["markdown_path"]).read_text(encoding="utf-8"))
+        typer.echo(json.dumps(result, sort_keys=True))
+    finally:
+        repo.close()
+
+
+@app.command()
+def mark(opportunity_id: str, action: str = typer.Argument(..., help="applied, skipped or snoozed"),
+         until: str | None = typer.Option(None, help="Snooze until YYYY-MM-DD or e.g. 3d"),
+         note: str = typer.Option("")):
+    """Record that you applied to, skipped or snoozed a job so reminders stop."""
+    repo = ApplicantRepository(_db())
+    try:
+        result = mark_job(repo, opportunity_id, action, until=parse_until(until) if until else None, note=note)
+    except (KeyError, ValueError) as exc:
+        typer.echo(json.dumps({"ok": False, "error": str(exc)}, sort_keys=True))
+        raise typer.Exit(2) from exc
+    finally:
+        repo.close()
+    typer.echo(json.dumps({"ok": True} | result, sort_keys=True))
 
 
 @app.command()
