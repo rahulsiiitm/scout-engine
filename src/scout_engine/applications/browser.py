@@ -63,8 +63,7 @@ def open_form(page, url: str, *, allowed_hosts: set[str], fixture_mode: bool = F
             if request.is_navigation_request():
                 validate_navigation_url(request.url, allowed_hosts, fixture_mode=fixture_mode)
             else:
-                validate_navigation_url(request.url, allowed_hosts | {urlparse(request.url).hostname or ""},
-                                        fixture_mode=fixture_mode)
+                validate_navigation_url(request.url, allowed_hosts, fixture_mode=fixture_mode)
         except ValueError:
             route.abort()
         else:

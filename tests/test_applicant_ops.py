@@ -6,6 +6,7 @@ from scout_engine.applications.backup import backup_database, restore_database
 from scout_engine.applications.reporting import build_daily_report, render_markdown
 from scout_engine.applications.repository import ApplicantRepository
 from scout_engine.applications.scheduler import due_tasks
+from scout_engine.applications import scheduler
 
 def test_report_counts_match_database(tmp_path):
     repo = ApplicantRepository(tmp_path / "app.sqlite3")
@@ -24,6 +25,23 @@ def test_schedule_applies_ist_delay_and_once_per_task():
     assert due_tasks(after, schedule, set()) == ["ingest"]
     assert due_tasks(after, schedule, {"ingest:2026-10-29"}) == []
     assert due_tasks(datetime(2026, 10, 29, 20, 0, tzinfo=ZoneInfo("Asia/Kolkata")), schedule, {"ingest:2026-10-29"}) == ["report"]
+
+def test_worker_persists_run_markers_across_restarts(tmp_path, monkeypatch):
+    monkeypatch.setenv("APPLICANT_DATA_DIR", str(tmp_path / "private"))
+    monkeypatch.setattr(scheduler.time, "sleep", lambda _: None)
+    ledger = tmp_path / "opportunities.json"
+    ledger.write_text('{"version":3,"opportunities":[]}', encoding="utf-8")
+    schedule = tmp_path / "schedule.yaml"
+    schedule.write_text("version: 1\ntimezone: Asia/Kolkata\nv3_discovery_time: '00:00'\napplication_delay_minutes: 0\nreport_time: '00:00'\n", encoding="utf-8")
+    db = tmp_path / "private" / "app.sqlite3"
+    for _ in range(2):
+        checks = {"count": 0}
+        def stop():
+            checks["count"] += 1
+            return checks["count"] > 1
+        scheduler.run_worker(db, ledger, schedule, poll_seconds=1, stop_requested=stop)
+    markers = (tmp_path / "private" / "scheduler-runs.json").read_text(encoding="utf-8")
+    assert '"ingest:' in markers and '"report:' in markers
 
 def test_encrypted_backup_restore_and_wrong_key(tmp_path, monkeypatch):
     monkeypatch.setenv("SCOUT_APPLICANT_ENCRYPTION_KEY", Fernet.generate_key().decode())

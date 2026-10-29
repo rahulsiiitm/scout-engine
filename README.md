@@ -154,6 +154,12 @@ Scout will not auto-apply, auto-send outreach, guess salary/PPO/deadlines/eligib
 
 **Quality over quota. Evidence over inference. State over vibes.** 🔭
 
+## V4 autonomous applicant (dry-run)
+
+V4 consumes the canonical `data/opportunities.json`; it does not replace V3 discovery. Applicant state, profile, reports and backups belong in a private `APPLICANT_DATA_DIR` outside this repository. See [V4 operations](docs/V4_OPERATIONS.md), [platform policy](docs/PLATFORM_POLICY.md), and [V4 status](docs/V4_STATUS.md).
+
+The CLI is available as `scout-applicant` (or `python -m scout_engine.applications.cli`). Start with `doctor`, then `ingest`, `queue`, and `report`. `run --live` intentionally does not submit; no live employer submission or deployment has been validated. Browser ATS adapters currently operate on local fixtures only.
+
 ---
 
 ## Author

@@ -73,6 +73,16 @@ def status():
 
 
 @app.command()
+def exceptions():
+    """List unresolved applicant exceptions without exposing full message bodies."""
+    repo = ApplicantRepository(_db())
+    rows = [dict(row) for row in repo.conn.execute(
+        "SELECT id,job_id,code,detail,created_at FROM exceptions WHERE resolved=0 ORDER BY created_at DESC")]
+    typer.echo(json.dumps({"count": len(rows), "exceptions": rows}, sort_keys=True))
+    repo.close()
+
+
+@app.command()
 def health():
     """Check applicant database health and recovery state."""
     repo = ApplicantRepository(_db())

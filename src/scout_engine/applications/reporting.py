@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from datetime import datetime, time, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -43,7 +44,9 @@ def build_daily_report(repo: ApplicantRepository, *, now: datetime | None = None
         "confirmed": confirmed, "needs_attention": {"exceptions": unresolved_exceptions, "pending_verification": pending, "blocked": blocked},
         "failed_or_uncertain": failed_uncertain, "recruiter_responses": responses,
         "pending_assessments": assessments, "interview_invitations": interviews,
-        "pending_assessment_items": [dict(row) for row in assessment_rows],
+        "pending_assessment_items": [dict(row) | {"deadline": (re.search(r"\b20\d{2}-\d{2}-\d{2}\b", row["snippet"]).group(0)
+                                                               if re.search(r"\b20\d{2}-\d{2}-\d{2}\b", row["snippet"]) else None)}
+                                      for row in assessment_rows],
         "assisted_packets": [dict(row) for row in exceptions],
         "conversion_metrics": {"attempted": attempted, "confirmed": confirmed, "interview_invitations": interviews,
                                "offers": offers, "rejections": rejections},
@@ -63,6 +66,12 @@ def render_markdown(report: dict) -> str:
         for packet in report["assisted_packets"]:
             role = f" — {packet['title']}" if packet.get("title") else ""
             lines.append(f"- {packet.get('code')} {packet.get('employer') or ''}{role}: {packet.get('detail')}")
+    else:
+        lines.append("- None")
+    lines.extend(["", "## Pending assessments", ""])
+    if report["pending_assessment_items"]:
+        for item in report["pending_assessment_items"]:
+            lines.append(f"- {item['employer']} — {item['title']} | deadline: {item['deadline'] or 'not found in message'} | received: {item['created_at']}")
     else:
         lines.append("- None")
     lines.extend([

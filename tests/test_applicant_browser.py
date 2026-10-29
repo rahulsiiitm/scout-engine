@@ -104,6 +104,35 @@ def test_site_policy_blocks_hosts_even_when_allowlisted(browser, tmp_path):
     page.close()
 
 
+def test_navigation_guard_does_not_expand_allowlist_for_external_subresources(browser, tmp_path):
+    (tmp_path / "index.html").write_text("<img src='https://example.com/pixel'>", encoding="utf-8")
+    handler = lambda *a, **kw: SimpleHTTPRequestHandler(*a, directory=str(tmp_path), **kw)
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    page = browser.new_page()
+    failed = []
+    page.on("requestfailed", lambda request: failed.append(request.url))
+    try:
+        open_form(page, f"http://127.0.0.1:{server.server_port}/index.html", allowed_hosts=set(), fixture_mode=True)
+        page.wait_for_timeout(100)
+        assert any(url.startswith("https://example.com/") for url in failed)
+    finally:
+        page.close()
+        server.shutdown()
+        thread.join(timeout=2)
+
+
+def test_hidden_honeypot_field_is_never_filled(browser, tmp_path):
+    page = browser.new_page()
+    page.set_content("<form><input name='email' type='email' required><input name='website' tabindex='-1' style='display:none'></form>")
+    result = GreenhouseAdapter().prepare(page, answers={"email": "test@example.com", "website": "attacker"},
+                                        resume_path=str(tmp_path / "resume.pdf"))
+    assert result.validated
+    assert page.locator("input[name=website]").input_value() == ""
+    page.close()
+
+
 @pytest.mark.parametrize("adapter,markup,answers", [
     (LeverAdapter(), "<form><label>Email</label><input name='email' type='email' required></form>", {"email": "a@example.com"}),
     (AshbyAdapter(), "<form><label for='school'>University</label><input id='school' required></form>", {"school": "IIIT Manipur"}),
