@@ -15,6 +15,7 @@ dependencies = [
   "typer>=0.12,<1",
   "cryptography>=43,<47",
   "pypdf>=5,<7",
+  "tzdata>=2024.1",
 ]
 
 [project.optional-dependencies]

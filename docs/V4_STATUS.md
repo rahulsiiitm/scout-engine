@@ -19,6 +19,7 @@ Updated 2026-10-29. Verification was local and fixture-based. No real employer w
 | LLM narrative answer and cover-letter provider | Not started | No provider interface or generation call has been implemented; deterministic facts/templates only. |
 | Security pre-commit secret/PII scan | Implemented and tested | `scripts/precommit_scan.py`, `.pre-commit-config.yaml`; direct scan passed on staged Phase 8 files. Install locally with `pre-commit install`. Generic email/phone scanning skips fixture/test paths; secret patterns scan all staged text. |
 | Docker/cloud deployment | Implemented and untested | Docker/Compose and local/VPS config authored, no host selected and no deployment made. |
+| Windows isolated Python environment | Implemented and tested | `tzdata` supplies IANA zones; D: `.venv` installs base + dev extras and CLI. Its suite passes 145 tests with two browser tests skipped because the optional Playwright package is not installed there. Full 158-test suite passed with Playwright available in the host environment. |
 
 ## Platform matrix
 
@@ -47,5 +48,5 @@ Updated 2026-10-29. Verification was local and fixture-based. No real employer w
 ## Verification
 
 - Phase 0 baseline: 106 passed.
-- Current full suite: 158 tests passed, including the V3 suite; see `V4_PROGRESS.md` for the Phase 8 verification details.
+- Current full suite: 158 tests passed, including V3 and browser fixtures, with host Playwright installed. The isolated D: `.venv` passes 145 tests and skips two Playwright cases because package-host downloads of the large optional browser wheel timed out. See `V4_PROGRESS.md` for details.
 - `docker compose config` validates the Compose document; this is not an image build or a deployment test.

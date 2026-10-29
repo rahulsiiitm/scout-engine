@@ -14,7 +14,6 @@ from scout_engine.applications.state import ApplicationState
 from scout_engine.applications.submission import ConfirmationEvidence, confirmation_level, submit_once
 from scout_engine.applications.browser import open_form
 from scout_engine.state import OpportunityStore
-from playwright.sync_api import sync_playwright
 
 
 def _job():
@@ -176,6 +175,9 @@ def test_reconciliation_exports_only_confirmed_minimal_fields(tmp_path):
 
 
 def test_successful_submission_confirmation_against_local_fixture_only(tmp_path):
+    pytest.importorskip("playwright.sync_api")
+    from playwright.sync_api import sync_playwright
+
     received = []
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
