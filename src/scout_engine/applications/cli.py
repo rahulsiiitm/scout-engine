@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import sys
 from pathlib import Path
 
 import typer
@@ -11,6 +12,7 @@ from .intake import ingest_v3
 from .repository import ApplicantRepository
 from .answers import check_claims, resolve_answer
 from .profile import ApprovedTemplate, EncryptedProfileStore, extract_resume_draft, verify_fact, _fernet
+from .reconcile import export_confirmed
 
 app = typer.Typer(no_args_is_help=True, help="Scout Engine V4 application workflow")
 profile_app = typer.Typer(no_args_is_help=True)
@@ -60,6 +62,47 @@ def status():
     for item in repo.list_jobs():
         counts[item["state"]] = counts.get(item["state"], 0) + 1
     typer.echo(json.dumps({"states": counts}, sort_keys=True))
+    repo.close()
+
+
+@app.command()
+def run(dry_run: bool = typer.Option(False, "--dry-run"), live: bool = typer.Option(False, "--live")):
+    """Prepare the queue in dry-run mode; live submission stays behind authorization gates."""
+    if dry_run == live:
+        typer.echo(json.dumps({"ok": False, "error": "choose exactly one of --dry-run or --live"}))
+        raise typer.Exit(2)
+    if dry_run:
+        queue()
+        return
+    if not sys.stdin.isatty():
+        typer.echo(json.dumps({"ok": False, "error": "live mode requires an interactive terminal"}))
+        raise typer.Exit(2)
+    typer.echo(json.dumps({"ok": False, "error": "live worker is not enabled; no job can be submitted"}))
+    raise typer.Exit(2)
+
+
+@app.command()
+def pause():
+    """Pause application processing immediately."""
+    target = Path(os.getenv("APPLICANT_DATA_DIR", Path.home() / ".scout-applicant"))
+    target.mkdir(parents=True, exist_ok=True)
+    (target / "PAUSED").write_text("paused\n", encoding="utf-8")
+    typer.echo(json.dumps({"paused": True}))
+
+
+@app.command()
+def resume():
+    """Clear the application pause file (kill switch remains independent)."""
+    target = Path(os.getenv("APPLICANT_DATA_DIR", Path.home() / ".scout-applicant"))
+    (target / "PAUSED").unlink(missing_ok=True)
+    typer.echo(json.dumps({"paused": False}))
+
+
+@app.command()
+def reconcile(output: Path | None = typer.Option(None, "--output")):
+    """Export minimal L1/L2-confirmed records for an independent V3 merge."""
+    repo = ApplicantRepository(_db())
+    typer.echo(json.dumps(export_confirmed(repo, output), sort_keys=True))
     repo.close()
 
 

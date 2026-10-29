@@ -36,6 +36,12 @@ CREATE TABLE messages (id INTEGER PRIMARY KEY, message_id TEXT NOT NULL UNIQUE, 
 CREATE TABLE outcomes (id INTEGER PRIMARY KEY, job_id INTEGER NOT NULL REFERENCES jobs(id), outcome TEXT NOT NULL, occurred_at TEXT NOT NULL, detail TEXT NOT NULL DEFAULT '');
 CREATE TABLE leases (job_id INTEGER PRIMARY KEY REFERENCES jobs(id), owner TEXT NOT NULL, expires_at TEXT NOT NULL, heartbeat_at TEXT NOT NULL);
 CREATE UNIQUE INDEX confirmed_attempt_per_job ON attempts(job_id) WHERE state='CONFIRMED';
+"""), (2, """
+ALTER TABLE attempts ADD COLUMN confirmation_level TEXT;
+ALTER TABLE attempts ADD COLUMN completed_at TEXT;
+"""), (3, """
+CREATE TABLE adapter_health(source TEXT PRIMARY KEY, consecutive_failures INTEGER NOT NULL DEFAULT 0,
+  paused INTEGER NOT NULL DEFAULT 0, updated_at TEXT NOT NULL);
 """)]
 
 
@@ -94,8 +100,127 @@ class ApplicantRepository:
             validate_transition(old, target)
             self.conn.execute("UPDATE jobs SET state=?,updated_at=? WHERE id=?", (target.value, _now(), row["id"]))
             self.conn.execute("INSERT INTO events(job_id,from_state,to_state,detail_json,created_at) VALUES(?,?,?,?,?)", (row["id"], old.value, target.value, json.dumps(detail or {}), _now()))
-            if target == ApplicationState.CONFIRMED:
-                self.conn.execute("INSERT INTO attempts VALUES(?,?,?,?)", (str(uuid4()), row["id"], target.value, _now()))
+
+    def begin_attempt(self, opportunity_id: str) -> str:
+        attempt_id = str(uuid4())
+        with self.conn:
+            row = self.conn.execute("SELECT id,state FROM jobs WHERE opportunity_id=?", (opportunity_id,)).fetchone()
+            if not row:
+                raise KeyError(opportunity_id)
+            old = ApplicationState(row["state"])
+            validate_transition(old, ApplicationState.SUBMITTING)
+            now = _now()
+            self.conn.execute("UPDATE jobs SET state='SUBMITTING',updated_at=? WHERE id=?", (now, row["id"]))
+            self.conn.execute("INSERT INTO attempts(attempt_id,job_id,state,created_at) VALUES(?,?,?,?)",
+                              (attempt_id, row["id"], "SUBMITTING", now))
+            self.conn.execute("INSERT INTO events(job_id,attempt_id,from_state,to_state,detail_json,created_at) VALUES(?,?,?,?,?,?)",
+                              (row["id"], attempt_id, old.value, "SUBMITTING", "{}", now))
+        return attempt_id
+
+    def finish_attempt(self, attempt_id: str, state: ApplicationState, *, confirmation_level: str | None = None,
+                       detail: dict | None = None) -> None:
+        if state not in {ApplicationState.CONFIRMED, ApplicationState.PENDING_VERIFICATION, ApplicationState.FAILED}:
+            raise ValueError("attempt result must be CONFIRMED, PENDING_VERIFICATION, or FAILED")
+        if state == ApplicationState.CONFIRMED and confirmation_level not in {"L1", "L2"}:
+            raise ValueError("CONFIRMED requires L1 or L2 evidence")
+        with self.conn:
+            row = self.conn.execute("""SELECT a.job_id,a.state,j.state AS job_state FROM attempts a JOIN jobs j ON j.id=a.job_id
+                WHERE a.attempt_id=?""", (attempt_id,)).fetchone()
+            if not row or row["state"] != "SUBMITTING" or row["job_state"] != "SUBMITTING":
+                raise ValueError("attempt is not in SUBMITTING state")
+            validate_transition(ApplicationState(row["job_state"]), state)
+            now = _now()
+            self.conn.execute("UPDATE attempts SET state=?,confirmation_level=?,completed_at=? WHERE attempt_id=?",
+                              (state.value, confirmation_level, now, attempt_id))
+            self.conn.execute("UPDATE jobs SET state=?,updated_at=? WHERE id=?", (state.value, now, row["job_id"]))
+            self.conn.execute("INSERT INTO events(job_id,attempt_id,from_state,to_state,detail_json,created_at) VALUES(?,?,?,?,?,?)",
+                              (row["job_id"], attempt_id, "SUBMITTING", state.value, json.dumps(detail or {}), now))
+
+    def recover_inflight(self) -> int:
+        with self.conn:
+            rows = self.conn.execute("SELECT id,opportunity_id FROM jobs WHERE state='SUBMITTING'").fetchall()
+            for row in rows:
+                now = _now()
+                attempt = self.conn.execute("SELECT attempt_id FROM attempts WHERE job_id=? AND state='SUBMITTING' ORDER BY created_at DESC LIMIT 1", (row["id"],)).fetchone()
+                self.conn.execute("UPDATE jobs SET state='PENDING_VERIFICATION',updated_at=? WHERE id=?", (now, row["id"]))
+                if attempt:
+                    self.conn.execute("UPDATE attempts SET state='PENDING_VERIFICATION',completed_at=? WHERE attempt_id=?", (now, attempt["attempt_id"]))
+                self.conn.execute("INSERT INTO events(job_id,attempt_id,from_state,to_state,detail_json,created_at) VALUES(?,?,?,?,?,?)",
+                                  (row["id"], attempt["attempt_id"] if attempt else None, "SUBMITTING", "PENDING_VERIFICATION", json.dumps({"reason": "crash_recovery"}), now))
+        return len(rows)
+
+    def acquire_lease(self, job_id: int, owner: str, *, ttl_seconds: int = 120) -> bool:
+        now = datetime.now(timezone.utc)
+        expiry = now.timestamp() + ttl_seconds
+        expires_at = datetime.fromtimestamp(expiry, timezone.utc).isoformat()
+        stamp = now.isoformat()
+        self.conn.execute("BEGIN IMMEDIATE")
+        try:
+            current = self.conn.execute("SELECT owner,expires_at FROM leases WHERE job_id=?", (job_id,)).fetchone()
+            if current and current["expires_at"] > stamp and current["owner"] != owner:
+                self.conn.rollback()
+                return False
+            self.conn.execute("INSERT INTO leases(job_id,owner,expires_at,heartbeat_at) VALUES(?,?,?,?) "
+                              "ON CONFLICT(job_id) DO UPDATE SET owner=excluded.owner,expires_at=excluded.expires_at,heartbeat_at=excluded.heartbeat_at",
+                              (job_id, owner, expires_at, stamp))
+            self.conn.commit()
+            return True
+        except Exception:
+            self.conn.rollback()
+            raise
+
+    def heartbeat_lease(self, job_id: int, owner: str, *, ttl_seconds: int = 120) -> bool:
+        now = datetime.now(timezone.utc)
+        connection = sqlite3.connect(self.path, timeout=30)
+        try:
+            changed = connection.execute("UPDATE leases SET expires_at=?,heartbeat_at=? WHERE job_id=? AND owner=?",
+                                         (datetime.fromtimestamp(now.timestamp()+ttl_seconds, timezone.utc).isoformat(), now.isoformat(), job_id, owner)).rowcount
+            connection.commit()
+        finally:
+            connection.close()
+        return changed == 1
+
+    def release_lease(self, job_id: int, owner: str) -> None:
+        with self.conn:
+            self.conn.execute("DELETE FROM leases WHERE job_id=? AND owner=?", (job_id, owner))
+
+    def daily_attempt_count(self, *, since: str) -> int:
+        return self.conn.execute("SELECT COUNT(*) FROM attempts WHERE created_at>=?", (since,)).fetchone()[0]
+
+    def rate_count(self, *, since: str, host: str | None = None, source: str | None = None) -> int:
+        query = "SELECT COUNT(*) FROM attempts a JOIN jobs j ON j.id=a.job_id WHERE a.created_at>=?"
+        params: list[str] = [since]
+        if host:
+            query += " AND lower(j.application_url) LIKE ?"
+            params.append(f"%://{host}%")
+        if source:
+            query += " AND json_extract(j.v3_json,'$.source')=?"
+            params.append(source)
+        return self.conn.execute(query, params).fetchone()[0]
+
+    def active_company_jobs(self, employer_key: str, *, exclude_job_id: int) -> int:
+        return self.conn.execute("""SELECT COUNT(*) FROM jobs WHERE employer_key=? AND id<>?
+            AND state IN ('QUEUED','FILLING','READY','SUBMITTING','PENDING_VERIFICATION')""",
+            (employer_key, exclude_job_id)).fetchone()[0]
+
+    def record_adapter_result(self, source: str, *, unexpected_failure: bool, threshold: int = 3) -> bool:
+        with self.conn:
+            row = self.conn.execute("SELECT consecutive_failures,paused FROM adapter_health WHERE source=?", (source,)).fetchone()
+            failures = (row["consecutive_failures"] if row else 0) + 1 if unexpected_failure else 0
+            paused = 1 if failures >= threshold else (row["paused"] if row else 0)
+            self.conn.execute("INSERT INTO adapter_health(source,consecutive_failures,paused,updated_at) VALUES(?,?,?,?) "
+                              "ON CONFLICT(source) DO UPDATE SET consecutive_failures=excluded.consecutive_failures,paused=excluded.paused,updated_at=excluded.updated_at",
+                              (source, failures, paused, _now()))
+        return bool(paused)
+
+    def adapter_is_paused(self, source: str) -> bool:
+        row = self.conn.execute("SELECT paused FROM adapter_health WHERE source=?", (source,)).fetchone()
+        return bool(row and row["paused"])
+
+    def add_evidence(self, attempt_id: str, kind: str, path: str) -> None:
+        with self.conn:
+            self.conn.execute("INSERT INTO evidence(attempt_id,kind,path,created_at) VALUES(?,?,?,?)",
+                              (attempt_id, kind, path, _now()))
 
     def close(self):
         self.conn.close()

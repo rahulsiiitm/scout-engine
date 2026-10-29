@@ -55,7 +55,9 @@ def open_form(page, url: str, *, allowed_hosts: set[str], fixture_mode: bool = F
 
     def guard(route, request):
         try:
-            if request.method not in {"GET", "HEAD"}:
+            request_host = (urlparse(request.url).hostname or "").lower()
+            local_fixture_request = fixture_mode and request_host in {"127.0.0.1", "localhost", "::1"}
+            if request.method not in {"GET", "HEAD"} and not (local_fixture_request and request.method == "POST"):
                 route.abort("blockedbyclient")
                 return
             if request.is_navigation_request():
