@@ -1,0 +1,18 @@
+version: 1
+default: blocked
+hosts:
+  greenhouse.io:
+    status: blocked
+    reviewed_url: https://my.greenhouse.io/users/agreement
+    reviewed_date: 2026-10-29
+    reason: Candidate User Agreement prohibits automated means to access or use the services.
+  lever.co:
+    status: blocked
+    reviewed_url: https://heylever.com/terms/
+    reviewed_date: 2026-10-29
+    reason: Terms prohibit automation software and automated devices/processes accessing the services.
+  ashbyhq.com:
+    status: blocked
+    reviewed_url: https://www.ashbyhq.com/resources/terms
+    reviewed_date: 2026-10-29
+    reason: Reviewed terms are customer-facing and do not establish candidate permission; candidate-facing policy is unresolved.
