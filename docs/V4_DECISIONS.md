@@ -1,0 +1,8 @@
+# V4 decisions
+
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-10-29 | Keep `data/opportunities.json` read-only for V4 and reject records unless schema v3, required identifiers/details exist, `source_status` is `open`, and `last_verified_utc` is within the configurable 48-hour default. | V3 remains the discovery authority; current data includes incomplete recovery records, unknown statuses and missing verification timestamps. Failing closed is required for safe ingestion. |
+| 2026-10-29 | Keep Phase 0 doctor available both as `scout-applicant doctor` and `scout-engine applicant doctor` during the initial integration. | The existing package is deployed around `scout-engine`; the standalone name is the V4 contract. |
+| 2026-10-29 | Use SQLite WAL, private external applicant data and dry-run default; no ATS is auto-allowed. | User-specified safe defaults. |
+

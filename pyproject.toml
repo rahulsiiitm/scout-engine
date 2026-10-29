@@ -23,6 +23,7 @@ dev = [
 
 [project.scripts]
 scout-engine = "scout_engine.cli:main"
+scout-applicant = "scout_engine.applications.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

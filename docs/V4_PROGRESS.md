@@ -1,0 +1,26 @@
+# Scout Engine V4 progress
+
+Updated: 2026-10-29
+
+| Phase | Status | Done | In progress | Blockers | Exact next step |
+|---|---|---|---|---|---|
+| 0 Audit, V3 gate, plan | Complete | Audited required V3 files and workflows; baseline 106 tests passed; implemented read-only doctor; documented V3 schema and reference repo findings. | None | Canonical ledger contains records that doctor rejects, and must be refreshed before safe intake. | Begin Phase 1: SQLite repository, transitions, idempotent intake and pure eligibility. |
+| 1 Persistence and intake | Not started | — | — | — | — |
+| 2 Profile and answers | Not started | — | — | Requires private candidate data and resume PDF for real onboarding; implementation can proceed with fixtures. | — |
+| 3 Browser and Greenhouse | Not started | — | — | Requires Playwright/Chromium runtime. | — |
+| 4 Lever and Ashby | Not started | — | — | — | — |
+| 5 Submission and authorization | Not started | — | — | Live submission requires future explicit authorization; keep dry-run only. | — |
+| 6 Gmail | Not started | — | — | OAuth secrets and Gmail consent are intentionally not available. | — |
+| 7 Reports and deployment | Not started | — | — | Deployment host is ASK; files can be authored with generic VPS defaults, deployment is prohibited. | — |
+| 8 Security and release docs | Not started | — | — | — | — |
+
+## Phase 0 baseline
+
+- Repository: `rahulsiiitm/scout-engine`, branch `feature/scout-v4-autonomous-applicant`.
+- Baseline command: `python -m pytest -q` — **106 passed** (one upstream AnyIO/pytest deprecation warning).
+- V3 schema: top-level `version: 3`, `opportunities` array, optional recovery migration marker. Each opportunity serializes the `Opportunity` contract: stable `id`, employer/title/type/source and URLs; role/location/skills/experience/graduation; dates and compensation; open/closure evidence; provenance/scores; decision and lifecycle `stage`; metadata.
+- Stable IDs are source-qualified IDs such as `greenhouse:<provider-id>`; canonical URLs are separately retained. V3 dedupe is source ID/canonical URL first, then fuzzy company/title matching (configured threshold 0.86).
+- Lifecycle transitions are defined in `models.py`: discovered → qualified → reviewing/applied or terminal; applied → OA/interview/offer or terminal; OA → interview/offer or terminal; interview → offer or terminal; offer → offer_accepted or terminal. Terminal stages cannot transition onward.
+- V3 fit is 0–10: technical overlap 0–4, required-skill evidence 0–2, seniority 0–2, logistics 0–1, target direction 0–1. Fit is separate from confidence and priority. Normal floor 6, high fit 8+, urgent-deadline floor 4.
+- Current ledger has 2,006 records: 1,448 `open`, 487 `closed`, 47 `unknown`, 24 `possibly_closed`; 25 have missing required identity/detail values, and 47 lack `last_verified_utc`. In a local run the doctor found 1,323 individually eligible records and reports issues on other records; the overall health exit remains nonzero until every ledger record passes. The doctor is read-only. No V3 repair was justified by the passing suite.
+
