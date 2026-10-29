@@ -55,7 +55,8 @@ class GoogleGmailClient:
         return result
 
 
-def create_gmail_client(client_file: str | Path | None = None, token_file: str | Path | None = None):
+def create_gmail_client(client_file: str | Path | None = None, token_file: str | Path | None = None,
+                        *, allow_interactive: bool = True):
     """Run the user's OAuth flow and keep the refresh token encrypted outside the repo."""
     try:
         from google.auth.transport.requests import Request
@@ -81,6 +82,8 @@ def create_gmail_client(client_file: str | Path | None = None, token_file: str |
         if credentials and credentials.expired and credentials.refresh_token:
             credentials.refresh(Request())
         else:
+            if not allow_interactive:
+                raise RuntimeError("No usable encrypted Gmail token; run inbox-sync interactively to authorize first")
             credentials = InstalledAppFlow.from_client_secrets_file(str(source), list(GMAIL_SCOPES)).run_local_server(port=0)
         token.parent.mkdir(parents=True, exist_ok=True)
         token.write_bytes(_fernet().encrypt(credentials.to_json().encode("utf-8")))

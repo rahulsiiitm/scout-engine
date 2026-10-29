@@ -15,7 +15,8 @@ Updated 2026-10-29. Verification was local and fixture-based. No real employer w
 | Production live submission CLI/worker | Stub / disabled | `run --live` always returns “live worker is not enabled”; no live integration was verified. |
 | Gmail metadata sync, classification and correlation | Implemented and tested | `tests/test_applicant_gmail.py`; Google OAuth setup/client credentials/consent absent, so live sync is untested. No auto-send method. |
 | Daily report, IST scheduler, health and encrypted backup/restore | Implemented and tested | `tests/test_applicant_ops.py`; `docker compose config` passes. Docker image build/runtime and restart behavior in a container are untested. |
-| Scheduled Gmail sync and assessment deadline extraction | Stub / partial | Scheduler currently performs ingest and report only. Reports show an ISO deadline only when present in a matched message snippet; other date formats remain unknown. |
+| Scheduled Gmail sync | Implemented and tested; disabled by default | `tests/test_applicant_ops.py` verifies schedule order, no interactive OAuth, structured blocker and continued worker behavior. Requires user OAuth setup and explicit config enablement; live Gmail remains unverified. |
+| Assessment deadline extraction | Partial | Reports show an ISO deadline only when present in a matched message snippet; other date formats remain unknown. |
 | LLM narrative answer and cover-letter provider | Not started | No provider interface or generation call has been implemented; deterministic facts/templates only. |
 | Security pre-commit secret/PII scan | Implemented and tested | `scripts/precommit_scan.py`, `.pre-commit-config.yaml`; direct scan passed on staged Phase 8 files. Install locally with `pre-commit install`. Generic email/phone scanning skips fixture/test paths; secret patterns scan all staged text. |
 | Docker/cloud deployment | Implemented and untested | Docker/Compose and local/VPS config authored, no host selected and no deployment made. |
@@ -41,12 +42,12 @@ Updated 2026-10-29. Verification was local and fixture-based. No real employer w
 - Live submissions are unavailable through the CLI even if a future authorization file is created. Explicit user authorization and a separate implementation/review are required before any live submission can occur.
 - Browser fixtures cover common field mapping and a client-side multi-step case, not every ATS customization. Server-POST multi-step flows are handed off.
 - Gmail correlation is conservative and snippet-based; ambiguous matches become exceptions. Assessment deadline parsing currently recognizes ISO `YYYY-MM-DD` only.
-- Scheduler does not yet run Gmail sync or an application processing window. It ingests V3 and writes reports. Restart recovery changes inflight submissions to pending verification.
+- Scheduler can run optional Gmail sync after an existing encrypted OAuth token is configured and explicitly enabled; it does not process or submit applications. Restart recovery changes inflight submissions to pending verification.
 - SQLite is the only implemented backend. Docker configuration passes validation, but container build/runtime, host backup operations and deployment are unverified.
 - No LLM narrative generation, recruiter email sending, interview scheduling, paid service integration, or live outcome has been implemented.
 
 ## Verification
 
 - Phase 0 baseline: 106 passed.
-- Current full suite: 158 tests passed, including V3 and browser fixtures, with host Playwright installed. The isolated D: `.venv` passes 145 tests and skips two Playwright cases because package-host downloads of the large optional browser wheel timed out. See `V4_PROGRESS.md` for details.
+- Current full suite: 159 tests passed, including V3 and browser fixtures, with host Playwright installed. The isolated D: `.venv` passes 146 tests and skips two Playwright cases because package-host downloads of the large optional browser wheel timed out. See `V4_PROGRESS.md` for details.
 - `docker compose config` validates the Compose document; this is not an image build or a deployment test.

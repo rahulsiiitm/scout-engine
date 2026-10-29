@@ -14,7 +14,7 @@ The deployment configs default to `DRY_RUN`; the worker does not have an applica
 
 ## Gmail
 
-Inbox sync is optional. Configure a Google OAuth desktop client file in the private data directory and complete user consent for the requested `gmail.readonly` and `gmail.compose` scopes. The client stores its token encrypted with the profile key, queries the configured application label, and stores only message/thread IDs, sender domain, classification, and a redacted snippet. There is no send method. OAuth setup and live sync remain unverified.
+Inbox sync is optional. Configure a Google OAuth desktop client file in the private data directory and complete user consent for the requested `gmail.readonly` and `gmail.compose` scopes. The client stores its token encrypted with the profile key, queries the configured application label, and stores only message/thread IDs, sender domain, classification, and a redacted snippet. There is no send method. For scheduled sync, set `gmail_sync_enabled: true` in `config/applicant_schedule.yaml`; the 19:30 IST slot uses an existing encrypted token and never opens interactive OAuth. Missing credentials are recorded as an exception and the worker continues. OAuth setup and live sync remain unverified.
 
 ## Backup and recovery
 

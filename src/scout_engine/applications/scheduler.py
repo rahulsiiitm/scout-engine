@@ -1,7 +1,8 @@
 from __future__ import annotations
 
 import json
-import signal
+import os
+import sys
 import time
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -10,6 +11,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from .intake import ingest_v3
+from .gmail_sync import create_gmail_client, sync_messages
 from .reporting import write_daily_report
 from .repository import ApplicantRepository
 
@@ -25,9 +27,19 @@ def due_tasks(now: datetime, schedule: dict, done: set[str]) -> list[str]:
     day = local.date().isoformat()
     if local.time() >= start and f"ingest:{day}" not in done:
         tasks.append("ingest")
+    gmail_time = schedule.get("gmail_sync_time")
+    if schedule.get("gmail_sync_enabled", False) and gmail_time:
+        gmail_due = datetime.strptime(gmail_time, "%H:%M").time()
+        if local.time() >= gmail_due and f"gmail_sync:{day}" not in done:
+            tasks.append("gmail_sync")
     if local.time() >= report and f"report:{day}" not in done:
         tasks.append("report")
     return tasks
+
+
+def _log(task: str, status: str, **fields) -> None:
+    print(json.dumps({"timestamp": datetime.now(IST).isoformat(), "task": task, "status": status, **fields},
+                     sort_keys=True), file=sys.stdout, flush=True)
 
 
 def run_worker(database: str | Path, ledger: str | Path, schedule_path: str | Path, *, poll_seconds: int = 30,
@@ -42,11 +54,32 @@ def run_worker(database: str | Path, ledger: str | Path, schedule_path: str | Pa
             done = set(json.loads(marker.read_text(encoding="utf-8"))) if marker.exists() else set()
             for task in due_tasks(datetime.now(IST), config, done):
                 if task == "ingest":
-                    ingest_v3(ledger)
+                    result = ingest_v3(ledger, db_path=database)
+                    _log(task, "completed", counts=result)
+                elif task == "report":
+                    result = write_daily_report(repo)
+                    _log(task, "completed", confirmed=result["confirmed"])
                 else:
-                    write_daily_report(repo)
+                    gmail_config_path = Path(config.get("gmail_config", "config/gmail.yaml"))
+                    try:
+                        gmail_config = yaml.safe_load(gmail_config_path.read_text(encoding="utf-8"))
+                        client = create_gmail_client(allow_interactive=False)
+                        messages = client.fetch(gmail_config["search_query"], int(gmail_config.get("max_results_per_sync", 100)))
+                        result = sync_messages(repo, messages, config_path=gmail_config_path)
+                    except Exception as exc:
+                        result = {"error_type": type(exc).__name__}
+                        repo.add_exception(None, "gmail_sync_unavailable", json.dumps(result, sort_keys=True))
+                        _log(task, "blocked", error_type=type(exc).__name__)
+                    else:
+                        _log(task, "completed", counts=result)
                 done.add(f"{task}:{datetime.now(IST).date().isoformat()}")
-                marker.write_text(json.dumps(sorted(done)), encoding="utf-8")
+                temporary = marker.with_suffix(".tmp")
+                temporary.write_text(json.dumps(sorted(done)), encoding="utf-8")
+                try:
+                    os.chmod(temporary, 0o600)
+                except OSError:
+                    pass
+                os.replace(temporary, marker)
             time.sleep(poll_seconds)
     finally:
         repo.close()
