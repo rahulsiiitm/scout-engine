@@ -1,8 +1,15 @@
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from urllib.parse import urlparse
+
+
+SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|staff|principal|lead|manager|director|head|architect|vp|president)\b", re.I)
+NON_ENGINEERING_TITLE = re.compile(r"\b(account (executive|director|manager)|business development|sales|recruit\w*|marketing|"
+                                   r"counsel|legal|policy|communications|tutor|partnerships?|customer success|designer)\b", re.I)
+WORLDWIDE_LOCATION = re.compile(r"^\s*(remote|anywhere|global|worldwide|remote[- ]international)\s*$", re.I)
 
 
 @dataclass(frozen=True)
@@ -10,14 +17,27 @@ class EligibilityResult:
     accepted: bool
     reason_codes: tuple[str, ...]
     score: float = 0.0
+    flags: tuple[str, ...] = ()
 
 
 def evaluate_eligibility(job: dict, *, graduation_year: int = 2027,
-                         locations: tuple[str, ...] = ("India", "Bangalore", "Hyderabad", "Remote"),
-                         max_age_hours: float = 48, now=None) -> EligibilityResult:
-    """Ordered, side-effect-free application gate; does not replace V3 scoring."""
+                         locations: tuple[str, ...] = ("India", "Bangalore", "Bengaluru", "Hyderabad"),
+                         max_age_hours: float = 48, now=None, lane: str = "auto") -> EligibilityResult:
+    """Ordered, side-effect-free application gate; does not replace V3 scoring.
+
+    The "auto" lane gates automated submission. The "manual" lane gates the apply-now list the user
+    works through by hand: it allows any HTTPS application host and unknown pay (flagged), but still
+    rejects stated pay at or below the floor.
+    """
+    if lane not in {"auto", "manual"}:
+        raise ValueError(f"unknown eligibility lane: {lane}")
+    manual = lane == "manual"
     reasons: list[str] = []
-    if job.get("decision") != "surfaced" or job.get("stage") not in {"qualified", "reviewing"}:
+    flags: list[str] = []
+    v3_qualified = job.get("decision") == "surfaced" and job.get("stage") in {"qualified", "reviewing"}
+    suppressed_only_for_pay = (job.get("decision") == "suppressed" and job.get("stage") in {"discovered", "qualified", "reviewing"}
+                               and "compensation" in str(job.get("suppression_reason") or "").lower())
+    if not v3_qualified and not (manual and suppressed_only_for_pay):
         reasons.append("v3_not_qualified")
     if job.get("source_status") != "open":
         reasons.append("not_confirmed_open")
@@ -46,7 +66,7 @@ def evaluate_eligibility(job: dict, *, graduation_year: int = 2027,
     host = (parsed.hostname or "").lower()
     if parsed.scheme != "https" or not host:
         reasons.append("application_url_invalid")
-    elif not any(host == suffix or host.endswith("." + suffix) for suffix in ("greenhouse.io", "lever.co", "ashbyhq.com")):
+    elif not manual and not any(host == suffix or host.endswith("." + suffix) for suffix in ("greenhouse.io", "lever.co", "ashbyhq.com")):
         reasons.append("application_host_unrecognized")
     if job.get("kind") not in {"full_time", "internship"}:
         reasons.append("employment_type_unsupported")
@@ -56,8 +76,14 @@ def evaluate_eligibility(job: dict, *, graduation_year: int = 2027,
     exp = job.get("experience_min")
     if exp is not None and exp > 2:
         reasons.append("experience_exceeds_new_grad_limit")
+    title = str(job.get("title") or "")
+    if SENIOR_TITLE.search(title):
+        reasons.append("title_too_senior")
+    if NON_ENGINEERING_TITLE.search(title):
+        reasons.append("title_non_engineering")
     location = str(job.get("location") or "").lower()
-    if not job.get("remote") and location and not any(x.lower() in location for x in locations):
+    # A remote flag or "US - Remote" does not make a role reachable; it must name an allowed place or be worldwide.
+    if location and not any(x.lower() in location for x in locations) and not WORLDWIDE_LOCATION.match(location):
         reasons.append("location_out_of_scope")
     if job.get("kind") == "full_time":
         comp = job.get("compensation") or {}
@@ -68,8 +94,15 @@ def evaluate_eligibility(job: dict, *, graduation_year: int = 2027,
             min_lpa = float(comp["min_annual"]) * (12 if comp.get("period") == "month" else 1) / 100_000
         else:
             min_lpa = None
-        if not comp.get("verified") or min_lpa is None or min_lpa <= 10:
-            reasons.append("full_time_compensation_not_verified_above_floor")
+        if not manual:
+            if not comp.get("verified") or min_lpa is None or min_lpa <= 10:
+                reasons.append("full_time_compensation_not_verified_above_floor")
+        elif min_lpa is not None and min_lpa <= 10:
+            reasons.append("compensation_below_floor")
+        elif min_lpa is None:
+            flags.append("pay_unknown")
+        elif not comp.get("verified"):
+            flags.append("pay_unverified")
     deadline = job.get("deadline_utc")
     if deadline:
         try:
@@ -81,5 +114,5 @@ def evaluate_eligibility(job: dict, *, graduation_year: int = 2027,
                 reasons.append("posting_expired")
         except ValueError:
             reasons.append("deadline_invalid")
-    return EligibilityResult(not reasons, tuple(reasons), float(job.get("fit_score") or 0.0))
+    return EligibilityResult(not reasons, tuple(reasons), float(job.get("fit_score") or 0.0), tuple(flags))
 

@@ -27,7 +27,7 @@ ALLOWED_TRANSITIONS = {
     ApplicationState.CONFIRMED: set(),
     ApplicationState.BLOCKED: {ApplicationState.QUEUED, ApplicationState.CANCELLED, ApplicationState.SKIPPED},
     ApplicationState.FAILED: {ApplicationState.QUEUED, ApplicationState.CANCELLED},
-    ApplicationState.SKIPPED: set(),
+    ApplicationState.SKIPPED: {ApplicationState.QUEUED},  # intake re-check after rules or job data change
     ApplicationState.CANCELLED: set(),
 }
 

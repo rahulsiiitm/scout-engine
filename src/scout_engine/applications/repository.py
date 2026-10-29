@@ -51,6 +51,9 @@ CREATE TABLE exceptions(id INTEGER PRIMARY KEY, job_id INTEGER REFERENCES jobs(i
 INSERT INTO exceptions(id,job_id,code,detail,resolved,created_at)
   SELECT id,job_id,code,detail,resolved,created_at FROM exceptions_old;
 DROP TABLE exceptions_old;
+"""), (6, """
+ALTER TABLE jobs ADD COLUMN lane TEXT NOT NULL DEFAULT 'auto';
+ALTER TABLE jobs ADD COLUMN flags_json TEXT NOT NULL DEFAULT '[]';
 """)]
 
 
@@ -73,7 +76,8 @@ class ApplicantRepository:
                     self.conn.executescript(sql)
                     self.conn.execute("INSERT INTO schema_migrations VALUES (?, ?)", (version, _now()))
 
-    def ingest(self, job: dict, accepted: bool, reasons: tuple[str, ...], score: float) -> str:
+    def ingest(self, job: dict, accepted: bool, reasons: tuple[str, ...], score: float, *,
+               lane: str = "auto", flags: tuple[str, ...] = ()) -> str:
         employer = str(job.get("company") or "").strip()
         req = str(job.get("id") or "").split(":", 1)[-1]
         canonical = str(job.get("canonical_url") or "")
@@ -81,16 +85,37 @@ class ApplicantRepository:
         state = ApplicationState.QUEUED if accepted else ApplicationState.SKIPPED
         try:
             with self.conn:
-                prior = self.conn.execute("SELECT opportunity_id FROM jobs WHERE employer_key=? AND requisition_id=?", (employer.casefold(), req)).fetchone()
+                prior = self.conn.execute("SELECT id,opportunity_id,state FROM jobs WHERE employer_key=? AND requisition_id=?", (employer.casefold(), req)).fetchone()
                 if prior:
-                    return "duplicate"
-                self.conn.execute("""INSERT INTO jobs(opportunity_id,employer,employer_key,requisition_id,canonical_url,application_url,title,v3_json,state,queue_score,reasons_json,updated_at)
-                    VALUES(?,?,?,?,?,?,?,?,?,?,?,?)""", (job.get("id"), employer, employer.casefold(), req, canonical, apply_url, job.get("title") or "", json.dumps(job), state.value, score, json.dumps(reasons), _now()))
+                    if prior["opportunity_id"] != job.get("id"):
+                        return "duplicate"
+                    return self._recheck(prior, job, accepted, reasons, score, lane, flags, apply_url)
+                self.conn.execute("""INSERT INTO jobs(opportunity_id,employer,employer_key,requisition_id,canonical_url,application_url,title,v3_json,state,queue_score,reasons_json,updated_at,lane,flags_json)
+                    VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)""", (job.get("id"), employer, employer.casefold(), req, canonical, apply_url, job.get("title") or "", json.dumps(job), state.value, score, json.dumps(reasons), _now(), lane, json.dumps(flags)))
                 jid = self.conn.execute("SELECT last_insert_rowid()").fetchone()[0]
-                self.conn.execute("INSERT INTO events(job_id,from_state,to_state,detail_json,created_at) VALUES(?,?,?,?,?)", (jid, None, state.value, json.dumps({"reasons": reasons}), _now()))
+                self.conn.execute("INSERT INTO events(job_id,from_state,to_state,detail_json,created_at) VALUES(?,?,?,?,?)", (jid, None, state.value, json.dumps({"reasons": reasons, "lane": lane}), _now()))
             return "queued" if accepted else "skipped"
         except sqlite3.IntegrityError:
             return "duplicate"
+
+    def _recheck(self, prior, job: dict, accepted: bool, reasons, score: float, lane: str, flags, apply_url: str) -> str:
+        """Refresh a known job from the latest ledger and move it between intake-skipped and queued."""
+        old = ApplicationState(prior["state"])
+        target, outcome = old, "duplicate"
+        if old == ApplicationState.SKIPPED and accepted:
+            target, outcome = ApplicationState.QUEUED, "requeued"
+        elif old == ApplicationState.QUEUED and not accepted:
+            target, outcome = ApplicationState.CANCELLED, "dropped"
+        elif old not in {ApplicationState.SKIPPED, ApplicationState.QUEUED}:
+            return "duplicate"  # in progress or finished; intake never touches it
+        now = _now()
+        self.conn.execute("""UPDATE jobs SET v3_json=?,application_url=?,title=?,queue_score=?,reasons_json=?,lane=?,flags_json=?,state=?,updated_at=?
+            WHERE id=?""", (json.dumps(job), apply_url, job.get("title") or "", score, json.dumps(reasons), lane, json.dumps(flags), target.value, now, prior["id"]))
+        if target != old:
+            validate_transition(old, target)
+            self.conn.execute("INSERT INTO events(job_id,from_state,to_state,detail_json,created_at) VALUES(?,?,?,?,?)",
+                              (prior["id"], old.value, target.value, json.dumps({"reason": "intake_recheck", "reasons": reasons, "lane": lane}), now))
+        return outcome
 
     def list_jobs(self, states: tuple[str, ...] | None = None):
         if not states:

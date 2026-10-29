@@ -14,6 +14,7 @@ IST = ZoneInfo("Asia/Kolkata")
 ACTIONS = {"applied": "manual_applied", "skipped": "manual_skipped", "snoozed": "manual_snoozed"}
 OPEN_STATES = ("QUEUED", "READY", "BLOCKED", "FAILED")
 URGENT_DAYS = 3
+PER_EMPLOYER = 2
 
 
 def mark(repo: ApplicantRepository, opportunity_id: str, action: str, *, until: datetime | None = None,
@@ -40,7 +41,8 @@ def mark(repo: ApplicantRepository, opportunity_id: str, action: str, *, until: 
     return {"opportunity_id": opportunity_id, "action": action, "until": until.isoformat() if until else None}
 
 
-def build_digest(repo: ApplicantRepository, *, now: datetime | None = None, limit: int = 10) -> dict:
+def build_digest(repo: ApplicantRepository, *, now: datetime | None = None, limit: int = 10,
+                 per_employer: int = PER_EMPLOYER) -> dict:
     now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
     marks = ",".join("?" for _ in OPEN_STATES)
     rows = repo.conn.execute(f"""SELECT j.*, (SELECT MIN(created_at) FROM events e WHERE e.job_id=j.id) AS queued_at
@@ -69,16 +71,23 @@ def build_digest(repo: ApplicantRepository, *, now: datetime | None = None, limi
             "days_waiting": (now - queued_at).days if queued_at else 0,
             "fit_score": job.get("fit_score") or job.get("fit"), "kind": job.get("kind"),
             "conversion_signal": job.get("conversion_signal") or job.get("conversion"),
+            "lane": row["lane"], "flags": json.loads(row["flags_json"]),
         })
     items.sort(key=lambda item: (not item["urgent"], item["days_left"] if item["urgent"] else 0, -item["queue_score"]))
+    shown, per_company = [], {}
+    for item in items:
+        key = item["employer"].casefold()
+        if item["urgent"] or per_company.get(key, 0) < per_employer:  # urgent jobs are never hidden by the cap
+            per_company[key] = per_company.get(key, 0) + 1
+            shown.append(item)
     local = now.astimezone(IST)
     return {"date": local.date().isoformat(), "timezone": "Asia/Kolkata", "generated_at": local.isoformat(),
             "pending_total": len(items), "urgent_total": sum(item["urgent"] for item in items),
-            "expired_unapplied": expired, "snoozed": snoozed, "items": items[:limit]}
+            "expired_unapplied": expired, "snoozed": snoozed, "items": shown[:limit]}
 
 
 def render_markdown(digest: dict) -> str:
-    lines = [f"# Apply now — {digest['date']}", "",
+    lines = [f"# Apply now - {digest['date']}", "",
              f"{digest['pending_total']} jobs waiting for you ({digest['urgent_total']} closing within {URGENT_DAYS} days). "
              f"Showing top {len(digest['items'])}.", ""]
     if not digest["items"]:
@@ -87,11 +96,12 @@ def render_markdown(digest: dict) -> str:
         flag = "[URGENT] " if item["urgent"] else ""
         deadline = f"closes in {item['days_left']}d" if item["days_left"] is not None else "no deadline listed"
         extras = [deadline, f"waiting {item['days_waiting']}d"]
+        extras += [flag.replace("_", " ") for flag in item["flags"]]
         if item["fit_score"] is not None:
             extras.append(f"fit {item['fit_score']}")
         if item["conversion_signal"] not in (None, "unknown"):
             extras.append(f"conversion: {item['conversion_signal']}")
-        lines.extend([f"{number}. {flag}**{item['employer']} — {item['title']}**", f"   - {' · '.join(extras)}",
+        lines.extend([f"{number}. {flag}**{item['employer']} - {item['title']}**", f"   - {' | '.join(extras)}",
                       f"   - Apply: {item['application_url']}", f"   - Done? `scout-applicant mark {item['opportunity_id']} applied`", ""])
     if digest["expired_unapplied"]:
         lines.append(f"_{digest['expired_unapplied']} job(s) passed their deadline without being marked._")

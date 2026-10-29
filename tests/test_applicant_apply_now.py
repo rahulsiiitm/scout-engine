@@ -74,7 +74,7 @@ def test_limit_markdown_and_files(repo, tmp_path):
     result = write_digest(repo, tmp_path, now=NOW, limit=2)
     text = (tmp_path / "reports" / "apply-now-2026-10-29.md").read_text(encoding="utf-8")
     assert result["pending_total"] == 5
-    assert "Co4 — SWE 4" in text and "Co0" not in text
+    assert "Co4 - SWE 4" in text and "Co0" not in text
     assert "scout-applicant mark greenhouse:4 applied" in text
     assert "Nothing waiting" in render_markdown(build_digest(ApplicantRepository(tmp_path / "empty.sqlite3")))
 

@@ -69,7 +69,7 @@ def test_v3_ingest_is_idempotent_and_writes_only_private_ledger(tmp_path):
     data = _job(last_verified_utc=datetime.now(timezone.utc).isoformat())
     source.write_text(json.dumps({"version": 3, "opportunities": [data]}), encoding="utf-8")
     db = tmp_path / "private" / "applicant.sqlite3"
-    assert ingest_v3(source, db_path=db) == {"queued": 1, "skipped": 0, "duplicate": 0, "invalid": 0}
-    assert ingest_v3(source, db_path=db) == {"queued": 0, "skipped": 0, "duplicate": 1, "invalid": 0}
+    assert ingest_v3(source, db_path=db) == {"queued": 1, "skipped": 0, "duplicate": 0, "invalid": 0, "requeued": 0, "dropped": 0}
+    assert ingest_v3(source, db_path=db) == {"queued": 0, "skipped": 0, "duplicate": 1, "invalid": 0, "requeued": 0, "dropped": 0}
     assert db.exists()
 

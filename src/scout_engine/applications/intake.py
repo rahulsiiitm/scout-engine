@@ -17,11 +17,14 @@ def ingest_v3(path: str | Path = "data/opportunities.json", *, db_path: str | Pa
         raise ValueError("V3 ledger must be schema version 3 with an opportunities array")
     root = Path(os.getenv("APPLICANT_DATA_DIR", Path.home() / ".scout-applicant"))
     repo = ApplicantRepository(db_path or root / "applicant.sqlite3")
-    counts = {"queued": 0, "skipped": 0, "duplicate": 0, "invalid": 0}
+    counts = {"queued": 0, "skipped": 0, "duplicate": 0, "invalid": 0, "requeued": 0, "dropped": 0}
     now = datetime.now(timezone.utc)
     for item in raw["opportunities"]:
-        result = evaluate_eligibility(item, max_age_hours=max_age_hours, now=now)
-        outcome = repo.ingest(item, result.accepted, result.reason_codes, queue_score(item, result.score, now),)
+        result, lane = evaluate_eligibility(item, max_age_hours=max_age_hours, now=now), "auto"
+        if not result.accepted:
+            result, lane = evaluate_eligibility(item, max_age_hours=max_age_hours, now=now, lane="manual"), "manual"
+        outcome = repo.ingest(item, result.accepted, result.reason_codes, queue_score(item, result.score, now),
+                              lane=lane, flags=result.flags)
         counts[outcome] += 1
     repo.close()
     return counts
