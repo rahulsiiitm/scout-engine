@@ -9,8 +9,14 @@ import typer
 from .doctor import inspect_v3_ledger
 from .intake import ingest_v3
 from .repository import ApplicantRepository
+from .answers import check_claims, resolve_answer
+from .profile import ApprovedTemplate, EncryptedProfileStore, extract_resume_draft, verify_fact, _fernet
 
 app = typer.Typer(no_args_is_help=True, help="Scout Engine V4 application workflow")
+profile_app = typer.Typer(no_args_is_help=True)
+answer_app = typer.Typer(no_args_is_help=True)
+app.add_typer(profile_app, name="profile")
+app.add_typer(answer_app, name="answer")
 
 
 def _db():
@@ -55,6 +61,50 @@ def status():
         counts[item["state"]] = counts.get(item["state"], 0) + 1
     typer.echo(json.dumps({"states": counts}, sort_keys=True))
     repo.close()
+
+
+@profile_app.command("init")
+def profile_init(resume: Path = typer.Option(..., exists=True, readable=True, dir_okay=False)):
+    """Extract draft profile facts and require explicit per-field verification."""
+    _fernet()  # Fail before prompting for private values when encryption is not configured.
+    draft = extract_resume_draft(resume)
+    for field in ("name", "email", "phone", "degree", "school", "graduation_year", "github", "linkedin", "portfolio"):
+        fact = draft.facts.get(field)
+        value = typer.prompt(f"{field} (draft; verify or correct)", default=fact.value if fact else "", show_default=False)
+        if value and typer.confirm(f"Mark {field} as verified?", default=False):
+            verify_fact(draft, field, value)
+    EncryptedProfileStore().save(draft)
+    typer.echo(json.dumps({"saved": True, "verified_fields": sorted(k for k, v in draft.facts.items() if v.verified),
+                           "resume_sha256": draft.resume_sha256}, sort_keys=True))
+
+
+@answer_app.command("approve")
+def approve_answer(question: str = typer.Option(...), answer: str = typer.Option(...)):
+    """Save a reusable answer only after interactive approval."""
+    if not typer.confirm("Approve this exact answer template for reuse?", default=False):
+        raise typer.Exit(1)
+    store = EncryptedProfileStore()
+    profile = store.load()
+    profile.answer_templates.append(ApprovedTemplate(question=question, answer=answer))
+    store.save(profile)
+    typer.echo(json.dumps({"approved": True}))
+
+
+@answer_app.command("resolve")
+def resolve(question: str = typer.Option(...), option: list[str] | None = typer.Option(None)):
+    """Resolve a question from verified facts/templates or route it to HUMAN_ONLY."""
+    answer = resolve_answer(question, EncryptedProfileStore().load(), option)
+    typer.echo(json.dumps(answer.__dict__, sort_keys=True))
+
+
+@answer_app.command("check-claims")
+def claim_check(payload: Path = typer.Option(..., exists=True, readable=True, dir_okay=False)):
+    """Validate structured factual claims against verified profile fact IDs."""
+    claims = json.loads(payload.read_text(encoding="utf-8"))
+    valid, errors = check_claims(claims, EncryptedProfileStore().load())
+    typer.echo(json.dumps({"valid": valid, "errors": errors}, sort_keys=True))
+    if not valid:
+        raise typer.Exit(1)
 
 
 def main():

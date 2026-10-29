@@ -149,6 +149,11 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+!.env.example
+applicant-data/
+data/private-applicant/
+*.fernet
 .envrc
 .venv
 env/
