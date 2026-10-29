@@ -6,4 +6,5 @@
 | 2026-10-29 | Keep Phase 0 doctor available both as `scout-applicant doctor` and `scout-engine applicant doctor` during the initial integration. | The existing package is deployed around `scout-engine`; the standalone name is the V4 contract. |
 | 2026-10-29 | Use SQLite WAL, private external applicant data and dry-run default; no ATS is auto-allowed. | User-specified safe defaults. |
 | 2026-10-29 | Keep Greenhouse, Lever and Ashby blocked in the checked-in site-policy registry. | Official reviewed pages contain automation restrictions or do not establish candidate permission. Local fixtures remain available; no host was marked `auto_allowed`. |
+| 2026-10-29 | Use an in-container IST scheduler with 07:37 V3 discovery reference, 30-minute ingest delay, and 20:00 report time; keep deployment config DRY_RUN on a generic small VPS. | Uses requested timing and default low-cost target while avoiding an unapproved host choice or deployment. |
 

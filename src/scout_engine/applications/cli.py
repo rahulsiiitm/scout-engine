@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import signal
 import sys
 from pathlib import Path
 
@@ -15,6 +16,10 @@ from .answers import check_claims, resolve_answer
 from .profile import ApprovedTemplate, EncryptedProfileStore, extract_resume_draft, verify_fact, _fernet
 from .reconcile import export_confirmed
 from .gmail_sync import create_gmail_client, sync_messages
+from .reporting import write_daily_report
+from .backup import backup_database, restore_database
+from .health import inspect_health
+from .scheduler import run_worker
 
 app = typer.Typer(no_args_is_help=True, help="Scout Engine V4 application workflow")
 profile_app = typer.Typer(no_args_is_help=True)
@@ -65,6 +70,55 @@ def status():
         counts[item["state"]] = counts.get(item["state"], 0) + 1
     typer.echo(json.dumps({"states": counts}, sort_keys=True))
     repo.close()
+
+
+@app.command()
+def health():
+    """Check applicant database health and recovery state."""
+    repo = ApplicantRepository(_db())
+    result = inspect_health(repo)
+    typer.echo(json.dumps(result, sort_keys=True))
+    repo.close()
+    if not result["ok"]:
+        raise typer.Exit(1)
+
+
+@app.command()
+def report():
+    """Write today's private Markdown and JSON report from ledger records."""
+    repo = ApplicantRepository(_db())
+    try:
+        typer.echo(json.dumps(write_daily_report(repo), sort_keys=True))
+    finally:
+        repo.close()
+
+
+@app.command()
+def backup(destination: Path = typer.Option(..., "--destination")):
+    """Create an encrypted SQLite backup using the configured profile key."""
+    path = backup_database(_db(), destination)
+    typer.echo(json.dumps({"encrypted_backup": str(path)}, sort_keys=True))
+
+
+@app.command()
+def restore(archive: Path = typer.Option(...), destination: Path = typer.Option(...)):
+    """Restore and integrity-check an encrypted SQLite backup."""
+    path = restore_database(archive, destination)
+    typer.echo(json.dumps({"restored_database": str(path)}, sort_keys=True))
+
+
+@app.command()
+def worker(ledger: Path = typer.Option(Path("data/opportunities.json")),
+           schedule: Path = typer.Option(Path("config/applicant_schedule.yaml")),
+           poll_seconds: int = typer.Option(30, min=1)):
+    """Run restart-safe local schedule; does not submit applications."""
+    stop = False
+    def request_stop(signum, frame):
+        nonlocal stop
+        stop = True
+    signal.signal(signal.SIGTERM, request_stop)
+    signal.signal(signal.SIGINT, request_stop)
+    run_worker(_db(), ledger, schedule, poll_seconds=poll_seconds, stop_requested=lambda: stop)
 
 
 @app.command()

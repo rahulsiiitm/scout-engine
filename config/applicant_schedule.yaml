@@ -1,0 +1,6 @@
+version: 1
+timezone: Asia/Kolkata
+v3_discovery_time: "07:37"
+application_delay_minutes: 30
+report_time: "20:00"
+# The worker currently ingests and reports only; live processing stays disabled.

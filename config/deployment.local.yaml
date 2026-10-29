@@ -1,0 +1,4 @@
+mode: DRY_RUN
+data_dir: ./.applicant-data
+schedule: ./config/applicant_schedule.yaml
+submissions_enabled: false
