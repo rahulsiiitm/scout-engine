@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T10:31:27.715545+00:00",
+  "generated_at": "2026-11-29T10:29:29.259132+00:00",
   "counters": {
     "sources_attempted": 22,
-    "sources_succeeded": 19,
+    "sources_succeeded": 18,
     "fetched": 2392,
     "surfaced": 6,
     "new_qualified": 0,
     "new_conversion": 0,
     "suppressed": 2341,
     "duplicates": 1114,
-    "errors": 3,
-    "stale_updates": 6,
-    "policy_revalidated": 1563,
+    "errors": 4,
+    "stale_updates": 4,
+    "policy_revalidated": 1562,
     "policy_newly_suppressed": 0
   },
   "suppression_reasons": {

@@ -115,7 +115,7 @@
       "surfaced": 4,
       "applied": 1,
       "interviews": 0,
-      "stale_or_expired": 459,
+      "stale_or_expired": 461,
       "qualified_yield": 0.003
     },
     {
@@ -129,7 +129,7 @@
     },
     {
       "source": "career_page",
-      "known": 357,
+      "known": 358,
       "surfaced": 0,
       "applied": 0,
       "interviews": 0,

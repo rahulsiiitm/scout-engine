@@ -272,3 +272,7 @@ Only source failures, access problems, and material run warnings belong here.
 | 2026-11-28 16:00 | career:google.com | adapter error: Google: robots.txt disallows https://www.google.com/about/careers/applications/jobs/results/ |
 | 2026-11-28 16:01 | career:nvidia.com | adapter error: NVIDIA: robots.txt disallows https://jobs.nvidia.com/ |
 | 2026-11-28 16:01 | career:qualcomm.com | adapter error: Qualcomm: robots.txt disallows https://careers.qualcomm.com/careers |
+| 2026-11-29 15:58 | career:google.com | adapter error: Google: robots.txt disallows https://www.google.com/about/careers/applications/jobs/results/ |
+| 2026-11-29 15:58 | career:kawaspace.com | adapter error: Kawa Space: career index exceeded response cap and no robots-permitted sitemap job URLs were found |
+| 2026-11-29 15:59 | career:nvidia.com | adapter error: NVIDIA: robots.txt disallows https://jobs.nvidia.com/ |
+| 2026-11-29 15:59 | career:qualcomm.com | adapter error: Qualcomm: robots.txt disallows https://careers.qualcomm.com/careers |
