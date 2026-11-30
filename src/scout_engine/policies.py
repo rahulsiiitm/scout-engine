@@ -101,16 +101,21 @@ def graduation_gate(opportunity: Opportunity, candidate_graduation_year: int | N
 
 
 def research_gate(opportunity: Opportunity, candidate_has_publications: bool = False) -> GateResult:
-    # A PhD/doctoral title is explicit eligibility evidence even when upstream
-    # JSON-LD does not populate the research-heavy/publication flags.
-    if re.search(
-        r"\b(?:ph\.?\s*d\.?|doctoral)\b",
-        opportunity.title,
-        flags=re.IGNORECASE,
-    ):
+    """
+    Evaluate whether an opportunity should be blocked based on research requirements.
+
+    The gate blocks an opportunity when:
+    * The role title explicitly mentions PhD or doctoral candidates.
+    * The role requires publications/research credentials and the candidate lacks them.
+    """
+    title = opportunity.title or ""
+    # Block PhD/doctoral titles regardless of other flags.
+    if re.search(r"\b(?:ph\.?\s*d\.?|doctoral)\b", title, flags=re.IGNORECASE):
         return GateResult(False, "role title explicitly targets PhD/doctoral candidates")
+    # If the role is not research‑heavy and does not require publications, allow.
     if not opportunity.research_heavy and not opportunity.requires_publications:
         return GateResult(True)
+    # If publications are required but candidate lacks them, block.
     if opportunity.requires_publications and not candidate_has_publications:
         return GateResult(False, "role materially expects publications/research credentials")
     return GateResult(True)
