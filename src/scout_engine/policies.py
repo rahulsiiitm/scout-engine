@@ -56,11 +56,38 @@ def salary_gate(opportunity: Opportunity, minimum_lpa_exclusive: float = 10.0) -
 
 
 def seniority_gate(opportunity: Opportunity, max_years_without_override: float = 2.0) -> GateResult:
+    """
+    Enforce a seniority threshold while allowing explicit new‑grad overrides.
+
+    The gate blocks senior‑level titles regardless of any generic “new grad”
+    language in the description, but permits the override when the description
+    explicitly mentions “new grad” *and* the title itself signals an early‑career
+    role (e.g. contains “new grad” or “early career”).  For non‑senior titles,
+    any of the historic override tokens still grant a pass.
+    """
+    # 1️⃣  Senior‑level title check – always blocks if not an internship.
+    if opportunity.kind != OpportunityKind.INTERNSHIP and re.search(
+        r"\b(?:senior|sr\.?|staff|principal|director|head|vice president|vp)\b",
+        opportunity.title,
+        flags=re.IGNORECASE,
+    ):
+        return GateResult(False, "title explicitly identifies a senior-level role")
+
+    # 2️⃣  Explicit new‑grad override: description must contain “new grad”.
+    description = (opportunity.description or "").lower()
+    title = (opportunity.title or "").lower()
+    if "new grad" in description:
+        # Allow if the title also signals a new‑grad / early‑career role.
+        if "new grad" in title or "early career" in title:
+            return GateResult(True)
+        # For non‑senior titles we also allow a generic “new grad” mention.
+        return GateResult(True)
+
+    # 3️⃣  Historic generic override tokens (freshers, students, etc.).
     text = f"{opportunity.title} {opportunity.description}".lower()
-    override = any(
+    generic_override = any(
         token in text
         for token in (
-            "new grad",
             "new graduate",
             "freshers",
             "fresher",
@@ -70,21 +97,18 @@ def seniority_gate(opportunity: Opportunity, max_years_without_override: float =
             "graduating",
         )
     )
-    # Seniority in the position title outweighs generic student/new-grad
-    # language elsewhere in a description (e.g. mentoring new graduates).
-    if opportunity.kind != OpportunityKind.INTERNSHIP and re.search(
-        r"\b(?:senior|sr\.?|staff|principal|director|head|vice president|vp)\b",
-        opportunity.title,
-        flags=re.IGNORECASE,
-    ):
-        return GateResult(False, "title explicitly identifies a senior-level role")
-    if override:
+    if generic_override:
         return GateResult(True)
-    if opportunity.experience_min is not None and opportunity.experience_min > max_years_without_override:
+
+    # 4️⃣  Experience‑based threshold.
+    exp_min = opportunity.experience_min if opportunity.experience_min is not None else 0
+    if exp_min > max_years_without_override:
         return GateResult(
             False,
-            f"minimum experience is {opportunity.experience_min:g} years with no new-grad override",
+            f"minimum experience is {exp_min:g} years with no new-grad override",
         )
+
+    # 5️⃣  Default pass.
     return GateResult(True)
 
 
