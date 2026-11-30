@@ -1,28 +1,29 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T10:29:29.259132+00:00",
+  "generated_at": "2026-11-30T11:37:08.793215+00:00",
   "counters": {
     "sources_attempted": 22,
-    "sources_succeeded": 18,
+    "sources_succeeded": 19,
     "fetched": 2392,
     "surfaced": 6,
     "new_qualified": 0,
     "new_conversion": 0,
-    "suppressed": 2341,
-    "duplicates": 1114,
-    "errors": 4,
-    "stale_updates": 4,
-    "policy_revalidated": 1562,
+    "suppressed": 2342,
+    "duplicates": 1116,
+    "errors": 3,
+    "stale_updates": 3,
+    "policy_revalidated": 1568,
     "policy_newly_suppressed": 0
   },
   "suppression_reasons": {
     "minimum experience is 5 years with no new-grad override": 8,
     "role materially expects publications/research credentials": 8,
-    "fit score 4.5 below 6.0": 11,
-    "fit score 4.0 below 6.0": 7,
-    "full-time compensation is missing or unverified": 2284,
+    "fit score 4.5 below 6.0": 12,
+    "fit score 4.0 below 6.0": 5,
+    "full-time compensation is missing or unverified": 2285,
     "title explicitly identifies a non-engineering career track": 18,
     "minimum experience is 7 years with no new-grad override": 1,
-    "role title explicitly targets PhD/doctoral candidates": 4
+    "role title explicitly targets PhD/doctoral candidates": 4,
+    "posting explicitly targets graduation year(s) 2029; candidate is 2027": 1
   }
 }
