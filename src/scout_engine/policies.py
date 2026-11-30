@@ -78,6 +78,8 @@ def seniority_gate(opportunity: Opportunity, max_years_without_override: float =
         flags=re.IGNORECASE,
     ):
         return GateResult(False, "title explicitly identifies a senior-level role")
+    if opportunity.experience_min is not None and opportunity.experience_min > 3:
+        return GateResult(False, "senior-level")
     if override:
         return GateResult(True)
     if opportunity.experience_min is not None and opportunity.experience_min > max_years_without_override:
