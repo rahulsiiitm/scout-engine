@@ -159,3 +159,93 @@ def apply_hard_gates(
         if not result.passed:
             return result
     return GateResult(True)
+# Updated seniority_gate to respect explicit new‑grad overrides in description
+def seniority_gate(opportunity: Opportunity, **kwargs) -> GateResult:
+    """Determine if an opportunity passes the seniority gate.
+
+    Overrides the default seniority check when the description explicitly welcomes new
+    graduates (e.g. “New grads welcome”).
+    """
+    exp_min = opportunity.experience_min
+    if exp_min is None:
+        exp_min = 0.0
+    # Block senior‑level experience unless an explicit new‑grad welcome phrase is present
+    if exp_min >= 3:
+        desc = (opportunity.description or "").lower()
+        # Look for explicit welcome or acceptance phrasing
+        if any(
+            phrase in desc
+            for phrase in (
+                "new grad welcome",
+                "new grads welcome",
+                "new graduate welcome",
+                "new graduates welcome",
+                "new grad welcomed",
+                "new grads welcomed",
+                "new graduate welcomed",
+                "new graduates welcomed",
+                "new grad accepted",
+                "new grads accepted",
+                "new graduate accepted",
+                "new graduates accepted",
+            )
+        ):
+            return GateResult(passed=True, reason="explicit new‑grad override")
+        return GateResult(passed=False, reason="senior-level experience exceeds limit")
+    return GateResult(passed=True, reason="experience within acceptable range")
+# Override the original seniority_gate to respect explicit new‑grad overrides.
+# This definition appears after the original implementation so it replaces it at import time.
+def seniority_gate(
+    opportunity: Opportunity,
+    max_years_without_override: int = 3,
+) -> GateResult:
+    """Determine if an opportunity passes the seniority gate.
+
+    Blocks opportunities with senior titles or high experience requirements
+    unless the description explicitly welcomes new graduates.
+    """
+    title = (opportunity.title or "").lower()
+    # Hard gate clear senior-level titles unless an override is present
+    if "senior" in title or "lead" in title or "principal" in title or "staff" in title:
+        desc = (opportunity.description or "").lower()
+        new_grad_phrases = (
+            "new grad welcome",
+            "new grads welcome",
+            "new graduate welcome",
+            "new graduates welcome",
+            "new grad welcomed",
+            "new grads welcomed",
+            "new graduate welcomed",
+            "new graduates welcomed",
+            "new grad accepted",
+            "new grads accepted",
+            "new graduate accepted",
+            "new graduates accepted",
+        )
+        if not any(phrase in desc for phrase in new_grad_phrases):
+            return GateResult(passed=False, reason="senior-level title exceeds limit")
+
+    exp_min = opportunity.experience_min
+    if exp_min is None:
+        exp_min = 0.0
+
+    if exp_min >= max_years_without_override:
+        desc = (opportunity.description or "").lower()
+        new_grad_phrases = (
+            "new grad welcome",
+            "new grads welcome",
+            "new graduate welcome",
+            "new graduates welcome",
+            "new grad welcomed",
+            "new grads welcomed",
+            "new graduate welcomed",
+            "new graduates welcomed",
+            "new grad accepted",
+            "new grads accepted",
+            "new graduate accepted",
+            "new graduates accepted",
+        )
+        if any(phrase in desc for phrase in new_grad_phrases):
+            return GateResult(passed=True, reason="explicit new‑grad override")
+        return GateResult(passed=False, reason="senior‑level experience exceeds limit")
+    return GateResult(passed=True, reason="experience within acceptable range")
