@@ -62,6 +62,7 @@ def seniority_gate(opportunity: Opportunity, max_years_without_override: float =
         for token in (
             "new grad",
             "new graduate",
+            "new graduates",
             "freshers",
             "fresher",
             "0-2 years",
