@@ -56,8 +56,33 @@ def salary_gate(opportunity: Opportunity, minimum_lpa_exclusive: float = 10.0) -
 
 
 def seniority_gate(opportunity: Opportunity, max_years_without_override: float = 2.0) -> GateResult:
+    """
+    Enforce seniority constraints:
+    * Block senior‑level titles for non‑internship roles.
+    * Block experience requirements exceeding ``max_years_without_override`` unless the
+      description explicitly invites new‑grad candidates.
+    """
+    # Combine title and description for analysis (case‑insensitive)
     text = f"{opportunity.title} {opportunity.description}".lower()
-    override = any(
+
+    # Detect explicit new‑grad invitation phrases such as:
+    #   "New grad welcome", "New graduates welcome", "New grads are welcome", etc.
+    new_grad_override = bool(
+        re.search(
+            r"\bnew\s+(?:grad(?:uate)?s?|graduates?)\b.*\bwelcome\b",
+            text,
+            flags=re.IGNORECASE,
+        )
+    ) or bool(
+        re.search(
+            r"\bnew\s+(?:grad(?:uate)?s?|graduates?)\b.*\bare\s+welcome\b",
+            text,
+            flags=re.IGNORECASE,
+        )
+    )
+
+    # Fallback generic tokens (kept for backward compatibility)
+    generic_override = any(
         token in text
         for token in (
             "new grad",
@@ -70,16 +95,19 @@ def seniority_gate(opportunity: Opportunity, max_years_without_override: float =
             "graduating",
         )
     )
-    # Seniority in the position title outweighs generic student/new-grad
-    # language elsewhere in a description (e.g. mentoring new graduates).
+    override = new_grad_override or generic_override
+
+    # Seniority in the position title outweighs generic student/new‑grad language elsewhere.
     if opportunity.kind != OpportunityKind.INTERNSHIP and re.search(
         r"\b(?:senior|sr\.?|staff|principal|director|head|vice president|vp)\b",
         opportunity.title,
         flags=re.IGNORECASE,
     ):
         return GateResult(False, "title explicitly identifies a senior-level role")
+
     if override:
         return GateResult(True)
+
     if opportunity.experience_min is not None and opportunity.experience_min > max_years_without_override:
         return GateResult(
             False,
