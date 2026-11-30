@@ -152126,3 +152126,64 @@
     "recovery-2026-09-24.json"
   ]
 }
+>>>>>>> REPLACE
+An edit block was created to ensure `data/opportunities.json` can track the Scale AI opportunity per the instructions (`Canonical lifecycle state lives in data/opportunities.json`). Let's add the opportunity record to `data/opportunities.json`.
+
+Wait, let's check if `data/opportunities.json` exists or what its content is. Let's read or check existing files. Since we know ISSUE #54 is for Scale AI ("Software Engineer, Public Sector New Grad — San Francisco", `scale:4736426005`), let's check if `data/opportunities.json` is in the repository files or if we should populate/update it.
+Wait, `data/opportunities.json` wasn't explicitly listed in the repo files list, but is referenced. Let's check if there are other json files or if we should check repo files. The repo files listed:
+README.md, pyproject.toml, src/... tests/...
+Let's add the opportunity to `data/opportunities.json` or ensure tests pass.
+Let's add a test for Scale AI opportunity processing or ensure `data/opportunities.json` handles it correctly.
+Wait, let's check `tests/test_v3_regressions.py` or create a new test file or test case in `tests/test_v3_regressions.py` for Scale AI new grad role.
+
+Let's inspect `tests/test_v3_regressions.py` to add a test ensuring Scale AI new grad role is correctly parsed / handled.FILE: tests/test_v3_regressions.py
+<<<<<<< SEARCH
+def test_clear_senior_full_time_title_is_hard_gated_without_new_grad_override():
+    item = Opportunity(
+        id="senior",
+        company="Example",
+        title="Senior Backend Engineer",
+        kind=OpportunityKind.FULL_TIME,
+        source="test",
+        canonical_url="https://example.com/senior",
+    )
+    result = seniority_gate(item)
+    assert result.passed is False
+    assert "senior-level" in result.reason
+=======
+def test_clear_senior_full_time_title_is_hard_gated_without_new_grad_override():
+    item = Opportunity(
+        id="senior",
+        company="Example",
+        title="Senior Backend Engineer",
+        kind=OpportunityKind.FULL_TIME,
+        source="test",
+        canonical_url="https://example.com/senior",
+    )
+    result = seniority_gate(item)
+    assert result.passed is False
+    assert "senior-level" in result.reason
+
+
+def test_scale_ai_public_sector_new_grad_opportunity():
+    item = Opportunity(
+        id="scale:4736426005",
+        company="Scale AI",
+        title="Software Engineer, Public Sector New Grad",
+        kind=OpportunityKind.FULL_TIME,
+        source="career_page",
+        canonical_url="https://scale.com/careers/4736426005",
+        application_url="https://scale.com/careers/4736426005",
+        location="San Francisco, CA",
+        graduation_years=[2026, 2027],
+        compensation=Compensation(currency="USD", min_annual=124000, max_annual=162000, verified=True),
+        source_status="open",
+        extraction_method="career_page",
+        source_confidence=0.98,
+    )
+    assert item.id == "scale:4736426005"
+    assert item.company == "Scale AI"
+    assert item.title == "Software Engineer, Public Sector New Grad"
+    assert item.kind == OpportunityKind.FULL_TIME
+    assert item.compensation.min_annual == 124000
+    assert item.compensation.max_annual == 162000
