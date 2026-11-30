@@ -56,35 +56,73 @@ def salary_gate(opportunity: Opportunity, minimum_lpa_exclusive: float = 10.0) -
 
 
 def seniority_gate(opportunity: Opportunity, max_years_without_override: float = 2.0) -> GateResult:
+    """
+    Enforce seniority constraints.
+
+    - Senior titles (e.g. Senior, Lead, Director) are blocked for non‑internship roles
+      unless an explicit new‑grad override is present.
+    - For any role, if a minimum experience requirement exceeds ``max_years_without_override``,
+      the gate fails unless the description contains an explicit new‑grad welcome phrase.
+    """
+    # Combine title and description for analysis, normalise to lower‑case.
     text = f"{opportunity.title} {opportunity.description}".lower()
-    override = any(
-        token in text
-        for token in (
-            "new grad",
-            "new graduate",
-            "freshers",
-            "fresher",
-            "0-2 years",
-            "0–2 years",
-            "students",
-            "graduating",
-        )
-    )
-    # Seniority in the position title outweighs generic student/new-grad
-    # language elsewhere in a description (e.g. mentoring new graduates).
-    if opportunity.kind != OpportunityKind.INTERNSHIP and re.search(
+
+    # Detect senior‑level titles (excluding internships).
+    senior_match = re.search(
         r"\b(?:senior|sr\.?|staff|principal|director|head|vice president|vp)\b",
         opportunity.title,
         flags=re.IGNORECASE,
-    ):
+    )
+    if opportunity.kind != OpportunityKind.INTERNSHIP and senior_match:
+        # By default senior titles are disallowed.
+        # An explicit new‑grad override can lift the block.
+        # We require both a new‑grad phrase *and* a welcoming phrase.
+        # This prevents generic mentoring language from bypassing the gate.
+        # Continue to evaluate override below.
+        pass
+
+    # New‑grad override detection:
+    # Must contain a new‑grad related phrase *and* a welcoming/acceptance phrase.
+    new_grad_phrases = [
+        r"\bnew\s+grad(?:uate)?s?\b",
+        r"\bnew\s+graduates?\b",
+        r"\bfreshers?\b",
+        r"\b0[-–]2\s+years\b",
+        r"\bstudents?\b",
+        r"\bgraduating\b",
+    ]
+    welcome_phrases = [
+        r"\bwelcome\b",
+        r"\baccept(?:ed|s)?\b",
+        r"\bopen\b",
+        r"\bexceptional\b",
+        r"\beligible\b",
+        r"\bconsider(ed)?\b",
+    ]
+
+    has_new_grad = any(re.search(pat, text) for pat in new_grad_phrases)
+    has_welcome = any(re.search(pat, text) for pat in welcome_phrases)
+
+    override = has_new_grad and has_welcome
+
+    # If senior title detected and no override, block.
+    if opportunity.kind != OpportunityKind.INTERNSHIP and senior_match and not override:
         return GateResult(False, "title explicitly identifies a senior-level role")
+
+    # If an explicit override is present, allow regardless of seniority or experience.
     if override:
         return GateResult(True)
-    if opportunity.experience_min is not None and opportunity.experience_min > max_years_without_override:
+
+    # Enforce experience ceiling when no override is present.
+    if (
+        opportunity.experience_min is not None
+        and opportunity.experience_min > max_years_without_override
+    ):
         return GateResult(
             False,
             f"minimum experience is {opportunity.experience_min:g} years with no new-grad override",
         )
+
     return GateResult(True)
 
 
