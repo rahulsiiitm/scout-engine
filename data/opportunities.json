@@ -152126,3 +152126,44 @@
     "recovery-2026-09-24.json"
   ]
 }
+[
+  {
+    "id": "greenboard:software-engineer-2027-grads",
+    "company": "Greenboard",
+    "title": "Software Engineer 2027 Grads",
+    "kind": "full_time",
+    "source": "career_page",
+    "canonical_url": "https://www.greenboard.com/careers",
+    "application_url": "https://www.greenboard.com/careers",
+    "description": "Python, AI/ML projects, cloud infrastructure and evidence of independently shipping products are explicit requirements. Work includes AI agents, high-volume message systems and core data infrastructure, with unusually high ownership for a graduate role.",
+    "location": "New York, NY",
+    "remote": false,
+    "workplace_type": "onsite",
+    "experience_min": 0,
+    "experience_max": 1,
+    "graduation_years": [2027],
+    "stage": "qualified",
+    "fit_score": 9.1,
+    "confidence_score": 0.94,
+    "priority_score": 9.2,
+    "source_confidence": 0.95,
+    "source_status": "open",
+    "extraction_method": "manual",
+    "verified_open": "2026-09-24",
+    "compensation": {
+      "currency": "USD",
+      "min_annual": 130000,
+      "max_annual": 150000,
+      "verified": true,
+      "source": "official careers page",
+      "converted_min_annual_inr": 1244633,
+      "fx_rate": 95.741,
+      "fx_rate_date": "2026-09-23",
+      "fx_source": "ECB"
+    },
+    "metadata": {
+      "verified_open": "2026-09-24",
+      "evidence_matches": ["python", "ai", "ml", "cloud"]
+    }
+  }
+]
