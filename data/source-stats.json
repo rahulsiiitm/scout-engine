@@ -111,25 +111,25 @@
     },
     {
       "source": "ashby",
-      "known": 1321,
+      "known": 1335,
       "surfaced": 4,
       "applied": 1,
       "interviews": 0,
-      "stale_or_expired": 463,
+      "stale_or_expired": 489,
       "qualified_yield": 0.003
     },
     {
       "source": "greenhouse",
-      "known": 830,
+      "known": 841,
       "surfaced": 2,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 298,
+      "stale_or_expired": 300,
       "qualified_yield": 0.002
     },
     {
       "source": "career_page",
-      "known": 367,
+      "known": 371,
       "surfaced": 0,
       "applied": 0,
       "interviews": 0,
