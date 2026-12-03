@@ -9,10 +9,52 @@ greenhouse:
   # Official employer-owned board; bypasses Anthropic's >2 MB HTML careers index.
   - company: Anthropic
     board: anthropic
-lever: []
+  # India employers. Boards checked against the public APIs on 2026-12-03.
+  - company: Groww
+    board: groww
+  - company: Razorpay
+    board: razorpaysoftwareprivatelimited
+  - company: Rubrik
+    board: rubrik
+  - company: HackerRank
+    board: hackerrank
+  - company: Druva
+    board: druva
+  - company: InMobi
+    board: inmobi
+  - company: Observe.AI
+    board: observeai
+  - company: HighRadius
+    board: highradius
+  - company: Zenoti
+    board: zenoti
+lever:
+  - company: Paytm
+    site: paytm
+  - company: Meesho
+    site: meesho
+  - company: Zeta
+    site: zeta
+  - company: FamPay
+    site: fampay
+  - company: Hevo Data
+    site: hevodata
+  - company: CRED
+    site: cred
+  - company: Mindtickle
+    site: mindtickle
 workable: []
-smartrecruiters: []
+smartrecruiters:
+  - company: Freshworks
+    identifier: Freshworks
+  - company: Swiggy
+    identifier: Swiggy
 ashby:
+  # Same name as the career registry entry, so the structured board replaces it.
+  - company: Sarvam AI
+    board: sarvam
+  - company: Atlan
+    board: atlan
   - company: AiStudio
     board: aistudio
   - company: OpenAI
