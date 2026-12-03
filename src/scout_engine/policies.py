@@ -104,7 +104,7 @@ def research_gate(opportunity: Opportunity, candidate_has_publications: bool = F
     # A PhD/doctoral title is explicit eligibility evidence even when upstream
     # JSON-LD does not populate the research-heavy/publication flags.
     if re.search(
-        r"\b(?:ph\.?\s*d\.?|doctoral)\b",
+        r"\b(?:ph\.?\s*d\.?|phd|doctoral)\b",
         opportunity.title,
         flags=re.IGNORECASE,
     ):
