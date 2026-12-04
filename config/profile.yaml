@@ -1,105 +1,31 @@
+# Example profile. Do not put personal details here if your repository is public.
+#
+# Your real profile can live in either place, and wins over this file:
+#   * on GitHub: a repository secret named SCOUT_PROFILE containing this YAML
+#   * on your PC: config/profile.local.yaml (ignored by Git)
 version: 2
 
 candidate:
-  graduation_year: 2027
-  degree: "B.Tech CSE (AI & Data Science)"
-  school: "IIIT Manipur"
-  career_stage: "final_year"
+  graduation_year: null        # e.g. 2027; postings that name other years are then hidden
+  career_stage: "early_career"
 
 roles:
-  primary:
-    - applied_ai
-    - ml_engineer
-    - backend_engineer
-    - sde
-    - robotics_perception
-  secondary:
-    - ai_reliability
-    - ml_infrastructure
+  primary: [applied_ai, ml_engineer, backend_engineer, sde, robotics_perception]
+  secondary: [ai_reliability, ml_infrastructure]
 
 skills:
-  strong:
-    - python
-    - fastapi
-    - pytorch
-    - rag
-    - llm_orchestration
-    - docker
-    - computer_vision
-  working:
-    - cpp
-    - ros
-    - qdrant
-    - flask
-    - flutter
-    - faiss
+  strong: [python, pytorch, docker]
+  working: [cpp, ros]
 
-evidence:
-  python:
-    - "Magic Hour production subtitle pipeline"
-    - "IIT Roorkee SUTRA backend"
-    - "VidChain multimodal video framework"
-  fastapi:
-    - "Production and project API work"
-  pytorch:
-    - "Applied ML and computer-vision work"
-  rag:
-    - "IIT Roorkee SUTRA knowledge assistant"
-    - "AgriHive / retrieval-oriented AI projects"
-  llm_orchestration:
-    - "Magic Hour creative planning and AI evaluation"
-    - "RAG/agent workflows"
-  computer_vision:
-    - "VidChain"
-    - "AgriHive disease detection"
-    - "Magic Hour visual analysis"
-  docker:
-    - "Deployment and reproducible backend workflows"
-  cpp:
-    - "Systems/DSA and robotics-oriented work"
-  ros:
-    - "Robotics and perception project work"
+# Project names that back up each skill. They raise the fit score and are never published
+# unless output.store_evidence is turned on in config/sources.yaml.
+evidence: {}
 
 constraints:
-  full_time_min_lpa_exclusive: 10
-  require_verified_full_time_compensation: true
+  full_time_min_lpa_exclusive: 10     # pay floor in lakh INR, used when pay is stated
   research_publications: false
   max_years_experience_without_explicit_new_grad_override: 2
 
-career_search:
-  daily_actionable_target: 10
-  quality_first: true
-  count_competitions_toward_target: false
-  preferred_outcomes:
-    - new_grad_full_time
-    - internship_with_ppo
-    - internship_with_full_time_conversion
-  full_time:
-    graduation_compatible: true
-    preferred_start_after: "2026-12-01"
-    allowed_experience_years: "0-2"
-  internships:
-    final_year_eligible: true
-    prefer_duration_months: "4-6"
-    prefer_explicit_ppo: true
-    prefer_full_time_conversion_language: true
-  search_expansion_when_below_target:
-    - adjacent_backend_platform_roles
-    - ml_infrastructure
-    - forward_deployed_engineering
-    - ai_reliability_and_evals
-    - computer_vision_perception
-    - remote_global_startups
-  never_fill_quota_with_weak_matches: true
-
 locations:
-  preferred:
-    - India
-    - Remote
-    - Japan
-    - San Francisco
+  preferred: [Europe, Remote, New York, Singapore, Sydney]
   remote_worldwide: true
-
-availability:
-  full_time_after: "2026-12-01"
-  internships_now: true

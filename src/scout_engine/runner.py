@@ -13,7 +13,7 @@ from .engine import EngineConfig, evaluate
 from .enrich import enrich_opportunity
 from .europe import classify, compact_descriptions
 from .github_sync import GitHubClient
-from .maintenance import append_to_archive, split_archivable, trim_lines
+from .maintenance import append_to_archive, prune_reports, split_archivable, trim_lines
 from .models import Decision, Opportunity, Stage
 from .policies import apply_hard_gates
 from .sources import AshbyAdapter, CareerPageAdapter, GreenhouseAdapter, LeverAdapter, PersonioAdapter, SmartRecruitersAdapter, WorkableAdapter
@@ -509,6 +509,10 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
         list(by_id.values()), older_than_days=int(maintenance.get("archive_closed_after_days", 30))
     )
     compact_descriptions(keep)
+    if not source_cfg.get("output", {}).get("store_evidence", False):
+        # Evidence names the candidate's own projects; the ledger may be public.
+        for item in keep:
+            item.evidence = {}
     if archive:
         # Archive first: if saving then fails, nothing has been lost.
         append_to_archive(archive)
@@ -520,6 +524,7 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
     trim_lines("run-log.md", keep=int(maintenance.get("keep_run_log_entries", 500)), header_until="| ---")
     record_health(source_results)
     _write_scan_snapshot(counters, suppression_reasons)
+    prune_reports("daily", keep=int(maintenance.get("keep_daily_reports", 14)))
     Path("data/scan-stats.json").write_text(
         json.dumps(
             {

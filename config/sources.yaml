@@ -126,10 +126,15 @@ maintenance:
   archive_closed_after_days: 30
   keep_suppression_entries: 2000
   keep_run_log_entries: 500
+  keep_daily_reports: 14
 
 output:
   # Off: the jobs/ tables replace one public issue per job, which drew unwanted pull requests.
   create_issues: false
+  # Pages to build. Remove any you do not want.
+  regions: [eu, new_york, singapore, sydney, nearby]
+  # Keep false in a public repository: evidence names your projects.
+  store_evidence: false
   repository: rahulsiiitm/scout-engine
   digest_issue_title: "📡 Digest — Daily Scout Summary"
   labels: [job, hackathon, urgent, high-fit]

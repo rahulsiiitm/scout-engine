@@ -54,6 +54,15 @@ def append_to_archive(opportunities: list[Opportunity], directory: str | Path = 
     return path
 
 
+def prune_reports(directory: str | Path, *, keep: int) -> int:
+    """Keep only the newest dated reports; older ones remain in Git history."""
+    reports = sorted(Path(directory).glob("*.md"))
+    old = reports[:-keep] if keep > 0 else []
+    for path in old:
+        path.unlink()
+    return len(old)
+
+
 def trim_lines(path: str | Path, *, keep: int, header_until: str | None = None) -> int:
     """Keep the newest `keep` entries (after an optional header). Older ones remain in Git history."""
     target = Path(path)
