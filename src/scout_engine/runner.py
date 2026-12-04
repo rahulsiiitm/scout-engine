@@ -13,9 +13,11 @@ from .engine import EngineConfig, evaluate
 from .enrich import enrich_opportunity
 from .europe import classify, compact_descriptions
 from .github_sync import GitHubClient
+from .maintenance import append_to_archive, split_archivable, trim_lines
 from .models import Decision, Opportunity, Stage
 from .policies import apply_hard_gates
 from .sources import AshbyAdapter, CareerPageAdapter, GreenhouseAdapter, LeverAdapter, PersonioAdapter, SmartRecruitersAdapter, WorkableAdapter
+from .source_health import record_health
 from .sources.base import SourceAdapter
 from .state import OpportunityStore
 
@@ -291,6 +293,7 @@ def _write_scan_snapshot(counters: dict[str, int], reasons: Counter[str]) -> Non
         f"- Sources succeeded/attempted: **{counters.get('sources_succeeded', 0)}/{counters.get('sources_attempted', 0)}**",
         f"- Source errors: **{counters.get('errors', 0)}**",
         f"- Stale-state updates: **{counters.get('stale_updates', 0)}**",
+        f"- Long-closed records archived: **{counters.get('archived', 0)}**",
         f"- Existing active career records revalidated: **{counters.get('policy_revalidated', 0)}**",
         f"- Existing records newly blocked by hard gates: **{counters.get('policy_newly_suppressed', 0)}**",
         "",
@@ -359,7 +362,9 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
         "policy_revalidated": 0,
         "policy_newly_suppressed": 0,
         "out_of_scope": 0,
+        "archived": 0,
     }
+    source_results: dict[str, int | None] = {}
     suppression_reasons: Counter[str] = Counter()
     surfaced_this_run: list[Opportunity] = []
     successful_keys: set[str] = set()
@@ -374,10 +379,12 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
                 raise TypeError(f"adapter returned {type(fetched).__name__}, expected list")
         except Exception as exc:
             counters["errors"] += 1
+            source_results[adapter.source_key] = None
             _append_run_log(adapter.source_key, f"adapter error: {exc}")
             continue
 
         counters["sources_succeeded"] += 1
+        source_results[adapter.source_key] = len(fetched)
         closure_keys = _closure_evidence_keys(adapter, fetched)
         successful_keys.update(closure_keys)
         counters["fetched"] += len(fetched)
@@ -497,8 +504,21 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
             "policy_revalidation",
             f"re-applied current hard gates to {checked} active career records; newly suppressed {newly_suppressed}",
         )
-    compact_descriptions(list(by_id.values()))
-    store.save(list(by_id.values()))
+    maintenance = source_cfg.get("maintenance", {})
+    keep, archive = split_archivable(
+        list(by_id.values()), older_than_days=int(maintenance.get("archive_closed_after_days", 30))
+    )
+    compact_descriptions(keep)
+    if archive:
+        # Archive first: if saving then fails, nothing has been lost.
+        append_to_archive(archive)
+        store.save(keep, archived_ids={item.id for item in archive})
+    else:
+        store.save(keep)
+    counters["archived"] = len(archive)
+    trim_lines("data/suppressions.jsonl", keep=int(maintenance.get("keep_suppression_entries", 2000)))
+    trim_lines("run-log.md", keep=int(maintenance.get("keep_run_log_entries", 500)), header_until="| ---")
+    record_health(source_results)
     _write_scan_snapshot(counters, suppression_reasons)
     Path("data/scan-stats.json").write_text(
         json.dumps(

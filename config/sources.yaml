@@ -122,6 +122,11 @@ state:
   all_timestamps_utc: true
   display_timezone: Asia/Kolkata
 
+maintenance:
+  archive_closed_after_days: 30
+  keep_suppression_entries: 2000
+  keep_run_log_entries: 500
+
 output:
   # Off: the jobs/ tables replace one public issue per job, which drew unwanted pull requests.
   create_issues: false
