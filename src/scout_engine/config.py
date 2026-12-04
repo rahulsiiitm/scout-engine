@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from pathlib import Path
 from typing import Any
 
@@ -11,8 +12,15 @@ def load_yaml(path: str | Path) -> dict[str, Any]:
 
 
 def load_profile(path: str | Path = "config/profile.yaml") -> dict[str, Any]:
-    data = load_yaml(path)
-    return data
+    """The candidate profile: the SCOUT_PROFILE variable, else a local override file, else `path`."""
+    inline = os.getenv("SCOUT_PROFILE", "").strip()
+    if inline:
+        data = yaml.safe_load(inline)
+        if not isinstance(data, dict):
+            raise ValueError("SCOUT_PROFILE must contain the profile as YAML")
+        return data
+    override = Path(path).with_name("profile.local.yaml")
+    return load_yaml(override if override.exists() else path)
 
 
 def load_labels(path: str | Path = "config/labels.yml") -> list[dict[str, str]]:

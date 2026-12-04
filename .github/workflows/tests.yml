@@ -17,6 +17,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Keep bot-owned files out of pull requests
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          changed=$(git diff --name-only "$BASE"...HEAD -- data jobs daily weekly run-log.md)
+          if [ -n "$changed" ]; then
+            echo "::error::These files are written only by the scan bot; remove them from the pull request:"
+            echo "$changed"
+            exit 1
+          fi
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"

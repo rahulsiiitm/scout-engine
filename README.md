@@ -4,167 +4,64 @@
 
 # Scout Engine 🛰️
 
-**An autonomous, evidence-first career opportunity radar.**
+**A free, self-updating table of AI, software and robotics jobs and internships.**
 
-Scout Engine continuously discovers, verifies, filters and tracks high-signal **new-grad roles** and **final-year internships** from public company career sources. It is deliberately quality-first: an empty slot is better than a fabricated salary, guessed eligibility condition, or weak opportunity.
+Every day GitHub Actions reads public company job boards, drops roles that do not fit, and writes the results back to
+your repository. No server, and your computer can be off.
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
-![Version](https://img.shields.io/badge/Scout_Engine-V3-6f42c1)
-![Policy](https://img.shields.io/badge/Policy-Evidence_First-success)
-![Automation](https://img.shields.io/badge/GitHub_Actions-Daily-2088FF)
+**[See the jobs](jobs/README.md)** · [New today](jobs/new.md)
 
-> **Find today. Build tomorrow.** One verified opportunity at a time.
+## What you get
+- Pages for the EU, New York, Singapore, Sydney and nearby places
+- Tags for visa sponsorship, required language, level and pay, read automatically from each posting. Check them before applying.
+- A new-jobs page covering the last 36 hours
+- About 150 company job boards, plus a career-page crawler that obeys `robots.txt`
 
----
+## Run your own copy
+1. **Fork** this repository.
+2. **Start empty.** Clone your fork, then:
+   ```bash
+   python -m pip install -e .
+   scout-engine reset --yes
+   git commit -am "start a fresh copy"
+   git push
+   ```
+3. **Add your profile.** Copy `config/profile.yaml`, fill it in, and save the whole text as a repository secret named
+   `SCOUT_PROFILE` (Settings → Secrets and variables → Actions). For local runs, save it as
+   `config/profile.local.yaml` instead.
+4. **Turn on Actions** in your fork's Actions tab, enable `scout-daily`, and press **Run workflow** once.
+5. Replace the name in `.github/CODEOWNERS` with yours.
 
-## Jobs table
+The scan then runs daily at 02:07 UTC. GitHub may start it late.
 
-**[AI, software and robotics jobs and internships](jobs/README.md)**: the whole EU, New York, Singapore and Sydney, plus nearby places. The daily scan rebuilds it; `scout-engine table` rebuilds it locally. The table keeps roles with unlisted pay. New per-job GitHub issues are off (`output.create_issues` in `config/sources.yaml`). To hand applications to your own assistant, see [Applying with Instinct](docs/INSTINCT.md). The pages appear after the first scan.
+## Settings
 
----
-
-## What it does
-
-Scout turns a messy universe of career pages into an auditable pipeline:
-
-```text
-Discover → Normalize → Enrich → Verify → Gate → Dedupe → Prioritize → Track → Learn
-```
-
-It prefers structured sources first, promotes detected ATS fingerprints into native adapters, falls back to standards-aware career-page crawling when necessary, and uses browser rendering only as the final public-web fallback.
-
-### The target
-
-The production goal is **up to 10 NEW qualified career opportunities per daily run**, without lowering quality gates to fill a quota.
-
-- New-grad / entry-level full-time roles with verified minimum base compensation **> ₹10 LPA**
-- Final-year internships, with explicit PPO / return-offer / full-time-conversion evidence receiving special priority
-- Competitions and hackathons excluded from the production career lane
-- Research-heavy roles requiring formal publication evidence blocked when the candidate profile does not satisfy it
-
----
-
-## Source intelligence
-
-Scout chooses the strongest public evidence path available:
-
-1. **Official ATS / structured API**: Greenhouse, Lever, Ashby, Workable, SmartRecruiters
-2. **JobPosting JSON-LD**
-3. **robots.txt + sitemap-assisted discovery**
-4. **Static job-detail HTML**
-5. **Playwright browser fallback**
-
-The crawler never logs in, bypasses CAPTCHAs, rotates proxies, or defeats access controls. A blocked or failed source is recorded as a failed scan, **never as evidence that a job disappeared**.
-
----
-
-## Evidence-first data model
-
-`data/opportunities.json` is the canonical ledger. GitHub Issues are the human-facing cockpit, not the database.
-
-Each opportunity can retain source status, extraction method, application URL, source confidence, field-level provenance, compensation evidence, dated FX conversion, PPO/conversion evidence, first/last-seen timestamps, lifecycle state, and successful-miss counters.
-
-### Closure safety
-
-A posting is not inferred closed because one crawler had a bad morning.
-
-```text
-source failure        → no closure evidence
-successful scan + hit → missing counter = 0
-successful scan + miss
-                     → missing counter += 1
-2 successful misses  → eligible for inferred expiry
-```
-
-Applied / OA / interview history is preserved even when the public posting later disappears.
-
----
-
-## Architecture
-
-```text
-src/scout_engine/
-├── crawl/          HTTP, robots, sitemap, HTML, JSON-LD, browser fallback
-├── discovery/      employer registry and ATS fingerprinting
-├── enrich/         eligibility, conversion evidence, research and FX
-├── sources/        structured ATS and career-page adapters
-├── engine.py       hard gates + scoring decision path
-├── runner.py       production orchestration and stale reconciliation
-├── github_sync.py  issue/lifecycle synchronization
-└── models.py       canonical contracts and compatibility boundary
-
-config/
-├── profile.yaml    candidate facts and hard constraints
-├── companies.yaml  employer-owned career registry
-├── boards.yaml     verified ATS identifiers
-└── sources.yaml    crawler/source policy
-
-data/
-├── opportunities.json
-├── crawl-cache.json
-├── fx-rates.json
-├── scan-stats.json
-└── source-stats.json
-```
-
-For the deeper internals, see [Architecture](docs/ARCHITECTURE.md), [Source Intelligence](docs/SOURCE_INTELLIGENCE.md), and [Scoring](SCORING.md).
-
----
-
-## Lifecycle
-
-```text
-discovered → qualified → reviewing → applied → OA → interview → offer → offer_accepted
-                    ↘ not_pursuing
-                              ↘ rejected / withdrawn / expired / closed
-```
-
-Application state is explicit. Applying does not automatically close the GitHub issue.
-
----
-
-## Run it
-
-```bash
-python -m pip install -e ".[dev,browser]"
-python -m playwright install chromium
-
-pytest
-scout-engine validate
-scout-engine scan
-scout-engine stats
-scout-engine weekly
-scout-engine daily
-```
-
-The CI pipeline also exercises the stateful daily path so persisted-schema or crawler integration regressions are caught before the scheduled production run.
-
----
-
-## Automation
-
-| Workflow | Purpose |
+| File | What you change there |
 | --- | --- |
-| `tests.yml` | Unit/regression tests, canonical validation and daily-pipeline smoke test |
-| `scout-daily.yml` | Daily discovery, reconciliation, analytics and state persistence |
-| `scout-weekly.yml` | Weekly funnel report |
-| `sync-labels.yml` | GitHub issue taxonomy synchronization |
+| `config/profile.yaml` (or your private copy) | Graduation year, skills, pay floor |
+| `config/sources.yaml` → `output.regions` | Which region pages are built |
+| `config/boards.yaml` | Companies to read |
+| `config/companies.yaml` | Career pages to crawl |
+| `.github/workflows/scout-daily.yml` | When it runs |
 
-The daily workflow is intentionally shifted away from GitHub's top-of-hour congestion window.
+## Privacy
+A public repository shows your job lists and any application states you record. Keep your profile in the secret or the
+local file. Matching evidence is not saved unless you set `output.store_evidence: true`.
 
----
+## Applying
+Scout finds and lists jobs; it does not apply. [Applying with Instinct](docs/INSTINCT.md) describes handing the new-jobs
+page to your own assistant with your approval. That hand-off is untested.
 
-## Non-negotiable rails
+## When something breaks
+A red run in the Actions tab means the scan failed, or a source that used to work has stopped. The run log says which.
+If a bad change corrupts `data/opportunities.json`, restore the last good version with Git.
 
-Scout will not auto-apply, auto-send outreach, guess salary/PPO/deadlines/eligibility, crawl authenticated/private systems, bypass robots/access controls, use source failures as closure evidence, or let learned preferences override hard gates.
+## How it works
+```text
+read boards → normalise → filter → remove duplicates → tag → save → build tables
+```
+Details: [Architecture](docs/ARCHITECTURE.md), [Source intelligence](docs/SOURCE_INTELLIGENCE.md),
+[Scoring](SCORING.md). To help, read [Contributing](CONTRIBUTING.md).
 
-**Quality over quota. Evidence over inference. State over vibes.** 🔭
-
----
-
-## Author
-
-**Rahul Sharma**  
-B.Tech CSE (AI & Data Science), IIIT Manipur
-
-Built as personal career infrastructure: less tab-hoarding, more verified signal.
+## Licence
+[MIT](LICENSE). Created by Rahul Sharma.

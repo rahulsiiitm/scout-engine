@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 
 import pytest
 
-from scout_engine.maintenance import append_to_archive, split_archivable, trim_lines
+from scout_engine.maintenance import append_to_archive, prune_reports, split_archivable, trim_lines
 from scout_engine.models import Opportunity, OpportunityKind, Stage
 from scout_engine.source_health import record_health, update_health
 from scout_engine.state import OpportunityStore
@@ -78,3 +78,10 @@ def test_source_that_stops_working_alerts_once(tmp_path):
 def test_mass_failure_alerts_immediately():
     alerts = update_health({}, {"a": None, "b": None, "c": 3})["alerts"]
     assert alerts == ["2 of 3 sources failed in this run"]
+
+
+def test_only_newest_reports_are_kept(tmp_path):
+    for day in (1, 2, 3):
+        (tmp_path / f"2026-12-0{day}.md").write_text("x", encoding="utf-8")
+    assert prune_reports(tmp_path, keep=2) == 1
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["2026-12-02.md", "2026-12-03.md"]

@@ -75,22 +75,27 @@ def _is_new(row: Row, now: datetime) -> bool:
 
 
 def build_pages(opportunities: list[Opportunity], *, graduation_year: int | None = None,
-                has_publications: bool = False, now: datetime | None = None) -> dict[str, str]:
+                has_publications: bool = False, now: datetime | None = None,
+                regions: list[str] | None = None) -> dict[str, str]:
     current = now or datetime.now(IST)
+    chosen = [entry for entry in REGIONS if not regions or entry[0] in regions]
+    if not chosen:
+        raise ValueError(f"output.regions must name at least one of: {', '.join(r[0] for r in REGIONS)}")
     rows = [row for item in opportunities
             if (row := classify(item, graduation_year=graduation_year, has_publications=has_publications, now=current))]
+    rows = [r for r in rows if r.region in {entry[0] for entry in chosen}]
     updated = current.astimezone(IST).strftime("%Y-%m-%d %H:%M IST")
     pages: dict[str, str] = {}
     fresh = [r for r in rows if r.level != "Not stated" and _is_new(r, current)]
     pages["new.md"] = "\n".join(
         ["# New jobs and internships", "", f"Updated {updated}. [All regions](README.md)", "",
          "Internships, thesis, working-student, graduate and junior roles first seen in the last 36 hours.", ""]
-        + [line for region, _, name in REGIONS for line in _section(name, [r for r in fresh if r.region == region])])
+        + [line for region, _, name in chosen for line in _section(name, [r for r in fresh if r.region == region])])
     index = ["# Jobs and internships", "", f"AI, software and robotics roles. Updated {updated} by the scan.", "",
              f"**[New in the last 36 hours: {len(fresh)}](new.md)**", "",
              "| Region | Internships, thesis, working student | Graduate and junior | Level not stated |",
              "| --- | ---: | ---: | ---: |"]
-    for region, slug, name in REGIONS:
+    for region, slug, name in chosen:
         local = [r for r in rows if r.region == region]
         students = [r for r in local if r.level in STUDENT_LEVELS]
         graduates = [r for r in local if r.level == "Graduate"]

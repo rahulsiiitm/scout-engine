@@ -7,6 +7,7 @@ name = "scout-engine"
 version = "0.3.0"
 description = "Personal opportunity intelligence engine for jobs, internships and competitions."
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = [
   "PyYAML>=6.0",
