@@ -17,6 +17,12 @@ Scout Engine continuously discovers, verifies, filters and tracks high-signal **
 
 ---
 
+## Jobs table
+
+**[AI, software and robotics jobs and internships](jobs/README.md)**: the whole EU, New York, Singapore and Sydney, plus nearby places. The daily scan rebuilds it; `scout-engine table` rebuilds it locally. The table keeps roles with unlisted pay. New per-job GitHub issues are off (`output.create_issues` in `config/sources.yaml`). To hand applications to your own assistant, see [Applying with Instinct](docs/INSTINCT.md). The pages appear after the first scan.
+
+---
+
 ## What it does
 
 Scout turns a messy universe of career pages into an auditable pipeline:

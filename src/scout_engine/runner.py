@@ -11,10 +11,11 @@ from .config import load_profile, load_yaml
 from .discovery.registry import load_company_registry
 from .engine import EngineConfig, evaluate
 from .enrich import enrich_opportunity
+from .europe import classify, compact_descriptions
 from .github_sync import GitHubClient
 from .models import Decision, Opportunity, Stage
 from .policies import apply_hard_gates
-from .sources import AshbyAdapter, CareerPageAdapter, GreenhouseAdapter, LeverAdapter, SmartRecruitersAdapter, WorkableAdapter
+from .sources import AshbyAdapter, CareerPageAdapter, GreenhouseAdapter, LeverAdapter, PersonioAdapter, SmartRecruitersAdapter, WorkableAdapter
 from .sources.base import SourceAdapter
 from .state import OpportunityStore
 
@@ -58,7 +59,7 @@ def configured_adapters() -> list[SourceAdapter]:
         adapters.append(GreenhouseAdapter(item["company"], item["board"]))
         configured_companies.add(item["company"].lower())
     for item in boards.get("lever", []) or []:
-        adapters.append(LeverAdapter(item["company"], item["site"]))
+        adapters.append(LeverAdapter(item["company"], item["site"], item.get("region", "us")))
         configured_companies.add(item["company"].lower())
     for item in boards.get("ashby", []) or []:
         adapters.append(AshbyAdapter(item["company"], item["board"]))
@@ -68,6 +69,10 @@ def configured_adapters() -> list[SourceAdapter]:
         configured_companies.add(item["company"].lower())
     for item in boards.get("smartrecruiters", []) or []:
         adapters.append(SmartRecruitersAdapter(item["company"], item["identifier"]))
+        configured_companies.add(item["company"].lower())
+
+    for item in boards.get("personio", []) or []:
+        adapters.append(PersonioAdapter(item["company"], item["account"]))
         configured_companies.add(item["company"].lower())
 
     if crawl_cfg.get("enabled", True):
@@ -282,6 +287,7 @@ def _write_scan_snapshot(counters: dict[str, int], reasons: Counter[str]) -> Non
         f"- Raw postings fetched: **{counters.get('fetched', 0)}**",
         f"- Duplicates/history matches: **{counters.get('duplicates', 0)}**",
         f"- Suppressed: **{counters.get('suppressed', 0)}**",
+        f"- Outside the table and gates, not stored: **{counters.get('out_of_scope', 0)}**",
         f"- Sources succeeded/attempted: **{counters.get('sources_succeeded', 0)}/{counters.get('sources_attempted', 0)}**",
         f"- Source errors: **{counters.get('errors', 0)}**",
         f"- Stale-state updates: **{counters.get('stale_updates', 0)}**",
@@ -305,6 +311,26 @@ def _write_scan_snapshot(counters: dict[str, int], reasons: Counter[str]) -> Non
             ]
         )
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def _out_of_scope(opportunity: Opportunity, cfg: EngineConfig) -> bool:
+    """True for a posting that fails the hard gates and can never reach the jobs table.
+
+    Such new postings are counted but not stored: hundreds of boards would otherwise outgrow the data file.
+    Without a policy configuration nothing is filtered.
+    """
+    if not isinstance(cfg, EngineConfig):
+        return False
+    if classify(opportunity, graduation_year=cfg.candidate_graduation_year,
+                has_publications=cfg.candidate_has_publications) is not None:
+        return False
+    return not apply_hard_gates(
+        opportunity,
+        minimum_lpa_exclusive=cfg.minimum_lpa_exclusive,
+        candidate_has_publications=cfg.candidate_has_publications,
+        max_years_without_override=cfg.max_years_without_override,
+        candidate_graduation_year=cfg.candidate_graduation_year,
+    ).passed
 
 
 def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
@@ -332,6 +358,7 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
         "stale_updates": 0,
         "policy_revalidated": 0,
         "policy_newly_suppressed": 0,
+        "out_of_scope": 0,
     }
     suppression_reasons: Counter[str] = Counter()
     surfaced_this_run: list[Opportunity] = []
@@ -370,6 +397,10 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
             source_key = str(raw.metadata.get("source_key") or adapter.source_key)
             raw.metadata["source_key"] = source_key
             seen_by_key[source_key].add(raw.id)
+
+            if raw.id not in by_id and _out_of_scope(raw, cfg):
+                counters["out_of_scope"] += 1
+                continue
 
             old = by_id.get(raw.id)
             if old:
@@ -430,7 +461,7 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
 
     # Create issues only after the full scan so one prolific employer cannot
     # monopolize the newest issue cluster. Round-robin companies by priority.
-    if github and surfaced_this_run:
+    if github and surfaced_this_run and source_cfg.get("output", {}).get("create_issues", False):
         buckets: dict[str, list[Opportunity]] = defaultdict(list)
         for item in sorted(
             surfaced_this_run,
@@ -466,6 +497,7 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
             "policy_revalidation",
             f"re-applied current hard gates to {checked} active career records; newly suppressed {newly_suppressed}",
         )
+    compact_descriptions(list(by_id.values()))
     store.save(list(by_id.values()))
     _write_scan_snapshot(counters, suppression_reasons)
     Path("data/scan-stats.json").write_text(

@@ -123,6 +123,8 @@ state:
   display_timezone: Asia/Kolkata
 
 output:
+  # Off: the jobs/ tables replace one public issue per job, which drew unwanted pull requests.
+  create_issues: false
   repository: rahulsiiitm/scout-engine
   digest_issue_title: "📡 Digest — Daily Scout Summary"
   labels: [job, hackathon, urgent, high-fit]

@@ -36,16 +36,17 @@ def _compensation(job: dict) -> Compensation | None:
 class LeverAdapter(SourceAdapter):
     source_name = "lever"
 
-    def __init__(self, company: str, site: str) -> None:
+    def __init__(self, company: str, site: str, region: str = "us") -> None:
         self.company = company
         self.site = site
+        self.api_host = "api.eu.lever.co" if region == "eu" else "api.lever.co"
 
     @property
     def source_key(self) -> str:
         return f"lever:{self.site}"
 
     def fetch(self) -> list[Opportunity]:
-        data = get_json(f"https://api.lever.co/v0/postings/{self.site}?mode=json")
+        data = get_json(f"https://{self.api_host}/v0/postings/{self.site}?mode=json")
         out: list[Opportunity] = []
         for job in data:
             title = job.get("text", "")
