@@ -45,3 +45,6 @@ jobs:
             git commit -m "chore: refresh scout state"
             git push
           fi
+      # Runs after the commit, so results are saved even when this marks the run as failed.
+      - name: Flag sources that stopped working
+        run: scout-engine health

@@ -9,8 +9,9 @@ from .github_sync import GitHubClient
 from .learning import learn_preferences
 from .reports import write_weekly
 from .runner import push_github_issue_labels, reconcile_github_stage_labels, scan_structured_sources
+from .source_health import load_health
 from .source_stats import calculate_source_stats
-from .state import OpportunityStore
+from .state import SIZE_WARNING_BYTES, OpportunityStore
 from .table import write_pages
 
 
@@ -42,6 +43,19 @@ def cmd_table(_: argparse.Namespace) -> int:
     )
     print(f"wrote {len(pages)} pages under jobs/")
     return 0
+
+
+def cmd_health(_: argparse.Namespace) -> int:
+    health = load_health()
+    ledger = Path("data/opportunities.json")
+    if ledger.exists() and ledger.stat().st_size > SIZE_WARNING_BYTES:
+        print(f"::warning::{ledger} is {ledger.stat().st_size / 1e6:.0f} MB; GitHub rejects files over 100 MB")
+    for key in health.get("broken", []):
+        print(f"broken source: {key}")
+    for alert in health.get("alerts", []):
+        print(f"::error::{alert}")
+    print(f"{len(health.get('alerts', []))} new alerts, {len(health.get('broken', []))} broken sources")
+    return 1 if health.get("alerts") else 0
 
 
 def cmd_stats(_: argparse.Namespace) -> int:
@@ -114,6 +128,7 @@ def build_parser() -> argparse.ArgumentParser:
         "validate": cmd_validate,
         "weekly": cmd_weekly,
         "table": cmd_table,
+        "health": cmd_health,
         "stats": cmd_stats,
         "learn": cmd_learn,
         "labels": cmd_labels,
