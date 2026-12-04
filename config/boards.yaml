@@ -4,18 +4,324 @@ version: 3
 # to the tracked company. Career-page discovery can promote newly detected ATS
 # providers into this structured layer later without changing the engine.
 greenhouse:
+  # EU, New York, Singapore and Sydney reach. Checked against the public APIs on 2026-12-04.
+  - company: "Jane Street"
+    board: janestreet
+  - company: "Stripe"
+    board: stripe
+  - company: "IMC"
+    board: imc
+  - company: "MongoDB"
+    board: mongodb
+  - company: "Figma"
+    board: figma
+  - company: "Optiver"
+    board: optiverus
+  - company: "Scale AI"
+    board: scaleai
+  - company: "Flix"
+    board: flix
+  - company: "Databricks"
+    board: databricks
+  - company: "Vercel"
+    board: vercel
+  - company: "Elastic"
+    board: elastic
+  - company: "Robinhood"
+    board: robinhood
+  - company: "GitLab"
+    board: gitlab
+  - company: "Datadog"
+    board: datadog
+  - company: "Pinterest"
+    board: pinterest
+  - company: "Intercom"
+    board: intercom
+  - company: "Wolt"
+    board: wolt
+  - company: "GoStudent"
+    board: gostudent
+  - company: "Dataiku"
+    board: dataiku
+  - company: "Brex"
+    board: brex
+  - company: "Mercury"
+    board: mercury
+  - company: "Asana"
+    board: asana
+  - company: "Waymo"
+    board: waymo
+  - company: "Flow Traders"
+    board: flowtraders
+  - company: "Thunes"
+    board: thunes
+  - company: "Trustpilot"
+    board: trustpilot
+  - company: "Peloton"
+    board: peloton
+  - company: "Justworks"
+    board: justworks
+  - company: "Gusto"
+    board: gusto
+  - company: "Coinbase"
+    board: coinbase
+  - company: "AssemblyAI"
+    board: assemblyai
+  - company: "Akuna Capital"
+    board: akunacapital
+  - company: "Together AI"
+    board: togetherai
+  - company: "RELEX"
+    board: relex
+  - company: "Bitpanda"
+    board: bitpanda
+  - company: "Catawiki"
+    board: catawiki
+  - company: "Mentimeter"
+    board: mentimeter
+  - company: "Dexory"
+    board: dexory
+  # Germany and EU employers. Boards checked against the public APIs on 2026-12-04.
+  - company: Helsing
+    board: helsing
+  - company: Celonis
+    board: celonis
+  - company: N26
+    board: n26
+  - company: HelloFresh
+    board: hellofresh
+  - company: Contentful
+    board: contentful
+  - company: commercetools
+    board: commercetools
+  - company: Raisin
+    board: raisin
+  - company: Solaris
+    board: solarisbank
+  - company: Staffbase
+    board: staffbase
+  - company: Isar Aerospace
+    board: isaraerospace
+  - company: Marvel Fusion
+    board: marvelfusion
+  - company: KONUX
+    board: konux
+  - company: Trade Republic
+    board: traderepublicbank
+  - company: Adyen
+    board: adyen
+  - company: SumUp
+    board: sumup
   - company: xAI
     board: xai
   # Official employer-owned board; bypasses Anthropic's >2 MB HTML careers index.
   - company: Anthropic
     board: anthropic
-lever: []
+  # India employers. Boards checked against the public APIs on 2026-12-03.
+  - company: Groww
+    board: groww
+  - company: Razorpay
+    board: razorpaysoftwareprivatelimited
+  - company: Rubrik
+    board: rubrik
+  - company: HackerRank
+    board: hackerrank
+  - company: Druva
+    board: druva
+  - company: InMobi
+    board: inmobi
+  - company: Observe.AI
+    board: observeai
+  - company: HighRadius
+    board: highradius
+  - company: Zenoti
+    board: zenoti
+lever:
+  # EU, New York, Singapore and Sydney reach. Checked against the public APIs on 2026-12-04.
+  - company: "Palantir"
+    site: palantir
+  - company: "Pigment"
+    site: pigment
+  - company: "BlaBlaCar"
+    site: blablacar
+  - company: "Nium"
+    site: nium
+  - company: "Alice & Bob"
+    site: alice-bob
+  - company: "TomTom"
+    site: tomtom
+    region: eu
+  - company: "Quantinuum"
+    site: quantinuum
+    region: eu
+  # Germany and EU employers. Boards checked against the public APIs on 2026-12-04.
+  - company: ANYbotics
+    site: anybotics
+  - company: Spotify
+    site: spotify
+  - company: Paytm
+    site: paytm
+  - company: Meesho
+    site: meesho
+  - company: Zeta
+    site: zeta
+  - company: FamPay
+    site: fampay
+  - company: Hevo Data
+    site: hevodata
+  - company: CRED
+    site: cred
+  - company: Mindtickle
+    site: mindtickle
 workable: []
-smartrecruiters: []
+smartrecruiters:
+  # EU, New York, Singapore and Sydney reach. Checked against the public APIs on 2026-12-04.
+  - company: "Grab"
+    identifier: grab
+  - company: "CD PROJEKT RED"
+    identifier: cdprojektred
+  - company: "Delivery Hero"
+    identifier: deliveryhero
+  # Germany and EU employers. Boards checked against the public APIs on 2026-12-04.
+  - company: Continental
+    identifier: Continental
+  - company: Freshworks
+    identifier: Freshworks
+  - company: Swiggy
+    identifier: Swiggy
 ashby:
+  # EU, New York, Singapore and Sydney reach. Checked against the public APIs on 2026-12-04.
+  - company: "Sierra"
+    board: sierra
+  - company: "Ramp"
+    board: ramp
+  - company: "ElevenLabs"
+    board: elevenlabs
+  - company: "Notion"
+    board: notion
+  - company: "Legora"
+    board: legora
+  - company: "Skydio"
+    board: skydio
+  - company: "Applied Intuition"
+    board: applied
+  - company: "Writer"
+    board: writer
+  - company: "Humanoid"
+    board: humanoid
+  - company: "Decagon"
+    board: decagon
+  - company: "Fireworks AI"
+    board: fireworks
+  - company: "Airwallex"
+    board: airwallex
+  - company: "Modal"
+    board: modal
+  - company: "H Company"
+    board: hcompany
+  - company: "Harvey"
+    board: harvey
+  - company: "KAYAK"
+    board: kayak
+  - company: "Gecko Robotics"
+    board: gecko-robotics
+  - company: "LangChain"
+    board: langchain
+  - company: "Back Market"
+    board: backmarket
+  - company: "Supabase"
+    board: supabase
+  - company: "Hostinger"
+    board: hostinger
+  - company: "Linear"
+    board: linear
+  - company: "Deepgram"
+    board: deepgram
+  - company: "Xero"
+    board: xero
+  - company: "Supercell"
+    board: supercell
+  - company: "Mollie"
+    board: mollie
+  - company: "Apify"
+    board: apify
+  - company: "Docplanner"
+    board: docplanner
+  - company: "Photoroom"
+    board: photoroom
+  - company: "Dust"
+    board: dust
+  - company: "Owkin"
+    board: owkin
+  - company: "Satispay"
+    board: satispay
+  - company: "Suno"
+    board: suno
+  - company: "Pinecone"
+    board: pinecone
+  # Germany and EU employers. Boards checked against the public APIs on 2026-12-04.
+  - company: DeepL
+    board: deepl
+  - company: Aleph Alpha
+    board: alephalpha
+  - company: Parloa
+    board: parloa
+  - company: n8n
+    board: n8n
+  - company: Sereact
+    board: sereact
+  - company: RobCo
+    board: robco
+  - company: Proxima Fusion
+    board: proxima-fusion
+  - company: Tacto
+    board: tacto
+  - company: Enpal
+    board: enpal
+  - company: Forto
+    board: forto
+  - company: GetYourGuide
+    board: getyourguide
+  - company: Babbel
+    board: babbel
+  - company: Alan
+    board: alan
+  - company: Doctolib
+    board: doctolib
+  - company: Qonto
+    board: qonto
+  - company: Lovable
+    board: lovable
+  - company: Synthesia
+    board: synthesia
+  # Same name as the career registry entry, so the structured board replaces it.
+  - company: Sarvam AI
+    board: sarvam
+  - company: Atlan
+    board: atlan
   - company: AiStudio
     board: aistudio
   - company: OpenAI
     board: openai
   - company: Perplexity
     board: perplexity
+personio:
+  # Germany and EU employers. Boards checked against the public APIs on 2026-12-04.
+  - company: appliedAI
+    account: appliedai
+  - company: Circus
+    account: circus
+  - company: Magazino
+    account: magazino
+  - company: Merantix
+    account: merantix
+  - company: Wandelbots
+    account: wandelbots
+  - company: Personio
+    account: personio
+  - company: TWAICE
+    account: twaice
+  - company: tozero
+    account: tozero
+  - company: "Prewave"
+    account: prewave

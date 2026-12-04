@@ -18,7 +18,7 @@ concurrency:
 jobs:
   maintain:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "scout-engine[bot]"
           git config user.email "scout-engine[bot]@users.noreply.github.com"
-          git add data/ daily/ weekly/ run-log.md || true
+          git add data/ daily/ jobs/ weekly/ run-log.md || true
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh scout state"
             git push

@@ -29,4 +29,5 @@ jobs:
           scout-engine scan
           scout-engine stats
           scout-engine learn
+          scout-engine table
           scout-engine validate

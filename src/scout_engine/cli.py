@@ -4,13 +4,14 @@ import argparse
 import json
 from pathlib import Path
 
-from .config import load_labels
+from .config import load_labels, load_profile
 from .github_sync import GitHubClient
 from .learning import learn_preferences
 from .reports import write_weekly
 from .runner import push_github_issue_labels, reconcile_github_stage_labels, scan_structured_sources
 from .source_stats import calculate_source_stats
 from .state import OpportunityStore
+from .table import write_pages
 
 
 def cmd_validate(_: argparse.Namespace) -> int:
@@ -28,6 +29,18 @@ def cmd_validate(_: argparse.Namespace) -> int:
 def cmd_weekly(_: argparse.Namespace) -> int:
     path = write_weekly(OpportunityStore().load())
     print(path)
+    return 0
+
+
+def cmd_table(_: argparse.Namespace) -> int:
+    profile = load_profile()
+    year = profile.get("candidate", {}).get("graduation_year")
+    pages = write_pages(
+        OpportunityStore().load(),
+        graduation_year=int(year) if year is not None else None,
+        has_publications=bool(profile.get("constraints", {}).get("research_publications", False)),
+    )
+    print(f"wrote {len(pages)} pages under jobs/")
     return 0
 
 
@@ -88,6 +101,7 @@ def cmd_daily(_: argparse.Namespace) -> int:
     cmd_reconcile(argparse.Namespace())
     cmd_scan(argparse.Namespace())
     cmd_push_stages(argparse.Namespace())
+    cmd_table(argparse.Namespace())
     cmd_stats(argparse.Namespace())
     cmd_learn(argparse.Namespace())
     return 0
@@ -99,6 +113,7 @@ def build_parser() -> argparse.ArgumentParser:
     commands = {
         "validate": cmd_validate,
         "weekly": cmd_weekly,
+        "table": cmd_table,
         "stats": cmd_stats,
         "learn": cmd_learn,
         "labels": cmd_labels,
