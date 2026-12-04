@@ -1,10 +1,10 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote: level not stated
 
-Updated 2026-12-04 21:36 IST. [All regions](README.md)
+Updated 2026-12-04 22:09 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (63)
+## Level not stated (64)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ These postings name no seniority or years of experience. Check each before apply
 | Software Engineer \| Identity and Access Management \| Full-Stack | DeepL | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/DeepL/0c9d3b11-a6d1-49d5-ac6b-41cb3f6f2a6c/application) |
 | Machine Learning Compiler Engineer | Jane Street | London, England, United Kingdom | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8927588002?gh_jid=8927588002) |
 | BackendEngineer, Source Code: Repository Services (Ruby) | GitLab | Remote, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8912709002) |
+| Backend Engineer, Central Integrity | Meta | London, GB | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.metacareers.com/profile/job_details/1852411295782141/) |
 | Data Scientist | KAYAK | Zurich Office | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/kayak/b50015a4-b1c0-4220-b098-f752cfec826c/application) |
 | Forward Deployed Engineer - Software Engineer - United Kingdom | ElevenLabs | London, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/2d0016e0-3cc2-4ec7-b164-bc2b83990fb6/application) |
 | AI Data Collector | Humanoid | UK, London | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/humanoid/5570dc3e-63cd-44f4-8ff2-b6979c25e868/application) |

@@ -1,14 +1,15 @@
 # New York: level not stated
 
-Updated 2026-12-04 21:36 IST. [All regions](README.md)
+Updated 2026-12-04 22:09 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (99)
+## Level not stated (100)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Frontend Software Engineer, Dots | OpenAI | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981/application) |
+| Data Engineer | Meta | New York, New York, US | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.metacareers.com/profile/job_details/1173031435454273/) |
 | LLM Researcher | Jane Street | New York, New York, United States | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002) |
 | Software Engineer, Web, Government Products | Robinhood | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577) |
 | Creative AI Engineer | Harvey | New York | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/harvey/a42047fc-fbd1-4e14-bf10-15207ae2d060/application) |

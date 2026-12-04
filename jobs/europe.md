@@ -1,8 +1,8 @@
 # European Union, including Germany
 
-Updated 2026-12-04 21:36 IST. [All regions](README.md)
+Updated 2026-12-04 22:09 IST. [All regions](README.md)
 
-## Internships, thesis and working student (28)
+## Internships, thesis and working student (27)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -27,7 +27,6 @@ Updated 2026-12-04 21:36 IST. [All regions](README.md)
 | Software Engineering Intern | Datadog | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
 | Software Engineering Intern | Datadog | Madrid, Spain | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | Software Engineer Internship (2027 Start) | Optiver | Amsterdam, North Holland, Netherlands | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002) |
-| Intern AI &amp; Management Consulting (Value Engineering) | Celonis | Paris, France | Internship | AI/ML | Not stated | French required | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003) |
 | Automation &amp; Software Developer Intern (f/m/x) | Enpal | Milan | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/24ebfa69-5689-49f1-bf69-f7224d6b2ff4/application) |
 | Software Engineer Intern - France, Paris | Dataiku | France, Paris | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/5339585004) |
 | Forward Deployed Software Engineer, Internship | Palantir | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a/apply) |

@@ -1,10 +1,10 @@
 # New jobs and internships
 
-Updated 2026-12-04 21:36 IST. [All regions](README.md)
+Updated 2026-12-04 22:09 IST. [All regions](README.md)
 
 Internships, thesis, working-student, graduate and junior roles first seen in the last 36 hours.
 
-## European Union, including Germany (58)
+## European Union, including Germany (57)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -53,7 +53,6 @@ Internships, thesis, working-student, graduate and junior roles first seen in th
 | AI Deployment Strategist | Mistral AI | Luxembourg | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/ce5c2671-6db3-499c-928f-ea5a919d566e/application) |
 | AI Deployment Strategist | Mistral AI | Amsterdam | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/4b088dc3-d21a-4eab-8151-5159e0254ca7/application) |
 | Software Integration Engineer | Applied Intuition | Stockholm | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/applied/9f926c5c-1a95-4099-b6c4-1c8351f60837/application) |
-| Intern AI &amp; Management Consulting (Value Engineering) | Celonis | Paris, France | Internship | AI/ML | Not stated | French required | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003) |
 | Automation &amp; Software Developer Intern (f/m/x) | Enpal | Milan | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/24ebfa69-5689-49f1-bf69-f7224d6b2ff4/application) |
 | Golang Software Engineer | Thunes | Barcelona, Barcelona, Spain | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.thunes.com/jobs/6400109003?gh_jid=6400109003) |
 | Software Engineer Intern - France, Paris | Dataiku | France, Paris | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/5339585004) |
