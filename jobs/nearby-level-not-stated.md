@@ -1,6 +1,6 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote: level not stated
 
-Updated 2026-12-04 19:37 IST. [All regions](README.md)
+Updated 2026-12-04 21:36 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
