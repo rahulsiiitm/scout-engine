@@ -1,0 +1,27 @@
+# UK, Switzerland, Norway, rest of Australia and worldwide remote
+
+Updated 2026-12-04 19:37 IST. [All regions](README.md)
+
+## Internships, thesis and working student (5)
+
+| Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autonomy Engineer Intern, Simulation &amp; Robotics, 2027 (Zurich) | Skydio | Zurich, Switzerland | Internship | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a/application) |
+| Software Engineer Intern (London, United Kingdom) (Summer 2027) | Figma | London, England | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) |
+| Internship - Search Machine Learning Engineer | Perplexity | London | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d/application) |
+| Internship - Reinforcement Learning for Navigation | ANYbotics | Zurich, Switzerland | Internship | AI/ML | Not stated | Not stated | CHF 3,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/anybotics/9d34ce1f-0dae-4cf3-85b0-d231dfb4851b/apply) |
+| Software Engineer, Internship | Palantir | London, United Kingdom | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602/apply) |
+
+## Graduate and junior (9)
+
+| Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Forward Deployed Engineer - ML (London) | Modal | London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6/application) |
+| Software Engineer | Applied Intuition | London | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/applied/3d90d408-7a14-4fe1-861c-571435d92d8a/application) |
+| Software Engineer, Spend | Airwallex | AU - Melbourne | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/airwallex/fe00d5d7-9db3-4a12-8ac2-3e5373857782/application) |
+| Software Engineer, Product | Decagon | London | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/28366d07-ae89-428c-8593-1840591bfc18/application) |
+| Software Engineer, New Grad - Query Engines | Palantir | London, United Kingdom | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply) |
+| Forward Deployed Software Engineer - AUS Government | Palantir | Canberra, Australia | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/8f15d728-99cc-4003-9add-928bd72a7f30/apply) |
+| AI Deployment Strategist | Pigment | London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/6cbc9f93-5034-4838-84b0-13fbcd742163/apply) |
+| Applied AI Engineer | Mistral AI | London | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/mistral.ai/1ac55397-7c38-4567-80dc-4b4bc31f4113/application) |
+| AI Deployment Strategist, Defense - UK | Mistral AI | London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/ee9d2f24-527c-4ad8-b50e-6dbacee081f4/application) |
