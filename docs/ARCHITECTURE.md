@@ -1,8 +1,10 @@
-# Scout Engine V3 Architecture
+# Scout Engine Architecture
 
 ## Principle
 
-GitHub Issues are the cockpit. `data/opportunities.json` is the database.
+`data/opportunities.json` is the database. The pages under `jobs/` are the main view, built by `table.py` with its own
+region, role, level, visa and language rules (`europe.py`), which keep roles whose pay is not stated. Per-job GitHub
+Issues are optional and off by default (`output.create_issues`).
 
 Discovery systems may change. Eligibility and lifecycle semantics should not.
 
