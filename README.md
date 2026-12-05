@@ -32,7 +32,7 @@ your repository. No server, and your computer can be off.
 4. **Turn on Actions** in your fork's Actions tab, enable `scout-daily`, and press **Run workflow** once.
 5. Replace the name in `.github/CODEOWNERS` with yours.
 
-The scan then runs daily at 02:07 UTC. GitHub may start it late.
+The scan then runs once a day. GitHub's timer can be hours late, so the workflow has four chances (05:17, 07:37, 10:47 and 14:17 India time); the first to start scans and the rest stop early. No exact time is guaranteed. Runs you start by hand always scan.
 
 ## Settings
 

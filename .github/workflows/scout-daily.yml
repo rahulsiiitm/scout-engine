@@ -2,9 +2,12 @@ name: scout-daily
 
 on:
   schedule:
-    # 07:37 Asia/Kolkata = 02:07 UTC.
-    # Avoid the top-of-hour GitHub Actions congestion window.
-    - cron: "7 2 * * *"
+    # GitHub's timer can be hours late or skip a run, so there are several chances a day.
+    # The first one that starts scans; the rest stop at the gate step. Times avoid the top of the hour.
+    - cron: "47 23 * * *"  # 05:17 Asia/Kolkata
+    - cron: "7 2 * * *"    # 07:37
+    - cron: "17 5 * * *"   # 10:47
+    - cron: "47 8 * * *"   # 14:17
   workflow_dispatch:
 
 permissions:
@@ -21,23 +24,34 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main  # a queued run must see what an earlier run just committed
+      - name: Check whether today's scan is already done
+        id: gate
+        run: python3 scripts/scan_due.py
       - uses: actions/setup-python@v7
+        if: steps.gate.outputs.due == 'true'
         with:
           python-version: "3.12"
           cache: pip
       - run: python -m pip install -e ".[browser]"
+        if: steps.gate.outputs.due == 'true'
       - name: Install Chromium fallback
+        if: steps.gate.outputs.due == 'true'
         run: python -m playwright install --with-deps --only-shell chromium
       - name: Sync label taxonomy
+        if: steps.gate.outputs.due == 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: scout-engine labels
       - name: Reconcile, discover, scan, and refresh analytics
+        if: steps.gate.outputs.due == 'true'
         env:
           SCOUT_PROFILE: ${{ secrets.SCOUT_PROFILE }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: scout-engine daily
       - name: Commit deterministic state updates
+        if: steps.gate.outputs.due == 'true'
         run: |
           git config user.name "scout-engine[bot]"
           git config user.email "scout-engine[bot]@users.noreply.github.com"
@@ -48,4 +62,5 @@ jobs:
           fi
       # Runs after the commit, so results are saved even when this marks the run as failed.
       - name: Flag sources that stopped working
+        if: steps.gate.outputs.due == 'true'
         run: scout-engine health
