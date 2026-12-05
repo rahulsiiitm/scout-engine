@@ -4,7 +4,7 @@
   "sources": {
     "ashby:airwallex": {
       "bad_runs": 0,
-      "last_good_count": 515
+      "last_good_count": 519
     },
     "ashby:aistudio": {
       "bad_runs": 0,
@@ -12,7 +12,7 @@
     },
     "ashby:alan": {
       "bad_runs": 0,
-      "last_good_count": 144
+      "last_good_count": 143
     },
     "ashby:alephalpha": {
       "bad_runs": 0,
@@ -24,7 +24,7 @@
     },
     "ashby:applied": {
       "bad_runs": 0,
-      "last_good_count": 326
+      "last_good_count": 321
     },
     "ashby:atlan": {
       "bad_runs": 0,
@@ -36,15 +36,15 @@
     },
     "ashby:backmarket": {
       "bad_runs": 0,
-      "last_good_count": 29
+      "last_good_count": 30
     },
     "ashby:decagon": {
       "bad_runs": 0,
-      "last_good_count": 92
+      "last_good_count": 90
     },
     "ashby:deepgram": {
       "bad_runs": 0,
-      "last_good_count": 40
+      "last_good_count": 39
     },
     "ashby:deepl": {
       "bad_runs": 0,
@@ -72,7 +72,7 @@
     },
     "ashby:fireworks": {
       "bad_runs": 0,
-      "last_good_count": 103
+      "last_good_count": 104
     },
     "ashby:forto": {
       "bad_runs": 0,
@@ -80,7 +80,7 @@
     },
     "ashby:gecko-robotics": {
       "bad_runs": 0,
-      "last_good_count": 25
+      "last_good_count": 24
     },
     "ashby:getyourguide": {
       "bad_runs": 0,
@@ -88,7 +88,7 @@
     },
     "ashby:harvey": {
       "bad_runs": 0,
-      "last_good_count": 372
+      "last_good_count": 367
     },
     "ashby:hcompany": {
       "bad_runs": 0,
@@ -100,7 +100,7 @@
     },
     "ashby:humanoid": {
       "bad_runs": 0,
-      "last_good_count": 87
+      "last_good_count": 86
     },
     "ashby:kayak": {
       "bad_runs": 0,
@@ -108,15 +108,15 @@
     },
     "ashby:langchain": {
       "bad_runs": 0,
-      "last_good_count": 102
+      "last_good_count": 103
     },
     "ashby:legora": {
       "bad_runs": 0,
-      "last_good_count": 323
+      "last_good_count": 322
     },
     "ashby:linear": {
       "bad_runs": 0,
-      "last_good_count": 31
+      "last_good_count": 30
     },
     "ashby:lovable": {
       "bad_runs": 0,
@@ -132,15 +132,15 @@
     },
     "ashby:n8n": {
       "bad_runs": 0,
-      "last_good_count": 82
+      "last_good_count": 87
     },
     "ashby:notion": {
       "bad_runs": 0,
-      "last_good_count": 176
+      "last_good_count": 177
     },
     "ashby:openai": {
       "bad_runs": 0,
-      "last_good_count": 885
+      "last_good_count": 884
     },
     "ashby:owkin": {
       "bad_runs": 0,
@@ -168,11 +168,11 @@
     },
     "ashby:qonto": {
       "bad_runs": 0,
-      "last_good_count": 61
+      "last_good_count": 60
     },
     "ashby:ramp": {
       "bad_runs": 0,
-      "last_good_count": 179
+      "last_good_count": 185
     },
     "ashby:robco": {
       "bad_runs": 0,
@@ -192,11 +192,11 @@
     },
     "ashby:sierra": {
       "bad_runs": 0,
-      "last_good_count": 202
+      "last_good_count": 203
     },
     "ashby:skydio": {
       "bad_runs": 0,
-      "last_good_count": 184
+      "last_good_count": 186
     },
     "ashby:suno": {
       "bad_runs": 0,
@@ -216,15 +216,15 @@
     },
     "ashby:tacto": {
       "bad_runs": 0,
-      "last_good_count": 28
+      "last_good_count": 29
     },
     "ashby:writer": {
       "bad_runs": 0,
-      "last_good_count": 46
+      "last_good_count": 47
     },
     "ashby:xero": {
       "bad_runs": 0,
-      "last_good_count": 104
+      "last_good_count": 106
     },
     "career:adobe.com": {
       "bad_runs": 0,
@@ -247,7 +247,7 @@
       "last_good_count": 113
     },
     "career:google.com": {
-      "bad_runs": 2,
+      "bad_runs": 3,
       "last_good_count": 0
     },
     "career:kawaspace.com": {
@@ -264,10 +264,10 @@
     },
     "career:mistral.ai": {
       "bad_runs": 0,
-      "last_good_count": 285
+      "last_good_count": 288
     },
     "career:nvidia.com": {
-      "bad_runs": 2,
+      "bad_runs": 3,
       "last_good_count": 0
     },
     "career:paralleldots.com": {
@@ -279,7 +279,7 @@
       "last_good_count": 0
     },
     "career:qualcomm.com": {
-      "bad_runs": 2,
+      "bad_runs": 3,
       "last_good_count": 0
     },
     "career:retellai.com": {
@@ -292,7 +292,7 @@
     },
     "greenhouse:adyen": {
       "bad_runs": 0,
-      "last_good_count": 248
+      "last_good_count": 247
     },
     "greenhouse:akunacapital": {
       "bad_runs": 0,
@@ -300,11 +300,11 @@
     },
     "greenhouse:anthropic": {
       "bad_runs": 0,
-      "last_good_count": 654
+      "last_good_count": 668
     },
     "greenhouse:asana": {
       "bad_runs": 0,
-      "last_good_count": 107
+      "last_good_count": 111
     },
     "greenhouse:assemblyai": {
       "bad_runs": 0,
@@ -316,7 +316,7 @@
     },
     "greenhouse:brex": {
       "bad_runs": 0,
-      "last_good_count": 267
+      "last_good_count": 262
     },
     "greenhouse:catawiki": {
       "bad_runs": 0,
@@ -328,7 +328,7 @@
     },
     "greenhouse:coinbase": {
       "bad_runs": 0,
-      "last_good_count": 261
+      "last_good_count": 259
     },
     "greenhouse:commercetools": {
       "bad_runs": 0,
@@ -340,11 +340,11 @@
     },
     "greenhouse:databricks": {
       "bad_runs": 0,
-      "last_good_count": 858
+      "last_good_count": 847
     },
     "greenhouse:datadog": {
       "bad_runs": 0,
-      "last_good_count": 389
+      "last_good_count": 392
     },
     "greenhouse:dataiku": {
       "bad_runs": 0,
@@ -360,15 +360,15 @@
     },
     "greenhouse:elastic": {
       "bad_runs": 0,
-      "last_good_count": 362
+      "last_good_count": 364
     },
     "greenhouse:figma": {
       "bad_runs": 0,
-      "last_good_count": 136
+      "last_good_count": 132
     },
     "greenhouse:flix": {
       "bad_runs": 0,
-      "last_good_count": 171
+      "last_good_count": 168
     },
     "greenhouse:flowtraders": {
       "bad_runs": 0,
@@ -376,7 +376,7 @@
     },
     "greenhouse:gitlab": {
       "bad_runs": 0,
-      "last_good_count": 230
+      "last_good_count": 231
     },
     "greenhouse:gostudent": {
       "bad_runs": 0,
@@ -388,7 +388,7 @@
     },
     "greenhouse:gusto": {
       "bad_runs": 0,
-      "last_good_count": 83
+      "last_good_count": 84
     },
     "greenhouse:hackerrank": {
       "bad_runs": 0,
@@ -396,7 +396,7 @@
     },
     "greenhouse:hellofresh": {
       "bad_runs": 0,
-      "last_good_count": 354
+      "last_good_count": 356
     },
     "greenhouse:helsing": {
       "bad_runs": 0,
@@ -444,15 +444,15 @@
     },
     "greenhouse:mercury": {
       "bad_runs": 0,
-      "last_good_count": 69
+      "last_good_count": 67
     },
     "greenhouse:mongodb": {
       "bad_runs": 0,
-      "last_good_count": 429
+      "last_good_count": 432
     },
     "greenhouse:n26": {
       "bad_runs": 0,
-      "last_good_count": 28
+      "last_good_count": 27
     },
     "greenhouse:observeai": {
       "bad_runs": 0,
@@ -460,15 +460,15 @@
     },
     "greenhouse:optiverus": {
       "bad_runs": 0,
-      "last_good_count": 146
+      "last_good_count": 147
     },
     "greenhouse:peloton": {
       "bad_runs": 0,
-      "last_good_count": 47
+      "last_good_count": 48
     },
     "greenhouse:pinterest": {
       "bad_runs": 0,
-      "last_good_count": 148
+      "last_good_count": 144
     },
     "greenhouse:raisin": {
       "bad_runs": 0,
@@ -480,19 +480,19 @@
     },
     "greenhouse:relex": {
       "bad_runs": 0,
-      "last_good_count": 28
+      "last_good_count": 29
     },
     "greenhouse:robinhood": {
       "bad_runs": 0,
-      "last_good_count": 180
+      "last_good_count": 182
     },
     "greenhouse:rubrik": {
       "bad_runs": 0,
-      "last_good_count": 228
+      "last_good_count": 230
     },
     "greenhouse:scaleai": {
       "bad_runs": 0,
-      "last_good_count": 162
+      "last_good_count": 160
     },
     "greenhouse:solarisbank": {
       "bad_runs": 0,
@@ -504,7 +504,7 @@
     },
     "greenhouse:stripe": {
       "bad_runs": 0,
-      "last_good_count": 752
+      "last_good_count": 750
     },
     "greenhouse:sumup": {
       "bad_runs": 0,
@@ -512,7 +512,7 @@
     },
     "greenhouse:thunes": {
       "bad_runs": 0,
-      "last_good_count": 38
+      "last_good_count": 39
     },
     "greenhouse:togetherai": {
       "bad_runs": 0,
@@ -520,7 +520,7 @@
     },
     "greenhouse:traderepublicbank": {
       "bad_runs": 0,
-      "last_good_count": 41
+      "last_good_count": 40
     },
     "greenhouse:trustpilot": {
       "bad_runs": 0,
@@ -528,18 +528,18 @@
     },
     "greenhouse:vercel": {
       "bad_runs": 0,
-      "last_good_count": 82
+      "last_good_count": 81
     },
     "greenhouse:waymo": {
       "bad_runs": 0,
-      "last_good_count": 339
+      "last_good_count": 333
     },
     "greenhouse:wolt": {
       "bad_runs": 0,
       "last_good_count": 202
     },
     "greenhouse:xai": {
-      "bad_runs": 2,
+      "bad_runs": 3,
       "last_good_count": 0
     },
     "greenhouse:zenoti": {
@@ -584,11 +584,11 @@
     },
     "lever:palantir": {
       "bad_runs": 0,
-      "last_good_count": 303
+      "last_good_count": 302
     },
     "lever:paytm": {
       "bad_runs": 0,
-      "last_good_count": 182
+      "last_good_count": 184
     },
     "lever:pigment": {
       "bad_runs": 0,
@@ -596,15 +596,15 @@
     },
     "lever:quantinuum": {
       "bad_runs": 0,
-      "last_good_count": 117
+      "last_good_count": 116
     },
     "lever:spotify": {
       "bad_runs": 0,
-      "last_good_count": 107
+      "last_good_count": 110
     },
     "lever:tomtom": {
       "bad_runs": 0,
-      "last_good_count": 21
+      "last_good_count": 20
     },
     "lever:zeta": {
       "bad_runs": 0,
@@ -652,7 +652,7 @@
     },
     "smartrecruiters:Freshworks": {
       "bad_runs": 0,
-      "last_good_count": 31
+      "last_good_count": 29
     },
     "smartrecruiters:Swiggy": {
       "bad_runs": 0,
@@ -664,7 +664,7 @@
     },
     "smartrecruiters:deliveryhero": {
       "bad_runs": 0,
-      "last_good_count": 56
+      "last_good_count": 55
     },
     "smartrecruiters:grab": {
       "bad_runs": 0,

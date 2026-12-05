@@ -1,8 +1,8 @@
 # European Union, including Germany
 
-Updated 2026-12-04 22:09 IST. [All regions](README.md)
+Updated 2026-12-05 15:21 IST. [All regions](README.md)
 
-## Internships, thesis and working student (27)
+## Internships, thesis and working student (26)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,7 +32,6 @@ Updated 2026-12-04 22:09 IST. [All regions](README.md)
 | Forward Deployed Software Engineer, Internship | Palantir | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a/apply) |
 | Internship - Software Engineer (Back, Fullstack) | Pigment | Paris | Internship | Software | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a/apply) |
 | Data Scientist Internship | Pigment | Paris | Internship | AI/ML | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf/apply) |
-| Software &amp; Data Engineer Internship | TomTom | Amsterdam, The Netherlands | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4/apply) |
 
 ## Graduate and junior (41)
 

@@ -1,10 +1,10 @@
 # New jobs and internships
 
-Updated 2026-12-04 22:09 IST. [All regions](README.md)
+Updated 2026-12-05 15:21 IST. [All regions](README.md)
 
 Internships, thesis, working-student, graduate and junior roles first seen in the last 36 hours.
 
-## European Union, including Germany (57)
+## European Union, including Germany (56)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,6 @@ Internships, thesis, working-student, graduate and junior roles first seen in th
 | Forward Deployed Software Engineer, Internship | Palantir | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a/apply) |
 | Internship - Software Engineer (Back, Fullstack) | Pigment | Paris | Internship | Software | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a/apply) |
 | Data Scientist Internship | Pigment | Paris | Internship | AI/ML | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf/apply) |
-| Software &amp; Data Engineer Internship | TomTom | Amsterdam, The Netherlands | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4/apply) |
 | Forward Deployed Software Engineer - Spain | Palantir | Madrid, Spain | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/53fb4c05-f949-4146-a046-5c063c36a628/apply) |
 | Growth Engineer (Full Stack Engineer) | Pigment | Paris | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/0aede960-d9cd-45c1-92e4-82e3cb3b2ae2/apply) |
 | People AI &amp; Automation Specialist | Pigment | Paris | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/cf495725-e62a-44b6-9dfe-a1ef26b4aca1/apply) |

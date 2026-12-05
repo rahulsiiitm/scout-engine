@@ -1,6 +1,6 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-04 22:09 IST. [All regions](README.md)
+Updated 2026-12-05 15:21 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
