@@ -1,0 +1,22 @@
+name: Bug or wrong tag
+description: Something is broken, or a job is filtered or tagged wrongly
+title: "bug: "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include a link to the posting or the Actions run if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else
+      description: Do not paste secrets or personal details.

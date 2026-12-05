@@ -2,6 +2,9 @@
 
 Scout separates **eligibility**, **fit**, **confidence** and **priority**. These signals are intentionally not collapsed into one magic score.
 
+> These rules set each record's stored status and the optional GitHub issues. The `jobs/` tables use their own
+> rules in `src/scout_engine/europe.py`, which keep roles whose pay is not stated.
+
 ## 1. Hard eligibility gates
 
 Hard gates run before fit scoring.
