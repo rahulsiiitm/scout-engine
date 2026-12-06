@@ -103,11 +103,11 @@
     {
       "source": "lever",
       "known": 107,
-      "surfaced": 40,
+      "surfaced": 37,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 2,
-      "qualified_yield": 0.374
+      "stale_or_expired": 5,
+      "qualified_yield": 0.346
     },
     {
       "source": "wellfound",
@@ -133,21 +133,21 @@
       "surfaced": 65,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 219,
+      "stale_or_expired": 222,
       "qualified_yield": 0.071
     },
     {
       "source": "ashby",
       "known": 1334,
-      "surfaced": 53,
+      "surfaced": 52,
       "applied": 1,
       "interviews": 0,
-      "stale_or_expired": 344,
-      "qualified_yield": 0.04
+      "stale_or_expired": 352,
+      "qualified_yield": 0.039
     },
     {
       "source": "career_page",
-      "known": 267,
+      "known": 269,
       "surfaced": 0,
       "applied": 0,
       "interviews": 0,
@@ -160,7 +160,7 @@
       "surfaced": 0,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 0,
+      "stale_or_expired": 3,
       "qualified_yield": 0.0
     },
     {
