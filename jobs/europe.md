@@ -1,11 +1,12 @@
 # European Union, including Germany
 
-Updated 2026-12-07 10:15 IST. [All regions](README.md)
+Updated 2026-12-08 03:43 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (26)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI Engineer intern (x/f/m) - Berlin | Doctolib | Berlin | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2/application) |
 | Intern AI &amp; Management Consulting (Agentic Customer Journey) | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) |
 | R&amp;D Intern – Humanoid Robotics &amp; Physical AI | Sereact | Stuttgart Schockenriedstr. 17 | Internship | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8/application) |
 | Intern Demo Experience &amp; Applied AI | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
@@ -18,7 +19,6 @@ Updated 2026-12-07 10:15 IST. [All regions](README.md)
 | Machine Learning Engineer Intern (x/f/m) | Doctolib | Paris | Internship | AI/ML | Not stated | French required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030/application) |
 | Internship - AI Venture Development (f/m/x) | Marvel Fusion | Munich | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101) |
 | Intern, Data Engineering | Bitpanda | Barcelona, Spain | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101) |
-| Software Engineer Intern - Fullstack (x/f/m) - Berlin - March 2027 | Doctolib | Berlin | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/dda0530c-043e-4ee5-8e82-f1e98c944af4/application) |
 | Software Engineer Intern - Fullstack (x/f/m) - Amsterdam | Doctolib | Amsterdam | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/f3605428-4d4f-414c-88d1-787b55518e1c/application) |
 | Software Engineer Intern - Fullstack (x/f/m) - Milano | Doctolib | Milan | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/19f389f4-1374-4c61-ae03-aae839f65bf4/application) |
 | Software Engineering intern - Fullstack (x/f/m) - Nantes | Doctolib | Nantes | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f/application) |
@@ -39,7 +39,7 @@ Updated 2026-12-07 10:15 IST. [All regions](README.md)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Data Scientist, Growth | Apify | Prague | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/apify/b311d2b7-43ee-4eeb-ad3a-a469f7f3e0db/application) |
 | Software Engineer I (Backend) - Benefits | Wolt | Helsinki, Finland | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8420675) |
-| Applied AI Engineer | Mistral AI | Munich, Stockholm, Luxembourg, Zurich,… | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/4afd26e3-0e10-42cf-ade5-b4d04ba30997/application) |
+| Applied AI Engineer | Mistral AI | Munich, Luxembourg, Amsterdam | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/4afd26e3-0e10-42cf-ade5-b4d04ba30997/application) |
 | Forward Deployed Engineer - ML | Modal | Stockholm | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/modal/0d9c249b-f305-4b0e-b325-3242ac7274e7/application) |
 | Associate (AI) Solution Consultant - Orbit Program | Celonis | Munich, Germany | Graduate | AI/ML | Not stated | German required | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8216843003?gh_jid=8216843003) |
 | JAVA Software Engineer, Flights | KAYAK | Kaunas Office | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/kayak/8ee20bcc-9bce-4392-99da-ebe82ccf0a83/application) |

@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T04:44:08.012161+00:00",
+  "generated_at": "2026-12-07T22:12:45.948559+00:00",
   "counters": {
     "sources_attempted": 167,
     "sources_succeeded": 163,
-    "fetched": 16881,
-    "surfaced": 215,
-    "new_qualified": 0,
+    "fetched": 16862,
+    "surfaced": 214,
+    "new_qualified": 2,
     "new_conversion": 0,
-    "suppressed": 1791,
-    "duplicates": 307,
+    "suppressed": 1778,
+    "duplicates": 309,
     "errors": 4,
-    "stale_updates": 12,
-    "policy_revalidated": 2074,
+    "stale_updates": 38,
+    "policy_revalidated": 2077,
     "policy_newly_suppressed": 0,
-    "out_of_scope": 14872,
-    "archived": 13
+    "out_of_scope": 14867,
+    "archived": 2
   },
   "suppression_reasons": {
-    "full-time compensation is missing or unverified": 1492,
-    "fit score 4.0 below 6.0": 176,
-    "posting explicitly targets graduation year(s) 2028; candidate is 2027": 15,
+    "full-time compensation is missing or unverified": 1486,
+    "fit score 4.0 below 6.0": 171,
+    "posting explicitly targets graduation year(s) 2028; candidate is 2027": 14,
     "fit score 5.0 below 6.0": 3,
     "fit score 3.5 below 6.0": 12,
+    "fit score 4.5 below 6.0": 28,
     "title explicitly identifies a non-engineering career track": 50,
     "fit score 5.8 below 6.0": 2,
-    "fit score 4.5 below 6.0": 28,
     "fit score 5.5 below 6.0": 4,
     "minimum experience is 7 years with no new-grad override": 1,
     "role materially expects publications/research credentials": 3,
     "minimum experience is 5 years with no new-grad override": 1,
-    "role title explicitly targets PhD/doctoral candidates": 4
+    "role title explicitly targets PhD/doctoral candidates": 3
   }
 }

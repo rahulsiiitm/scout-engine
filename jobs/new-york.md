@@ -1,12 +1,11 @@
 # New York
 
-Updated 2026-12-07 10:15 IST. [All regions](README.md)
+Updated 2026-12-08 03:43 IST. [All regions](README.md)
 
-## Internships, thesis and working student (14)
+## Internships, thesis and working student (13)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineer Internship (Summer 2027) | Gusto | New York, NY - Hybrid | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8415853) |
 | Software Engineering Intern, Frontend (Summer 2027) | Notion | New York, New York, San Francisco, Cali… | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application) |
 | Software Engineering Intern, iOS (Summer 2027) | Notion | New York, New York | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application) |
 | Machine Learning Engineer Intern - Summer 2027 | IMC | New York, United States | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) |
@@ -25,13 +24,13 @@ Updated 2026-12-07 10:15 IST. [All regions](README.md)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Research Engineer, Speech Models | Decagon | San Francisco, New York City | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4/application) |
 | Applied AI Engineer, Prototyping, New York | Mistral AI | New York | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90/application) |
 | People AI Operations Specialist | Deepgram | USA - Remote, San Francisco, CA, Ann Ar… | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4/application) |
 | Software Engineer - AI Experiences | Mercury | San Francisco, CA, New York, NY, Portla… | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6233238004) |
 | Full-Stack Software Engineer, Experience | Pinecone | New York City | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/pinecone/08760530-e6c3-4167-9272-923d85a2388d/application) |
 | Software Engineer, Solutions Engineering | Justworks | New York, New York | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/justworks/jobs/8286381?gh_jid=8286381) |
 | Enterprise AI Development Strategist | Scale AI | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4741087005) |
-| Research Engineer, Audio and Speech | Decagon | San Francisco, New York City | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4/application) |
 | Software Engineer, Agent (New Grad 2027) | Sierra | San Francisco, CA, New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00/application) |
 | Frontend Engineer, AI Observability &amp; Evals Platform | LangChain | San Francisco, CA, Boston, MA, New York… | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/langchain/f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c/application) |
 | Research Engineer | Decagon | San Francisco, New York City | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/9231a1ba-d9f5-4ddd-b398-158297ea7db9/application) |
@@ -44,9 +43,9 @@ Updated 2026-12-07 10:15 IST. [All regions](README.md)
 | Software Engineer, Backend | Robinhood | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592) |
 | C++ Software Engineer | IMC | New York, United States | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4673650101) |
 | Software Engineer, Android | Ramp | New York, NY (HQ), Remote (Canada), San… | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040/application) |
+| AI Deployment Strategist | Pigment | New York | Graduate | AI/ML | Not stated | Not stated | USD 164,000-205,000/yr | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/27d0415e-b9fe-446f-bf45-aa95c660b0a8/apply) |
 | Software Engineer - Core Interfaces | Palantir | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa/apply) |
 | Software Engineer - Developer Productivity | Palantir | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/3c84af24-b7aa-483e-b2c3-e1d83494fe15/apply) |
 | Web Application Developer - Defense | Palantir | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/6a82fd06-5754-46c2-8214-9ca4cd89fb9d/apply) |
 | Software Engineer, New Grad - Query Engines | Palantir | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply) |
-| AI Deployment Strategist | Pigment | New York | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/27d0415e-b9fe-446f-bf45-aa95c660b0a8/apply) |
 | Web Developer | Cohere | Toronto, San Francisco, Canada, New Yor… | Graduate | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/cohere/4232d337-fbc7-4e8c-81d5-2903ab0eb6e8/application) |

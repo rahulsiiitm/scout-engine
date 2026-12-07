@@ -1,6 +1,6 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-07 10:15 IST. [All regions](README.md)
+Updated 2026-12-08 03:43 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
@@ -8,6 +8,8 @@ These postings name no seniority or years of experience. Check each before apply
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Platform Engineer II - Observability | Mollie | Lisbon | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/mollie/4ec43d2c-aa63-47e0-92f4-17d07cb60f9d/application) |
+| Data Scientist, Forecasting &amp; Performance | Spotify | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.lever.co/spotify/ca16c516-c646-4024-a8fd-f1c897ec13ad/apply) |
 | Application Security Engineer | Intercom | Dublin, Ireland | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/8446044) |
 | Full Stack Engineer II - Observability | Elastic | Portugal | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) |
 | AI R&amp;D Software Engineer – Multilinguality (f/m/d) | Aleph Alpha | Heidelberg | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/AlephAlpha/09c49a02-8923-447c-ba08-816b571a57cd/application) |
@@ -23,9 +25,7 @@ These postings name no seniority or years of experience. Check each before apply
 | AI R&amp;D Engineer – Model Training (f/m/d) | Aleph Alpha | Heidelberg, Berlin | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/AlephAlpha/0ed0c9ef-8e9f-4161-80e6-55fc95c93736/application) |
 | Full-Stack Engineer - ElevenMusic | ElevenLabs | Remote, Denmark, Poland, United Kingdom… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096/application) |
 | Research Engineer, Reinforcement Learning Systems | Mistral AI | Paris, Warsaw, London | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/dff09cb5-0c21-4bec-971b-297225d5fbcd/application) |
-| Applied AI Engineer - Startups | OpenAI | London, UK, Berlin, Germany, Munich, Ge… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openai/980bc2ea-2c35-4546-bb48-5496a4e6847f/application) |
 | Site Reliability Engineer (Platform) - remote friendly | Qonto | Paris, France, Berlin, Germany, Milan,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/qonto/47e64e26-220b-4fd2-ac55-140734f93b2e/application) |
-| Site Reliability Engineer - Data Platform | N26 | Berlin | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-04 | [Apply](https://n26.com/en-eu/careers/positions/8378357?gh_jid=8378357) |
 | Threat Research Engineer, Security Factory: Threat Research | GitLab | Remote, Poland | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8891698002) |
 | Frontend Engineer | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/4386a10b-e049-489f-8a5e-ec0643153056/application) |
 | Full-Stack Engineer - ElevenAPI | ElevenLabs | Remote, Europe, Switzerland, Poland, Un… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152/application) |

@@ -319,3 +319,8 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 | 2026-12-07 10:13 | career:google.com | adapter error: Google: robots.txt disallows https://www.google.com/about/careers/applications/jobs/results/ |
 | 2026-12-07 10:13 | career:nvidia.com | adapter error: NVIDIA: robots.txt disallows https://jobs.nvidia.com/ |
 | 2026-12-07 10:14 | career:qualcomm.com | adapter error: Qualcomm: robots.txt disallows https://careers.qualcomm.com/careers |
+| 2026-12-08 03:39 | greenhouse:xai | adapter error: failed to fetch https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404 |
+| 2026-12-08 03:42 | career:google.com | adapter error: Google: robots.txt disallows https://www.google.com/about/careers/applications/jobs/results/ |
+| 2026-12-08 03:42 | career:nvidia.com | adapter error: NVIDIA: robots.txt disallows https://jobs.nvidia.com/ |
+| 2026-12-08 03:42 | career:qualcomm.com | adapter error: Qualcomm: robots.txt disallows https://careers.qualcomm.com/careers |
