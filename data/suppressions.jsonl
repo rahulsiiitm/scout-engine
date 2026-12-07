@@ -1,6 +1,3 @@
-{"id": "ashby:openai:24f3c017-d844-4df1-bc52-71f95b6e731d", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:25:55.592425+00:00"}
-{"id": "ashby:openai:ee047eec-ae79-474b-9f1b-764242bc3c63", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:25:55.757748+00:00"}
-{"id": "ashby:openai:82492010-ea96-449d-9949-b726b1a22616", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:25:56.058229+00:00"}
 {"id": "ashby:openai:33b8effb-b048-4934-a279-87fff192a330", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:25:56.188389+00:00"}
 {"id": "ashby:openai:2006f284-96ff-42d9-bd40-8c71529b93ae", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:25:56.337447+00:00"}
 {"id": "ashby:openai:0a24703f-6108-4422-807e-78831dd98ed1", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:25:56.672047+00:00"}
@@ -1998,3 +1995,6 @@
 {"id": "career:www.metacareers.com:4ae6b4e3c2838117", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-04T16:38:02.952943+00:00"}
 {"id": "career:careers.adobe.com:a65dc0c0e529866e", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-06T04:22:14.775436+00:00"}
 {"id": "career:careers.adobe.com:6ef154e76964c4e8", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-06T04:22:14.808346+00:00"}
+{"id": "smartrecruiters:deliveryhero:744000165629348", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-07T04:42:04.934399+00:00"}
+{"id": "career:www.metacareers.com:14de478a9fc8fd92", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-07T04:43:48.113753+00:00"}
+{"id": "career:www.metacareers.com:268266c4944d3d21", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-07T04:43:48.135322+00:00"}

@@ -1,13 +1,14 @@
 # New York: level not stated
 
-Updated 2026-12-06 09:54 IST. [All regions](README.md)
+Updated 2026-12-07 10:15 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (100)
+## Level not stated (101)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Security Engineer, Investigations - i3E | Meta | Bellevue, Washington, US, Menlo Park, C… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-07 | [Apply](https://www.metacareers.com/profile/job_details/1585631866900502/) |
 | Frontend Software Engineer, Dots | OpenAI | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981/application) |
 | Data Engineer | Meta | New York, New York, US | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.metacareers.com/profile/job_details/1173031435454273/) |
 | LLM Researcher | Jane Street | New York, New York, United States | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002) |
