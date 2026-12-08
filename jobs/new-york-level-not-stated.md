@@ -1,10 +1,10 @@
 # New York: level not stated
 
-Updated 2026-12-08 03:43 IST. [All regions](README.md)
+Updated 2026-12-09 02:35 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (102)
+## Level not stated (101)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,6 @@ These postings name no seniority or years of experience. Check each before apply
 | LLM Researcher | Jane Street | New York, New York, United States | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002) |
 | Software Engineer, Web, Government Products | Robinhood | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577) |
 | Creative AI Engineer | Harvey | New York | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/harvey/a42047fc-fbd1-4e14-bf10-15207ae2d060/application) |
-| Applied AI Engineer | AssemblyAI | San Francisco, New York, London | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/assemblyai/jobs/4752669005) |
 | Software Engineer, GPU Infrastructure | Cohere | Seattle, Canada, New York, California | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4/application) |
 | Software Engineer \| Infrastructure | Gecko Robotics | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/gecko-robotics/4f0d1bca-72e2-4d51-81c1-b6a67a8fcad9/application) |
 | Software Engineer, Frontend | Ramp | New York, NY (HQ), Remote (Canada), San… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/6511d68f-b65d-4499-962f-7e2f75eabe3f/application) |

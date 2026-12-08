@@ -1,13 +1,14 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote: level not stated
 
-Updated 2026-12-08 03:43 IST. [All regions](README.md)
+Updated 2026-12-09 02:35 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (64)
+## Level not stated (65)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineer, Coding Agents | Lovable | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5/application) |
 | Robotics Manufacturing Software Engineer | Dexory | Wallingford, UK | Not stated | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/dexory/jobs/5041632101) |
 | Trust Tech - Software Engineer II | Trustpilot | Edinburgh | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://corporate.trustpilot.com/careers/job/8433961?gh_jid=8433961) |
 | Trust Tech - Software Engineer II | Trustpilot | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://corporate.trustpilot.com/careers/job/8402143?gh_jid=8402143) |
@@ -37,7 +38,7 @@ These postings name no seniority or years of experience. Check each before apply
 | Autonomy Engineer - ML &amp; DL Infrastructure | Skydio | Zurich, Switzerland | Not stated | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/skydio/7a611e90-4034-4e35-acce-388f48f7d3c0/application) |
 | Software Engineer - Simulation &amp; Robotics | Skydio | Zurich, Switzerland | Not stated | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/skydio/3193c6ab-27d2-4558-8ad8-1d3a1512ab72/application) |
 | Autonomy Engineer - Deep Learning | Skydio | Zurich, Switzerland | Not stated | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/skydio/1208ec60-0fb6-4e5d-bf1f-af1312139a84/application) |
-| Software Engineer | Legora | United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/94ba8580-636d-4fe7-becd-fbfe44bb367d/application) |
+| Software Engineer | Legora | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/94ba8580-636d-4fe7-becd-fbfe44bb367d/application) |
 | Cybersecurity Engineer | Jane Street | London, England, United Kingdom | Not stated | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8057310002?gh_jid=8057310002) |
 | Software Control Teleoperation Engineer | Humanoid | UK, London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/humanoid/1927cb7f-3096-472f-9f35-455cad261264/application) |
 | Software Engineer | Wolt | London, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/wolt/jobs/7758312) |

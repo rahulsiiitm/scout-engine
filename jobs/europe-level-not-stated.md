@@ -1,13 +1,18 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-08 03:43 IST. [All regions](README.md)
+Updated 2026-12-09 02:35 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (128)
+## Level not stated (130)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Platform Engineer II - Observability | Mollie | Milan | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e/application) |
+| Safety Critical Embedded Software Engineer, Flight Software | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | English | Not listed | 2026-12-08 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072269101) |
+| Software Engineer (Full-Stack) | Adyen | Amsterdam | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8105757) |
+| Forward Deployed Software Engineer | Palantir | Munich, Germany | Not stated | Software | Not stated | German required | Not listed | 2026-12-08 | [Apply](https://jobs.lever.co/palantir/a8eb96f4-e39b-4c0f-b42e-610165b88f34/apply) |
+| Software Engineer (Compute) | Pigment | France | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.lever.co/pigment/87fc3651-cbb0-4236-8bc2-b3e86f238261/apply) |
 | Platform Engineer II - Observability | Mollie | Lisbon | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/mollie/4ec43d2c-aa63-47e0-92f4-17d07cb60f9d/application) |
 | Data Scientist, Forecasting &amp; Performance | Spotify | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.lever.co/spotify/ca16c516-c646-4024-a8fd-f1c897ec13ad/apply) |
 | Application Security Engineer | Intercom | Dublin, Ireland | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/8446044) |
@@ -20,15 +25,13 @@ These postings name no seniority or years of experience. Check each before apply
 | Security Engineer - Paris | H Company | Hybrid Paris, Hybrid London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a/application) |
 | Trust Tech - Software Engineer II | Trustpilot | Copenhagen | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
 | Full Stack Software Developer - React / Python / PostgreSQL | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101) |
-| Software Engineer, Agent | Sierra | Stockholm | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/64219d65-4f2e-495c-9109-71e6cdacb91a/application) |
-| Software Engineer, Agent | Sierra | Amsterdam | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/8c3f4128-2618-4b92-a148-b9669efd8a48/application) |
-| AI R&amp;D Engineer – Model Training (f/m/d) | Aleph Alpha | Heidelberg, Berlin | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/AlephAlpha/0ed0c9ef-8e9f-4161-80e6-55fc95c93736/application) |
+| Software Engineer, Agent (Swedish speaking) | Sierra | Stockholm | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/64219d65-4f2e-495c-9109-71e6cdacb91a/application) |
+| Software Engineer, Agent (Dutch speaking) | Sierra | Amsterdam | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/8c3f4128-2618-4b92-a148-b9669efd8a48/application) |
 | Full-Stack Engineer - ElevenMusic | ElevenLabs | Remote, Denmark, Poland, United Kingdom… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096/application) |
 | Research Engineer, Reinforcement Learning Systems | Mistral AI | Paris, Warsaw, London | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/dff09cb5-0c21-4bec-971b-297225d5fbcd/application) |
 | Site Reliability Engineer (Platform) - remote friendly | Qonto | Paris, France, Berlin, Germany, Milan,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/qonto/47e64e26-220b-4fd2-ac55-140734f93b2e/application) |
 | Threat Research Engineer, Security Factory: Threat Research | GitLab | Remote, Poland | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8891698002) |
 | Frontend Engineer | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/4386a10b-e049-489f-8a5e-ec0643153056/application) |
-| Full-Stack Engineer - ElevenAPI | ElevenLabs | Remote, Europe, Switzerland, Poland, Un… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152/application) |
 | AI Venture Builder / Founder in Residence (m/f/d) - Germany remote | GoStudent | Germany Remote | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://www.gostudent.org/en-gb/job-position/?gh_jid=5030727101) |
 | Robotics Mechanical Engineer | Helsing | Barcelona | Not stated | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://helsing.ai/jobs/5030588101?gh_jid=5030588101) |
 | Robotics Actuator Design Engineer | Helsing | Barcelona | Not stated | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://helsing.ai/jobs/5030567101?gh_jid=5030567101) |
@@ -54,7 +57,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Full-Stack Engineer - Creative Agents | ElevenLabs | Remote, Europe, Switzerland, Poland, Un… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe/application) |
 | Product Engineer | Mentimeter | Stockholm | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/mentimeter/jobs/4997702101) |
 | Software Engineer - Simulation Platform | Proxima Fusion | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/proxima-fusion/0186dc7c-d6b1-44e0-aa35-dee6536eac78/application) |
-| Applied AI Engineer, Codex | OpenAI | Madrid, Spain | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openai/566a5565-925c-4367-9912-6b64841beba2/application) |
 | Fullstack Engineer - Mid Level - Actions Team | Staffbase | Berlin, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/staffbase/jobs/8819543002) |
 | Site Reliability Engineer - Platform Team | Legora | Stockholm HQ, Malmö | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/c6d79161-748c-43a4-a762-95826ed8847f/application) |
 | Software Engineer - Platform Team | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/9a04bbd8-0583-48de-9606-431c01079b8b/application) |

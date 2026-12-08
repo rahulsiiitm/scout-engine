@@ -1,11 +1,12 @@
 # New York
 
-Updated 2026-12-08 03:43 IST. [All regions](README.md)
+Updated 2026-12-09 02:35 IST. [All regions](README.md)
 
-## Internships, thesis and working student (13)
+## Internships, thesis and working student (14)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineering Intern - Summer 2027 | Mercury | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) |
 | Software Engineering Intern, Frontend (Summer 2027) | Notion | New York, New York, San Francisco, Cali… | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application) |
 | Software Engineering Intern, iOS (Summer 2027) | Notion | New York, New York | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application) |
 | Machine Learning Engineer Intern - Summer 2027 | IMC | New York, United States | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) |
@@ -20,13 +21,15 @@ Updated 2026-12-08 03:43 IST. [All regions](README.md)
 | Information Security Engineer, Internship | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb/apply) |
 | Data Engineer Intern, Product Analytics (Summer 2027) | Meta | Menlo Park, California, US, Seattle, Wa… | Internship | Software | Not stated | Not stated | Not listed | 2026-11-28 | [Apply](https://www.metacareers.com/profile/job_details/1373603594867455/) |
 
-## Graduate and junior (25)
+## Graduate and junior (26)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Infrastructure Software Engineer, Enterprise GenAI | Scale AI | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4665557005) |
 | Research Engineer, Speech Models | Decagon | San Francisco, New York City | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4/application) |
 | Applied AI Engineer, Prototyping, New York | Mistral AI | New York | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90/application) |
 | People AI Operations Specialist | Deepgram | USA - Remote, San Francisco, CA, Ann Ar… | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4/application) |
+| Applied AI Engineer | AssemblyAI | San Francisco, New York, London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/assemblyai/jobs/4752669005) |
 | Software Engineer - AI Experiences | Mercury | San Francisco, CA, New York, NY, Portla… | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6233238004) |
 | Full-Stack Software Engineer, Experience | Pinecone | New York City | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/pinecone/08760530-e6c3-4167-9272-923d85a2388d/application) |
 | Software Engineer, Solutions Engineering | Justworks | New York, New York | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/justworks/jobs/8286381?gh_jid=8286381) |
@@ -48,4 +51,3 @@ Updated 2026-12-08 03:43 IST. [All regions](README.md)
 | Software Engineer - Developer Productivity | Palantir | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/3c84af24-b7aa-483e-b2c3-e1d83494fe15/apply) |
 | Web Application Developer - Defense | Palantir | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/6a82fd06-5754-46c2-8214-9ca4cd89fb9d/apply) |
 | Software Engineer, New Grad - Query Engines | Palantir | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply) |
-| Web Developer | Cohere | Toronto, San Francisco, Canada, New Yor… | Graduate | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/cohere/4232d337-fbc7-4e8c-81d5-2903ab0eb6e8/application) |
