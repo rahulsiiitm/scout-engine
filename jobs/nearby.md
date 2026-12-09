@@ -1,6 +1,6 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote
 
-Updated 2026-12-09 02:35 IST. [All regions](README.md)
+Updated 2026-12-10 00:35 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (5)
 
@@ -12,10 +12,11 @@ Updated 2026-12-09 02:35 IST. [All regions](README.md)
 | Internship - Reinforcement Learning for Navigation | ANYbotics | Zurich, Switzerland | Internship | AI/ML | Not stated | Not stated | CHF 3,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/anybotics/9d34ce1f-0dae-4cf3-85b0-d231dfb4851b/apply) |
 | Software Engineer, Internship | Palantir | London, United Kingdom | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602/apply) |
 
-## Graduate and junior (9)
+## Graduate and junior (10)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Associate Backend Engineer | GitLab | Remote, United Kingdom | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
 | Forward Deployed Engineer - ML (London) | Modal | London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6/application) |
 | Software Engineer | Applied Intuition | London | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/applied/3d90d408-7a14-4fe1-861c-571435d92d8a/application) |
 | Software Engineer, Spend | Airwallex | AU - Melbourne | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/airwallex/fe00d5d7-9db3-4a12-8ac2-3e5373857782/application) |

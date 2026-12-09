@@ -1,12 +1,11 @@
 # Singapore
 
-Updated 2026-12-09 02:35 IST. [All regions](README.md)
+Updated 2026-12-10 00:35 IST. [All regions](README.md)
 
-## Internships, thesis and working student (2)
+## Internships, thesis and working student (1)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineer Intern | Coinbase | Hybrid - Singapore | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873) |
 | Software Engineer, Internship | Palantir | Singapore, Singapore | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1/apply) |
 
 ## Graduate and junior (3)

@@ -1,13 +1,12 @@
 # European Union, including Germany
 
-Updated 2026-12-09 02:35 IST. [All regions](README.md)
+Updated 2026-12-10 00:35 IST. [All regions](README.md)
 
-## Internships, thesis and working student (27)
+## Internships, thesis and working student (24)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Working Student (f/m/x) Robot Remote Operator | Magazino | München | Working student | Robotics | Not stated | English | Not listed | 2026-12-08 | [Apply](https://magazino.jobs.personio.de/job/2920522) |
-| AI Engineer intern (x/f/m) - Berlin | Doctolib | Berlin | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2/application) |
 | Software Engineering intern - Fullstack (x/f/m) - Nantes | Doctolib | Nantes | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f/application) |
 | Intern AI &amp; Management Consulting (Agentic Customer Journey) | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) |
 | R&amp;D Intern – Humanoid Robotics &amp; Physical AI | Sereact | Stuttgart Schockenriedstr. 17 | Internship | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8/application) |
@@ -17,12 +16,10 @@ Updated 2026-12-09 02:35 IST. [All regions](README.md)
 | Praktikum KI-Lösungen &amp; Automatisierung im Energiemarkt (m/w/d) | Enpal | Berlin | Internship | AI/ML | Not stated | Posting in German | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/fdb35915-85a7-4616-bc78-c7db06e2411f/application) |
 | Praktikum AI &amp; Automation – Virtual Power Plant (m/w/d) | Enpal | Berlin | Internship | AI/ML | Not stated | Posting in German | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/92a4b0d6-3eeb-414d-b609-7aa2d796734c/application) |
 | Software Engineer Intern | Back Market | Barcelona | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/backmarket/09ecb805-3072-4e44-a66b-17c4bdb738f5/application) |
-| Software Engineer Intern | Back Market | Paris | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/backmarket/154e6aa0-dbeb-4521-8135-3304118c822b/application) |
 | Machine Learning Engineer Intern (x/f/m) | Doctolib | Paris | Internship | AI/ML | Not stated | French required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030/application) |
 | Internship - AI Venture Development (f/m/x) | Marvel Fusion | Munich | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101) |
 | Intern, Data Engineering | Bitpanda | Barcelona, Spain | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101) |
 | Software Engineer Intern - Fullstack (x/f/m) - Amsterdam | Doctolib | Amsterdam | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/f3605428-4d4f-414c-88d1-787b55518e1c/application) |
-| Software Engineer Intern - Fullstack (x/f/m) - Milano | Doctolib | Milan | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/19f389f4-1374-4c61-ae03-aae839f65bf4/application) |
 | Machine Learning Intern 2027 (Dublin) | Pinterest | Dublin, IE | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
 | Applied Science Intern | Datadog | Paris, France | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) |
 | Software Engineering Intern | Datadog | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
@@ -34,10 +31,11 @@ Updated 2026-12-09 02:35 IST. [All regions](README.md)
 | Internship - Software Engineer (Back, Fullstack) | Pigment | Paris | Internship | Software | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a/apply) |
 | Data Scientist Internship | Pigment | Paris | Internship | AI/ML | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf/apply) |
 
-## Graduate and junior (41)
+## Graduate and junior (42)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Project Engineer - Robotic Cells | Sereact | Stuttgart Schockenriedstr. 17 | Graduate | Robotics | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/sereact/425ffeaa-ec37-4a1f-aa8c-e864913546f9/application) |
 | Robotic Systems &amp; Reliability Engineer (m/f/d) | Sereact | Germany | Graduate | Robotics | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/sereact/9134861b-4bd8-41ea-b28e-dd590bf7562e/application) |
 | Data Scientist, Growth | Apify | Prague | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/apify/b311d2b7-43ee-4eeb-ad3a-a469f7f3e0db/application) |
 | Applied AI Engineer | Mistral AI | Munich, Luxembourg, Amsterdam | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/4afd26e3-0e10-42cf-ade5-b4d04ba30997/application) |

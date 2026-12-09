@@ -1,13 +1,15 @@
 # New York: level not stated
 
-Updated 2026-12-09 02:35 IST. [All regions](README.md)
+Updated 2026-12-10 00:35 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (101)
+## Level not stated (103)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Research Engineer / Scientist, Pretraining Alignment | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
+| Applied AI Engineer, Enterprise | OpenAI | San Francisco, New York City, Mountain… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/openai/01091aed-427d-4e10-8cdb-fb500cf55bb9/application) |
 | Product Engineer, Finetuning | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) |
 | Data Scientist, Meta Superintelligence Labs (Safety) | Meta | Menlo Park, California, US, New York, N… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-07 | [Apply](https://www.metacareers.com/profile/job_details/4639028663082379/) |
 | Security Engineer, Investigations - i3E | Meta | Bellevue, Washington, US, Menlo Park, C… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-07 | [Apply](https://www.metacareers.com/profile/job_details/1585631866900502/) |
@@ -85,8 +87,8 @@ These postings name no seniority or years of experience. Check each before apply
 | Software Engineer, Full Stack — Dots | OpenAI | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445/application) |
 | Research Engineer / Performance Engineer, RL Distributed Systems | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5438030008) |
 | Product Security Engineer, North Security | Cohere | Toronto, Calgary, Boston, Canada, Seatt… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2/application) |
-| Salesforce Developer | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5413374008) |
 | Security Engineer, Corporate Security | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5397319008) |
+| DevOps / AgentOps Engineer, GTM Systems | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5392856008) |
 | AI Infrastructure Operations, Demand Planning | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5382750008) |
 | Machine Learning Infrastructure Engineer, Safeguards Research | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5364804008) |
 | Software Engineer, Backend | Mistral AI | New York | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/80f8c81d-394f-4892-8f06-97a880563cc7/application) |

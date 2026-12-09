@@ -1,16 +1,3 @@
-{"id": "ashby:openai:b00e0207-d65f-4445-87d5-798f6c895dec", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:03.200342+00:00"}
-{"id": "ashby:openai:276ab0c5-f8d3-45d3-92d4-805a5ffdd376", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:03.869931+00:00"}
-{"id": "ashby:openai:a0ccedf1-2bb7-4f10-8be8-db50f9ae02c3", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:04.070054+00:00"}
-{"id": "ashby:openai:83a99320-d95b-49f4-b819-1d723a5adf08", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:04.262053+00:00"}
-{"id": "ashby:openai:644bf871-a584-49e2-8545-240313d9c8b9", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:04.547963+00:00"}
-{"id": "ashby:openai:b29816ed-6ffc-4ab4-a98c-7f0e051762e5", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:04.868253+00:00"}
-{"id": "ashby:openai:9248eab6-74e0-4940-98eb-ca09b17da532", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:05.025012+00:00"}
-{"id": "ashby:openai:2b148425-b807-46a5-97e1-fae307aacb80", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:05.206801+00:00"}
-{"id": "ashby:openai:4df2842a-016d-4c69-a011-fab47aa5f981", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:05.348306+00:00"}
-{"id": "ashby:openai:6ba0ce24-ad32-4c3b-b49c-b373be9a8480", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:05.526532+00:00"}
-{"id": "ashby:openai:91cf75be-a3c6-4f39-9623-f72186fd8553", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:05.702345+00:00"}
-{"id": "ashby:openai:1dc6d2b7-e89f-4d76-8b26-c085b6f4d827", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:06.035026+00:00"}
-{"id": "ashby:openai:2ded7835-eadb-4b36-8500-ca91df5ddb4a", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:07.463198+00:00"}
 {"id": "ashby:openai:c5d3a06a-eb31-425d-94d3-1664070c31e4", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:07.623643+00:00"}
 {"id": "ashby:openai:0ec3c7aa-38fe-425c-a704-411067bca9d9", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:07.764245+00:00"}
 {"id": "ashby:openai:ee6b7ece-ffcb-4546-8b4c-ef755ec21c14", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:07.904108+00:00"}
@@ -1998,3 +1985,16 @@
 {"id": "smartrecruiters:Continental:744000165996180", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-08T21:02:35.623657+00:00"}
 {"id": "personio:magazino:2920522", "reason": "fit score 5.6 below 6.0", "recorded_at": "2026-12-08T21:02:48.720404+00:00"}
 {"id": "personio:personio:2919785", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-08T21:02:49.622173+00:00"}
+{"id": "greenhouse:gitlab:8955474002", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-09T18:59:23.943239+00:00"}
+{"id": "greenhouse:anthropic:5506000008", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-09T18:59:52.698111+00:00"}
+{"id": "lever:paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-09T19:00:29.064712+00:00"}
+{"id": "ashby:sereact:425ffeaa-ec37-4a1f-aa8c-e864913546f9", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-09T19:00:55.363594+00:00"}
+{"id": "ashby:openai:01091aed-427d-4e10-8cdb-fb500cf55bb9", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-09T19:01:05.257279+00:00"}
+{"id": "smartrecruiters:grab:744000166121979", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-09T19:01:32.412686+00:00"}
+{"id": "smartrecruiters:deliveryhero:744000166151449", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-09T19:01:59.219286+00:00"}
+{"id": "smartrecruiters:deliveryhero:744000166150779", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-09T19:01:59.221895+00:00"}
+{"id": "smartrecruiters:deliveryhero:744000166119879", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-09T19:01:59.224565+00:00"}
+{"id": "smartrecruiters:deliveryhero:744000166116846", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-09T19:01:59.226822+00:00"}
+{"id": "smartrecruiters:deliveryhero:744000166116899", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-09T19:01:59.229014+00:00"}
+{"id": "smartrecruiters:Continental:744000166292699", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-09T19:02:20.476340+00:00"}
+{"id": "smartrecruiters:Continental:744000166250530", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-09T19:02:20.481667+00:00"}

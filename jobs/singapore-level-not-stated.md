@@ -1,13 +1,14 @@
 # Singapore: level not stated
 
-Updated 2026-12-09 02:35 IST. [All regions](README.md)
+Updated 2026-12-10 00:35 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (8)
+## Level not stated (9)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Data Scientist (Analytics), OmniCommerce | Grab | Singapore, sg | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/Grab/744000166121979-data-scientist-analytics-omnicommerce?oga=true) |
 | Software Engineer II - Financial Platform | Airwallex | SG - Singapore | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/airwallex/64f4b43e-586e-4a9f-b96f-f9725f4ba1b9/application) |
 | Software Engineer, Agent | Sierra | Singapore | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/43e6eda7-6e46-43e8-82a5-6e5035f063bb/application) |
 | Applied AI Engineer | OpenAI | Singapore | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openai/8acfba11-707e-4d8e-a860-88643fae24ba/application) |
