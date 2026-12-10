@@ -2,11 +2,11 @@
   "version": 1,
   "note": "Bounded ranking nudges only; never bypass hard gates or alter fit score.",
   "role_weights": {
-    "unknown": -0.062
+    "unknown": -0.063
   },
   "source_weights": {
     "amazon": -0.167,
-    "ashby": -0.064,
+    "ashby": -0.067,
     "career_page": 0.0,
     "certa": 0.0,
     "devpost": -0.5,
@@ -14,7 +14,7 @@
     "flam": 0.0,
     "gc": 0.0,
     "greenboard": 0.0,
-    "greenhouse": -0.015,
+    "greenhouse": -0.016,
     "hiredoor": 0.0,
     "kaggle": -0.5,
     "lever": 0.0,

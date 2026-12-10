@@ -1,11 +1,12 @@
 # European Union, including Germany
 
-Updated 2026-12-10 00:35 IST. [All regions](README.md)
+Updated 2026-12-11 02:29 IST. [All regions](README.md)
 
-## Internships, thesis and working student (24)
+## Internships, thesis and working student (26)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineer Intern | Asana | Warsaw | Internship | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | Working Student (f/m/x) Robot Remote Operator | Magazino | München | Working student | Robotics | Not stated | English | Not listed | 2026-12-08 | [Apply](https://magazino.jobs.personio.de/job/2920522) |
 | Software Engineering intern - Fullstack (x/f/m) - Nantes | Doctolib | Nantes | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f/application) |
 | Intern AI &amp; Management Consulting (Agentic Customer Journey) | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) |
@@ -25,13 +26,14 @@ Updated 2026-12-10 00:35 IST. [All regions](README.md)
 | Software Engineering Intern | Datadog | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
 | Software Engineering Intern | Datadog | Madrid, Spain | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | Software Engineer Internship (2027 Start) | Optiver | Amsterdam, North Holland, Netherlands | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002) |
+| Intern AI &amp; Management Consulting (Value Engineering) | Celonis | Paris, France | Internship | AI/ML | Not stated | French required | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003) |
 | Automation &amp; Software Developer Intern (f/m/x) | Enpal | Milan | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/24ebfa69-5689-49f1-bf69-f7224d6b2ff4/application) |
 | Software Engineer Intern - France, Paris | Dataiku | France, Paris | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/5339585004) |
 | Forward Deployed Software Engineer, Internship | Palantir | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a/apply) |
 | Internship - Software Engineer (Back, Fullstack) | Pigment | Paris | Internship | Software | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a/apply) |
 | Data Scientist Internship | Pigment | Paris | Internship | AI/ML | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf/apply) |
 
-## Graduate and junior (42)
+## Graduate and junior (41)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +61,6 @@ Updated 2026-12-10 00:35 IST. [All regions](README.md)
 | AI Deployment Strategist, Physics - EMEA | Mistral AI | Paris, Madrid, Amsterdam, Marseille, Mu… | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/f8b8ed83-d80f-4142-816e-054d23121d75/application) |
 | AI Deployment Strategist | Mistral AI | Luxembourg | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/ce5c2671-6db3-499c-928f-ea5a919d566e/application) |
 | AI Deployment Strategist | Mistral AI | Amsterdam | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/4b088dc3-d21a-4eab-8151-5159e0254ca7/application) |
-| Software Integration Engineer | Applied Intuition | Stockholm | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/applied/9f926c5c-1a95-4099-b6c4-1c8351f60837/application) |
 | Golang Software Engineer | Thunes | Barcelona, Barcelona, Spain | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.thunes.com/jobs/6400109003?gh_jid=6400109003) |
 | Forward Deployed Software Engineer - Spain | Palantir | Madrid, Spain | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/53fb4c05-f949-4146-a046-5c063c36a628/apply) |
 | Growth Engineer (Full Stack Engineer) | Pigment | Paris | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/0aede960-d9cd-45c1-92e4-82e3cb3b2ae2/apply) |

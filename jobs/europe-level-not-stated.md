@@ -1,6 +1,6 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-10 00:35 IST. [All regions](README.md)
+Updated 2026-12-11 02:29 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
@@ -8,11 +8,13 @@ These postings name no seniority or years of experience. Check each before apply
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Met us at the AI Meetup? Let’s stay in touch! | Mentimeter | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://job-boards.eu.greenhouse.io/mentimeter/jobs/5075148101) |
+| Flight Control Software Engineer | Helsing | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://helsing.ai/jobs/5057072101?gh_jid=5057072101) |
+| Conversational Banking AI Specialist | N26 | Barcelona | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-10 | [Apply](https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200) |
+| Conversational Banking AI Specialist | N26 | Berlin | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-10 | [Apply](https://n26.com/en-eu/careers/positions/8417496?gh_jid=8417496) |
 | Software Engineer | Delivery Hero | Athens, gr | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000166150779-software-engineer?oga=true) |
-| Product Data Scientist I | Delivery Hero | Barcelona, es | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000166151449-product-data-scientist-i?oga=true) |
 | Platform Engineer II - Observability | Mollie | Milan | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e/application) |
 | Safety Critical Embedded Software Engineer, Flight Software | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | English | Not listed | 2026-12-08 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072269101) |
-| Software Engineer (Full-Stack) | Adyen | Amsterdam | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8105757) |
 | Forward Deployed Software Engineer | Palantir | Munich, Germany | Not stated | Software | Not stated | German required | Not listed | 2026-12-08 | [Apply](https://jobs.lever.co/palantir/a8eb96f4-e39b-4c0f-b42e-610165b88f34/apply) |
 | Software Engineer (Compute) | Pigment | France | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.lever.co/pigment/87fc3651-cbb0-4236-8bc2-b3e86f238261/apply) |
 | Platform Engineer II - Observability | Mollie | Lisbon | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/mollie/4ec43d2c-aa63-47e0-92f4-17d07cb60f9d/application) |
@@ -121,9 +123,7 @@ These postings name no seniority or years of experience. Check each before apply
 | Forward Deployed Software Engineer | Palantir | Vilnius, Lithuania | Not stated | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/98b81271-9e15-40b7-8dce-0c62f24702f9/apply) |
 | Delivery Quality Specialist – AI | Pigment | Paris | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/7646bb37-af86-4052-a5ac-8932633f1e07/apply) |
 | Backend Engineer - Data Platform | Spotify | Stockholm | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/spotify/186b763a-2a61-4563-8813-ff6b40c9c8a7/apply) |
-| Salesforce DevOps Engineer | Continental | Ribeirão, Braga, pt | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Continental/744000160831569-salesforce-devops-engineer?oga=true) |
 | IT specialist for simulation software (m/f/d) | Continental | Púchov, Trenčiansky kraj, sk | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Continental/744000163500629-it-specialist-for-simulation-software-m-f-d-?oga=true) |
-| Java Developer (Fleet Solutions) | Continental | Sergeičikai I, Kauno apskr., lt | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Continental/744000164774289-java-developer-fleet-solutions-?oga=true) |
 | Cloud FinOps Data Engineer - Tires | Continental | Timișoara, TM, ro | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Continental/744000164798260-cloud-finops-data-engineer-tires?oga=true) |
 | R&amp;D Virtual Tire Developer | Continental | Lousado, Braga, pt | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Continental/744000165196889-r-d-virtual-tire-developer?oga=true) |
 | Developer Support Specialist | CD PROJEKT RED | Warsaw, Masovian Voivodeship, pl | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000155784324-developer-support-specialist?oga=true) |

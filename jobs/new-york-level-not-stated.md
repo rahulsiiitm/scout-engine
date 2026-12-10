@@ -1,13 +1,14 @@
 # New York: level not stated
 
-Updated 2026-12-10 00:35 IST. [All regions](README.md)
+Updated 2026-12-11 02:29 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (103)
+## Level not stated (104)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Research Engineer, Notion Labs | Notion | San Francisco, California, New York, Ne… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da/application) |
 | Research Engineer / Scientist, Pretraining Alignment | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
 | Applied AI Engineer, Enterprise | OpenAI | San Francisco, New York City, Mountain… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/openai/01091aed-427d-4e10-8cdb-fb500cf55bb9/application) |
 | Product Engineer, Finetuning | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) |

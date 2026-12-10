@@ -1,23 +1,19 @@
 # New jobs and internships
 
-Updated 2026-12-10 00:35 IST. [All regions](README.md)
+Updated 2026-12-11 02:29 IST. [All regions](README.md)
 
 Internships, thesis, working-student, graduate and junior roles first seen in the last 36 hours.
 
-## European Union, including Germany (3)
+## European Union, including Germany (2)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineer Intern | Asana | Warsaw | Internship | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | Project Engineer - Robotic Cells | Sereact | Stuttgart Schockenriedstr. 17 | Graduate | Robotics | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/sereact/425ffeaa-ec37-4a1f-aa8c-e864913546f9/application) |
-| Working Student (f/m/x) Robot Remote Operator | Magazino | München | Working student | Robotics | Not stated | English | Not listed | 2026-12-08 | [Apply](https://magazino.jobs.personio.de/job/2920522) |
-| Robotic Systems &amp; Reliability Engineer (m/f/d) | Sereact | Germany | Graduate | Robotics | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/sereact/9134861b-4bd8-41ea-b28e-dd590bf7562e/application) |
 
-## New York (2)
+## New York (0)
 
-| Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineering Intern - Summer 2027 | Mercury | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) |
-| Infrastructure Software Engineer, Enterprise GenAI | Scale AI | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4665557005) |
+Nothing right now.
 
 ## Singapore (0)
 
