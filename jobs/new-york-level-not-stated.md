@@ -1,10 +1,10 @@
 # New York: level not stated
 
-Updated 2026-12-11 02:29 IST. [All regions](README.md)
+Updated 2026-12-12 03:43 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (104)
+## Level not stated (103)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -30,7 +30,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Research Engineer, Post-Training | Deepgram | USA - Remote, San Francisco, CA, New Yo… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Deepgram/dcea53a5-5650-406d-a154-fad077c4b81b/application) |
 | Forward Deployed Engineer - Software Engineer - USA | ElevenLabs | San Francisco, United States, New York | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/6c4c57c1-ec72-42ba-af3a-eb7aebbde2e6/application) |
 | Software Engineer, Agent (Spanish speaking) | Sierra | San Francisco, CA, New York, NY, Toronto | Not stated | Software | Not stated | Spanish required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/9d59c96e-e7f7-43cc-8069-bcdf3798fe2b/application) |
-| Software Engineer, Sandboxing | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5440427008) |
 | Software Engineer, Mobile Platform (iOS) | Notion | San Francisco, California, New York, Ne… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/95800771-37a4-4226-b03f-d4fc6ea88f65/application) |
 | Research Engineer / Research Scientist, RL Frontiers | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5438044008) |
 | Machine Learning Engineer | Ramp | New York, NY (HQ), Remote (US) | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/2888b101-b1da-4e53-a02e-1bb9b1b5a951/application) |

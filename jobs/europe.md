@@ -1,11 +1,12 @@
 # European Union, including Germany
 
-Updated 2026-12-11 02:29 IST. [All regions](README.md)
+Updated 2026-12-12 03:43 IST. [All regions](README.md)
 
-## Internships, thesis and working student (26)
+## Internships, thesis and working student (27)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Praktikum - Robotik, Simulation &amp; Intelligente Automatisierung - REF100837H | Continental | Hannover-Stöcken, NDS, de | Internship | Robotics | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://jobs.smartrecruiters.com/Continental/744000166632035-praktikum-robotik-simulation-intelligente-automatisierung-ref100837h?oga=true) |
 | Software Engineer Intern | Asana | Warsaw | Internship | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | Working Student (f/m/x) Robot Remote Operator | Magazino | München | Working student | Robotics | Not stated | English | Not listed | 2026-12-08 | [Apply](https://magazino.jobs.personio.de/job/2920522) |
 | Software Engineering intern - Fullstack (x/f/m) - Nantes | Doctolib | Nantes | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f/application) |
@@ -37,10 +38,10 @@ Updated 2026-12-11 02:29 IST. [All regions](README.md)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Associate GenAI Engineer | Dataiku | France, Paris | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6271322004) |
 | Project Engineer - Robotic Cells | Sereact | Stuttgart Schockenriedstr. 17 | Graduate | Robotics | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/sereact/425ffeaa-ec37-4a1f-aa8c-e864913546f9/application) |
 | Robotic Systems &amp; Reliability Engineer (m/f/d) | Sereact | Germany | Graduate | Robotics | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/sereact/9134861b-4bd8-41ea-b28e-dd590bf7562e/application) |
 | Data Scientist, Growth | Apify | Prague | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/apify/b311d2b7-43ee-4eeb-ad3a-a469f7f3e0db/application) |
-| Applied AI Engineer | Mistral AI | Munich, Luxembourg, Amsterdam | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/4afd26e3-0e10-42cf-ade5-b4d04ba30997/application) |
 | Forward Deployed Engineer - ML | Modal | Stockholm | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/modal/0d9c249b-f305-4b0e-b325-3242ac7274e7/application) |
 | Associate (AI) Solution Consultant - Orbit Program | Celonis | Munich, Germany | Graduate | AI/ML | Not stated | German required | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8216843003?gh_jid=8216843003) |
 | JAVA Software Engineer, Flights | KAYAK | Kaunas Office | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/kayak/8ee20bcc-9bce-4392-99da-ebe82ccf0a83/application) |

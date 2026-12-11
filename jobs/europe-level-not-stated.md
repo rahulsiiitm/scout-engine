@@ -1,13 +1,15 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-11 02:29 IST. [All regions](README.md)
+Updated 2026-12-12 03:43 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (132)
+## Level not stated (134)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Internal Developer Experience Engineer | ElevenLabs | London, Dublin, Croatia, Spain, Hungary… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104/application) |
+| Data Engineer - R&amp;D Digital Solutions | Continental | Lousado, Braga, pt | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://jobs.smartrecruiters.com/Continental/744000166700849-data-engineer-r-d-digital-solutions?oga=true) |
 | Met us at the AI Meetup? Let’s stay in touch! | Mentimeter | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://job-boards.eu.greenhouse.io/mentimeter/jobs/5075148101) |
 | Flight Control Software Engineer | Helsing | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://helsing.ai/jobs/5057072101?gh_jid=5057072101) |
 | Conversational Banking AI Specialist | N26 | Barcelona | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-10 | [Apply](https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200) |

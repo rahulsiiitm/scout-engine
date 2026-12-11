@@ -1,6 +1,6 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote
 
-Updated 2026-12-11 02:29 IST. [All regions](README.md)
+Updated 2026-12-12 03:43 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (5)
 
@@ -16,6 +16,7 @@ Updated 2026-12-11 02:29 IST. [All regions](README.md)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Trading Site Reliability Engineer | IMC | London, United Kingdom | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5048625101) |
 | Associate Backend Engineer | GitLab | Remote, United Kingdom | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
 | Forward Deployed Engineer - ML (London) | Modal | London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6/application) |
 | Software Engineer | Applied Intuition | London | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/applied/3d90d408-7a14-4fe1-861c-571435d92d8a/application) |
@@ -24,5 +25,4 @@ Updated 2026-12-11 02:29 IST. [All regions](README.md)
 | Software Engineer, New Grad - Query Engines | Palantir | London, United Kingdom | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply) |
 | Forward Deployed Software Engineer - AUS Government | Palantir | Canberra, Australia | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/8f15d728-99cc-4003-9add-928bd72a7f30/apply) |
 | AI Deployment Strategist | Pigment | London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/6cbc9f93-5034-4838-84b0-13fbcd742163/apply) |
-| Applied AI Engineer | Mistral AI | London | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/mistral.ai/1ac55397-7c38-4567-80dc-4b4bc31f4113/application) |
 | AI Deployment Strategist, Defense - UK | Mistral AI | London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/ee9d2f24-527c-4ad8-b50e-6dbacee081f4/application) |
