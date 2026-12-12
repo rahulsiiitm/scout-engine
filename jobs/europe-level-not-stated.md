@@ -1,15 +1,14 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-12 03:43 IST. [All regions](README.md)
+Updated 2026-12-13 02:19 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (134)
+## Level not stated (132)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Internal Developer Experience Engineer | ElevenLabs | London, Dublin, Croatia, Spain, Hungary… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104/application) |
-| Data Engineer - R&amp;D Digital Solutions | Continental | Lousado, Braga, pt | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://jobs.smartrecruiters.com/Continental/744000166700849-data-engineer-r-d-digital-solutions?oga=true) |
 | Met us at the AI Meetup? Let’s stay in touch! | Mentimeter | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://job-boards.eu.greenhouse.io/mentimeter/jobs/5075148101) |
 | Flight Control Software Engineer | Helsing | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://helsing.ai/jobs/5057072101?gh_jid=5057072101) |
 | Conversational Banking AI Specialist | N26 | Barcelona | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-10 | [Apply](https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200) |
@@ -23,7 +22,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Data Scientist, Forecasting &amp; Performance | Spotify | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.lever.co/spotify/ca16c516-c646-4024-a8fd-f1c897ec13ad/apply) |
 | Application Security Engineer | Intercom | Dublin, Ireland | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/8446044) |
 | Full Stack Engineer II - Observability | Elastic | Portugal | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) |
-| AI R&amp;D Software Engineer – Multilinguality (f/m/d) | Aleph Alpha | Heidelberg | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/AlephAlpha/09c49a02-8923-447c-ba08-816b571a57cd/application) |
 | Backend Engineer, Trusted Agentic Development | GitLab | Remote, Poland | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8935315002) |
 | Developer Experience Engineer - Paris | H Company | Hybrid Paris, Hybrid London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2/application) |
 | Developer Experience Engineer - London | H Company | Hybrid London, Hybrid Paris | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357/application) |

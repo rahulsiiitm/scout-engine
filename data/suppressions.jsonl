@@ -1,5 +1,3 @@
-{"id": "ashby:openai:72c497c3-0350-42d6-b538-abd9e9af9041", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:15.780541+00:00"}
-{"id": "ashby:openai:5a9e68f6-30b5-40c0-aa8c-c822c59140d0", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:16.789356+00:00"}
 {"id": "ashby:openai:4560b828-7624-414b-9670-6cc9bf0008ad", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:16.930765+00:00"}
 {"id": "ashby:openai:66b7c776-aa50-4e86-aec1-5c8e07868522", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:17.086429+00:00"}
 {"id": "ashby:openai:ac371165-c2b3-4289-9e97-0abc68287b91", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:17.256698+00:00"}
@@ -1998,3 +1996,5 @@
 {"id": "smartrecruiters:Continental:744000166632035", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-11T22:11:00.781734+00:00"}
 {"id": "smartrecruiters:Continental:744000166582179", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-11T22:11:00.784777+00:00"}
 {"id": "personio:merantix:2923829", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-11T22:11:12.948235+00:00"}
+{"id": "greenhouse:robinhood:8475675", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-12T20:44:43.035690+00:00"}
+{"id": "greenhouse:anthropic:5486491008", "reason": "fit score 3.5 below 6.0", "recorded_at": "2026-12-12T20:45:06.948608+00:00"}

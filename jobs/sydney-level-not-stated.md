@@ -1,6 +1,6 @@
 # Sydney: level not stated
 
-Updated 2026-12-12 03:43 IST. [All regions](README.md)
+Updated 2026-12-13 02:19 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
