@@ -3,7 +3,7 @@ from __future__ import annotations
 import hashlib
 import time
 from datetime import datetime, timezone
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urlsplit
 
 from .ashby import AshbyAdapter
 from .base import SourceAdapter, SourceError
@@ -20,7 +20,7 @@ from ..crawl.robots import RobotsPolicy
 from ..crawl.sitemap import parse_sitemap
 from ..discovery.ats_fingerprint import AtsFingerprint, fingerprint_ats_links
 from ..kind import infer_opportunity_kind
-from ..models import Opportunity, OpportunityKind
+from ..models import Opportunity
 
 
 _JOB_HINTS = ("job", "jobs", "opening", "openings", "position", "positions", "vacancy", "vacancies")

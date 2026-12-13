@@ -3,6 +3,10 @@ version: 1
 # Employer-owned public career surfaces. `auto` means:
 # official ATS fingerprint -> JobPosting JSON-LD -> static HTML -> browser fallback.
 # The crawler obeys robots.txt and never authenticates, bypasses CAPTCHAs, or crawls private portals.
+#
+# Retired on 2026-12-14 because they cannot be read without breaking those rules:
+#   Google, NVIDIA, Qualcomm: robots.txt disallows the job pages.
+#   Uber, xAI: the career page answers HTTP 403. xAI's public Greenhouse board is also gone (404).
 companies:
   - name: OpenAI
     domain: openai.com
@@ -29,22 +33,12 @@ companies:
     careers_url: https://cohere.com/careers
     priority: 1
     max_pages: 14
-  - name: xAI
-    domain: x.ai
-    careers_url: https://x.ai/careers
-    priority: 1
-    max_pages: 14
   - name: Sarvam AI
     domain: sarvam.ai
     careers_url: https://www.sarvam.ai/careers
     priority: 1
     max_pages: 18
 
-  - name: Google
-    domain: google.com
-    careers_url: https://www.google.com/about/careers/applications/jobs/results/
-    priority: 2
-    max_pages: 12
   - name: Microsoft
     domain: microsoft.com
     careers_url: https://jobs.careers.microsoft.com/global/en/search
@@ -70,21 +64,6 @@ companies:
     careers_url: https://www.atlassian.com/company/careers/all-jobs
     priority: 2
     max_pages: 14
-  - name: Uber
-    domain: uber.com
-    careers_url: https://www.uber.com/careers/list/
-    priority: 2
-    max_pages: 12
-  - name: NVIDIA
-    domain: nvidia.com
-    careers_url: https://jobs.nvidia.com/
-    priority: 2
-    max_pages: 14
-  - name: Qualcomm
-    domain: qualcomm.com
-    careers_url: https://careers.qualcomm.com/careers
-    priority: 2
-    max_pages: 12
   - name: AMD
     domain: amd.com
     careers_url: https://careers.amd.com/careers-home

@@ -47,15 +47,24 @@ def role_alignment_gate(opportunity: Opportunity) -> GateResult:
     return GateResult(True)
 
 
-def salary_gate(opportunity: Opportunity, minimum_lpa_exclusive: float = 10.0) -> GateResult:
+def salary_gate(
+    opportunity: Opportunity,
+    minimum_lpa_exclusive: float = 10.0,
+    require_verified: bool = True,
+) -> GateResult:
+    """Reject pay known to be too low. Unknown pay is rejected only when `require_verified` is set."""
     if opportunity.kind != OpportunityKind.FULL_TIME:
         return GateResult(True)
     comp = opportunity.compensation
     if comp is None or not comp.verified:
-        return GateResult(False, "full-time compensation is missing or unverified")
+        if require_verified:
+            return GateResult(False, "full-time compensation is missing or unverified")
+        return GateResult(True)
     min_lpa = comp.min_lpa_inr
     if min_lpa is None:
-        return GateResult(False, "full-time compensation cannot be verified in INR")
+        if require_verified:
+            return GateResult(False, "full-time compensation cannot be verified in INR")
+        return GateResult(True)
     if min_lpa <= minimum_lpa_exclusive:
         return GateResult(
             False,
@@ -150,6 +159,7 @@ def apply_hard_gates(
     opportunity: Opportunity,
     *,
     minimum_lpa_exclusive: float = 10.0,
+    require_verified_compensation: bool = True,
     candidate_has_publications: bool = False,
     max_years_without_override: float = 2.0,
     candidate_graduation_year: int | None = None,
@@ -158,7 +168,7 @@ def apply_hard_gates(
     gates = (
         role_alignment_gate(opportunity),
         candidate_stage_gate(opportunity),
-        salary_gate(opportunity, minimum_lpa_exclusive),
+        salary_gate(opportunity, minimum_lpa_exclusive, require_verified_compensation),
         seniority_gate(opportunity, max_years_without_override),
         graduation_gate(opportunity, candidate_graduation_year),
         research_gate(opportunity, candidate_has_publications),
