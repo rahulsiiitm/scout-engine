@@ -1,24 +1,21 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote: level not stated
 
-Updated 2026-12-14 01:31 IST. [All regions](README.md)
+Updated 2026-12-15 04:21 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (66)
+## Level not stated (62)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Software Engineer, Machine Learning - Central Integrity | Meta | London, GB | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://www.metacareers.com/profile/job_details/1445318067460987/) |
-| Software Engineer, Coding Agents | Lovable | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5/application) |
 | Robotics Manufacturing Software Engineer | Dexory | Wallingford, UK | Not stated | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/dexory/jobs/5041632101) |
 | Trust Tech - Software Engineer II | Trustpilot | Edinburgh | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://corporate.trustpilot.com/careers/job/8433961?gh_jid=8433961) |
 | Trust Tech - Software Engineer II | Trustpilot | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://corporate.trustpilot.com/careers/job/8402143?gh_jid=8402143) |
 | Backend Engineer (Go), Primitives: Workflow Engine | GitLab | Remote, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
 | LLM Researcher | Jane Street | London, England, United Kingdom | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8964333002?gh_jid=8964333002) |
-| Go Backend Engineer - Internal Systems | Qonto | London, UK | Not stated | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/qonto/1c527138-c252-417d-92cb-a9793857ca10/application) |
-| Software Engineer, Prime | Robinhood | London, UK | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383140?t=gh_src=&gh_jid=8383140) |
+| Software Engineer, Trust &amp; Safety | Robinhood | London, UK | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383140?t=gh_src=&gh_jid=8383140) |
 | Backend Engineer (Ruby), AI Engineering: AI Catalog | GitLab | Remote, United Kingdom | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8940898002) |
-| Software Engineer \| Identity and Access Management \| Full-Stack | DeepL | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/DeepL/0c9d3b11-a6d1-49d5-ac6b-41cb3f6f2a6c/application) |
 | Machine Learning Compiler Engineer | Jane Street | London, England, United Kingdom | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8927588002?gh_jid=8927588002) |
 | BackendEngineer, Source Code: Repository Services (Ruby) | GitLab | Remote, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8912709002) |
 | Backend Engineer, Central Integrity | Meta | London, GB | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.metacareers.com/profile/job_details/1852411295782141/) |
@@ -62,7 +59,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Backend Engineer - Subscriptions | Spotify | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/spotify/bcd66391-12eb-4b15-b938-2b5b844e4f2b/apply) |
 | Software Engineer, Inference | Mistral AI | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/mistral.ai/4271fd7a-bc7a-4c8d-905f-1a38940f0185/application) |
 | Software Engineer, Guardian | OpenAI | London, UK | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/a36322aa-829e-47b0-821d-d15a40733b83/application) |
-| Applied AI Engineer, Government, International | OpenAI | London, UK | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/6c01266f-6ddb-42d1-a529-84736ae8587a/application) |
 | Software Engineer, Model Deployment- ChatGPT Engineering | OpenAI | London, UK | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/f8b84ae5-743b-41c9-8432-02dff9993d6b/application) |
 | Anthropic Fellows Program, ML Systems &amp; Reinforcement Learning | Anthropic | London, UK | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) |
 | Anthropic Fellows Program, AI Safety &amp; Security | Anthropic | London, UK | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5183044008) |

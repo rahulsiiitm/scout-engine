@@ -1,6 +1,6 @@
 # New jobs and internships
 
-Updated 2026-12-14 01:31 IST. [All regions](README.md)
+Updated 2026-12-15 04:21 IST. [All regions](README.md)
 
 Internships, thesis, working-student, graduate and junior roles first seen in the last 36 hours.
 
@@ -8,9 +8,11 @@ Internships, thesis, working-student, graduate and junior roles first seen in th
 
 Nothing right now.
 
-## New York (0)
+## New York (1)
 
-Nothing right now.
+| Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineering Intern, Android (Summer 2027) | Robinhood | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) |
 
 ## Singapore (0)
 

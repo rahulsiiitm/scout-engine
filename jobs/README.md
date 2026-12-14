@@ -1,16 +1,16 @@
 # Jobs and internships
 
-AI, software and robotics roles. Updated 2026-12-14 01:31 IST by the scan.
+AI, software and robotics roles. Updated 2026-12-15 04:21 IST by the scan.
 
-**[New in the last 36 hours: 0](new.md)**
+**[New in the last 36 hours: 1](new.md)**
 
 | Region | Internships, thesis, working student | Graduate and junior | Level not stated |
 | --- | ---: | ---: | ---: |
-| [European Union, including Germany](europe.md) | 27 | 41 | [132](europe-level-not-stated.md) |
-| [New York](new-york.md) | 14 | 26 | [103](new-york-level-not-stated.md) |
+| [European Union, including Germany](europe.md) | 27 | 40 | [133](europe-level-not-stated.md) |
+| [New York](new-york.md) | 14 | 26 | [102](new-york-level-not-stated.md) |
 | [Singapore](singapore.md) | 1 | 3 | [12](singapore-level-not-stated.md) |
 | [Sydney](sydney.md) | 0 | 3 | [7](sydney-level-not-stated.md) |
-| [UK, Switzerland, Norway, rest of Australia and worldwide remote](nearby.md) | 5 | 10 | [66](nearby-level-not-stated.md) |
+| [UK, Switzerland, Norway, rest of Australia and worldwide remote](nearby.md) | 4 | 10 | [62](nearby-level-not-stated.md) |
 
 ## How to read the tags
 

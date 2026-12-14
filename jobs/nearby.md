@@ -1,15 +1,14 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote
 
-Updated 2026-12-14 01:31 IST. [All regions](README.md)
+Updated 2026-12-15 04:21 IST. [All regions](README.md)
 
-## Internships, thesis and working student (5)
+## Internships, thesis and working student (4)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autonomy Engineer Intern, Simulation &amp; Robotics, 2027 (Zurich) | Skydio | Zurich, Switzerland | Internship | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a/application) |
 | Software Engineer Intern (London, United Kingdom) (Summer 2027) | Figma | London, England | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) |
 | Internship - Search Machine Learning Engineer | Perplexity | London | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d/application) |
-| Internship - Reinforcement Learning for Navigation | ANYbotics | Zurich, Switzerland | Internship | AI/ML | Not stated | Not stated | CHF 3,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/anybotics/9d34ce1f-0dae-4cf3-85b0-d231dfb4851b/apply) |
 | Software Engineer, Internship | Palantir | London, United Kingdom | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602/apply) |
 
 ## Graduate and junior (10)

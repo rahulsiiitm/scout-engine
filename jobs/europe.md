@@ -1,6 +1,6 @@
 # European Union, including Germany
 
-Updated 2026-12-14 01:31 IST. [All regions](README.md)
+Updated 2026-12-15 04:21 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (27)
 
@@ -34,7 +34,7 @@ Updated 2026-12-14 01:31 IST. [All regions](README.md)
 | Internship - Software Engineer (Back, Fullstack) | Pigment | Paris | Internship | Software | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a/apply) |
 | Data Scientist Internship | Pigment | Paris | Internship | AI/ML | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf/apply) |
 
-## Graduate and junior (41)
+## Graduate and junior (40)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -48,7 +48,6 @@ Updated 2026-12-14 01:31 IST. [All regions](README.md)
 | Product ML Engineer | Photoroom | Paris | Graduate | AI/ML | Sponsors | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59/application) |
 | Associate Applied (AI) Value Engineer (DACH) - Orbit Program | Celonis | Munich, Germany | Graduate | AI/ML | Not stated | German required | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8199112003?gh_jid=8199112003) |
 | Associate (AI) Solution Consultant - Orbit Program | Celonis | Madrid, Spain | Graduate | AI/ML | Not stated | German required | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8199108003?gh_jid=8199108003) |
-| Full Stack Engineer \| PHP and Node.js | Hostinger | Vilnius, Kaunas | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/hostinger/4ff88740-ba6e-4e38-9832-3c0ffd72852b/application) |
 | AI Associate (m/f/x) | appliedAI | Heilbronn | Graduate | AI/ML | Not stated | German required | Not listed | 2026-12-04 | [Apply](https://appliedai.jobs.personio.de/job/2846435) |
 | Site Reliability Engineer | IMC | Aarhus, Central Denmark Region, Denmark | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5006975101) |
 | Data Engineer | Flix | Warsaw | Graduate | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://flix.careers/job/8870130002?gh_jid=8870130002) |

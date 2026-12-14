@@ -1,10 +1,10 @@
 # New York: level not stated
 
-Updated 2026-12-14 01:31 IST. [All regions](README.md)
+Updated 2026-12-15 04:21 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (103)
+## Level not stated (102)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -94,7 +94,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Software Engineer, Backend | Mistral AI | New York | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/80f8c81d-394f-4892-8f06-97a880563cc7/application) |
 | Software Engineer, Wearables Interfaces Engineering | Meta | Redmond, Washington, US, New York, New… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://www.metacareers.com/profile/job_details/1819250669048060/) |
 | AI Systems Engineer, Codex Agents | OpenAI | San Francisco, New York City, Seattle | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588/application) |
-| Software Engineer, Delivery / CD | OpenAI | San Francisco, New York City, Seattle | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2/application) |
 | Research Engineer, Machine Learning (RL Velocity) | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5198108008) |
 | Software Engineer, Codex Core Agents | OpenAI | San Francisco, New York City, Seattle | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/7ade7a12-845c-4e3a-af23-c028420bd181/application) |
 | Software Engineer, Observability | OpenAI | San Francisco, New York City, Mountain… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/d4dcd344-40cf-44d6-a7dd-172118eb0842/application) |

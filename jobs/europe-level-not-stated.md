@@ -1,18 +1,22 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-14 01:31 IST. [All regions](README.md)
+Updated 2026-12-15 04:21 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (132)
+## Level not stated (133)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Full-Stack Engineer (Frontend Leaning) - ElevenAI | ElevenLabs | United Kingdom, Dublin, Hungary, Bulgar… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567/application) |
+| Engineering - Internal AI Transformation | ElevenLabs | United Kingdom, Dublin, New York, Germa… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/a3097257-a07a-4a7e-b9fe-b8555c1a0fa7/application) |
+| AI Scientist - AI4Science (Quantum Physics) | Mistral AI | Paris | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/mistral.ai/e9d8c642-2348-43e3-885e-1d2a765574d5/application) |
+| Recipe Developer (all genders) | HelloFresh | København, Capital RegionDenmark, Denma… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216) |
+| Site Reliability Engineer | ElevenLabs | United Kingdom, Dublin, Spain, Hungary,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/2a99d0a0-adae-41b5-a7ef-f1d3faee60a7/application) |
+| Software Engineer (Platform) | Owkin | France, Germany, Paris | Not stated | Software | Not stated | English | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/owkin/2ed52b8a-8786-4013-b018-52a732f6550b/application) |
 | Internal Developer Experience Engineer | ElevenLabs | London, Dublin, Croatia, Spain, Hungary… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104/application) |
 | Met us at the AI Meetup? Let’s stay in touch! | Mentimeter | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://job-boards.eu.greenhouse.io/mentimeter/jobs/5075148101) |
 | Flight Control Software Engineer | Helsing | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://helsing.ai/jobs/5057072101?gh_jid=5057072101) |
-| Conversational Banking AI Specialist | N26 | Barcelona | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-10 | [Apply](https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200) |
-| Conversational Banking AI Specialist | N26 | Berlin | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-10 | [Apply](https://n26.com/en-eu/careers/positions/8417496?gh_jid=8417496) |
 | Software Engineer | Delivery Hero | Athens, gr | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000166150779-software-engineer?oga=true) |
 | Platform Engineer II - Observability | Mollie | Milan | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e/application) |
 | Safety Critical Embedded Software Engineer, Flight Software | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | English | Not listed | 2026-12-08 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072269101) |
@@ -33,7 +37,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Software Engineer, Agent (Dutch speaking) | Sierra | Amsterdam | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/8c3f4128-2618-4b92-a148-b9669efd8a48/application) |
 | Full-Stack Engineer - ElevenMusic | ElevenLabs | Remote, Denmark, Poland, United Kingdom… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096/application) |
 | Research Engineer, Reinforcement Learning Systems | Mistral AI | Paris, Warsaw, London | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/dff09cb5-0c21-4bec-971b-297225d5fbcd/application) |
-| Site Reliability Engineer (Platform) - remote friendly | Qonto | Paris, France, Berlin, Germany, Milan,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/qonto/47e64e26-220b-4fd2-ac55-140734f93b2e/application) |
 | Threat Research Engineer, Security Factory: Threat Research | GitLab | Remote, Poland | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8891698002) |
 | Frontend Engineer | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/4386a10b-e049-489f-8a5e-ec0643153056/application) |
 | AI Venture Builder / Founder in Residence (m/f/d) - Germany remote | GoStudent | Germany Remote | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://www.gostudent.org/en-gb/job-position/?gh_jid=5030727101) |
@@ -42,7 +45,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Backend Engineer, Internationalisation | Stripe | Barcelona | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://stripe.com/jobs/search?gh_jid=8353516) |
 | Data Scientist - Team BusFactor | Flix | Warsaw | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://flix.careers/job/8905383002?gh_jid=8905383002) |
 | Infrastructure Engineer - Cloud Foundations | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/c489f707-237c-42bf-b0e6-2121da652251/application) |
-| Full-Stack Engineer (Frontend Leaning) - Studio | ElevenLabs | Remote, Europe, Switzerland, Poland, Un… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d/application) |
 | Mobile Engineer - ElevenMusic | ElevenLabs | Remote, Croatia, Hungary, Switzerland,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/1b90a2b2-1352-458d-b2b7-3900f6e02df5/application) |
 | Instrumentation Development Embedded Engineer | Proxima Fusion | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/proxima-fusion/ebcaf0e7-3def-4b9b-b627-7ea07675cda4/application) |
 | DevOps / Cloud Infrastructure Engineer | Flix | Warsaw | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://flix.careers/job/8432987002?gh_jid=8432987002) |
@@ -88,7 +90,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Quantitative Developer - Pricing Data | Optiver | Amsterdam, North Holland, Netherlands | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-04 | [Apply](https://www.optiver.com/join-us/jobs/8632528002/?gh_jid=8632528002) |
 | Software Engineer - Research Infrastructure | Optiver | Amsterdam, North Holland, Netherlands | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-04 | [Apply](https://www.optiver.com/join-us/jobs/8622246002/?gh_jid=8622246002) |
 | Fullstack Engineer - Product Engineering | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/a80e0ca9-85cb-4173-9b2b-cb5644eba18f/application) |
-| PHP Developer | Hostinger | Vilnius, Kaunas | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/hostinger/2049a4e5-267d-4fec-884b-bf5c2ae0d0b3/application) |
 | Data Full Stack | Alan | Paris, France | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/alan/118f5ad8-5db5-48ec-940e-1a880b148f25/application) |
 | Fullstack Engineer, Cloud &amp; App Hosting | Lovable | Stockholm | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/lovable/4a2535cc-9b62-42d4-9401-941c465ee56b/application) |
 | Backend Engineer - Cards | SumUp | Berlin, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://sumup.com/careers/positions/8583444002?gh_jid=8583444002) |
@@ -134,7 +135,7 @@ These postings name no seniority or years of experience. Check each before apply
 | Robotics Operations Specialist | Mistral AI | Paris | Not stated | Robotics | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/38cd24e4-204f-4e61-826a-7d4884a73703/application) |
 | Research Engineer, Inference Foundation | Mistral AI | Munich, Warsaw, London | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/162e8d27-8a88-403e-9f35-2bf541b387d7/application) |
 | Research Engineer, Machine Learning | Mistral AI | Paris, Zurich, Warsaw, London | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/0e578cff-741d-4870-9c2c-aac85f9de266/application) |
-| Research Engineer - Cybersecurity (RL Environments) | Mistral AI | Paris | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/818ab64d-6d6d-4e3e-9f6c-cc50ffd3e76c/application) |
+| Research Engineer - Cybersecurity (RL Environments) | Mistral AI | Paris, London | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/818ab64d-6d6d-4e3e-9f6c-cc50ffd3e76c/application) |
 | Research Software Engineer | Mistral AI | Paris, Zurich, Warsaw, London | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/e91d8785-a4a1-4fc5-b214-21d285005cd0/application) |
 | Data Scientist | Mistral AI | Paris | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/1d04f989-fa28-45bb-ac4f-60d4bf3f38bc/application) |
 | Site Reliability Engineer, Fleet Health &amp; Delivery | Mistral AI | Paris, Stockholm, Madrid, Amsterdam, Lo… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/8edf24c6-7d7c-41eb-a7e9-cdc710704faf/application) |

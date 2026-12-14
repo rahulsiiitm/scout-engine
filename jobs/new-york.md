@@ -1,12 +1,12 @@
 # New York
 
-Updated 2026-12-14 01:31 IST. [All regions](README.md)
+Updated 2026-12-15 04:21 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (14)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineering Intern - Summer 2027 | Mercury | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) |
+| Software Engineering Intern, Android (Summer 2027) | Robinhood | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) |
 | Software Engineering Intern, Frontend (Summer 2027) | Notion | New York, New York, San Francisco, Cali… | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application) |
 | Software Engineering Intern, iOS (Summer 2027) | Notion | New York, New York | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application) |
 | Machine Learning Engineer Intern - Summer 2027 | IMC | New York, United States | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) |
