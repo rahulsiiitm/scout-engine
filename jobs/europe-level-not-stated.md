@@ -1,13 +1,15 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-15 04:21 IST. [All regions](README.md)
+Updated 2026-12-16 03:09 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (133)
+## Level not stated (131)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Full-Stack Engineer (Backend Leaning) - Poland | ElevenLabs | Poland, Warsaw | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b/application) |
+| Java Software Engineer - Payments | Adyen | Amsterdam | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/7369512) |
 | Full-Stack Engineer (Frontend Leaning) - ElevenAI | ElevenLabs | United Kingdom, Dublin, Hungary, Bulgar… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567/application) |
 | Engineering - Internal AI Transformation | ElevenLabs | United Kingdom, Dublin, New York, Germa… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/a3097257-a07a-4a7e-b9fe-b8555c1a0fa7/application) |
 | AI Scientist - AI4Science (Quantum Physics) | Mistral AI | Paris | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/mistral.ai/e9d8c642-2348-43e3-885e-1d2a765574d5/application) |
@@ -18,13 +20,10 @@ These postings name no seniority or years of experience. Check each before apply
 | Met us at the AI Meetup? Let’s stay in touch! | Mentimeter | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://job-boards.eu.greenhouse.io/mentimeter/jobs/5075148101) |
 | Flight Control Software Engineer | Helsing | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://helsing.ai/jobs/5057072101?gh_jid=5057072101) |
 | Software Engineer | Delivery Hero | Athens, gr | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000166150779-software-engineer?oga=true) |
-| Platform Engineer II - Observability | Mollie | Milan | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e/application) |
 | Safety Critical Embedded Software Engineer, Flight Software | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | English | Not listed | 2026-12-08 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072269101) |
 | Forward Deployed Software Engineer | Palantir | Munich, Germany | Not stated | Software | Not stated | German required | Not listed | 2026-12-08 | [Apply](https://jobs.lever.co/palantir/a8eb96f4-e39b-4c0f-b42e-610165b88f34/apply) |
 | Software Engineer (Compute) | Pigment | France | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.lever.co/pigment/87fc3651-cbb0-4236-8bc2-b3e86f238261/apply) |
-| Platform Engineer II - Observability | Mollie | Lisbon | Not stated | Software | Sponsors | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/mollie/4ec43d2c-aa63-47e0-92f4-17d07cb60f9d/application) |
 | Data Scientist, Forecasting &amp; Performance | Spotify | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-07 | [Apply](https://jobs.lever.co/spotify/ca16c516-c646-4024-a8fd-f1c897ec13ad/apply) |
-| Application Security Engineer | Intercom | Dublin, Ireland | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/8446044) |
 | Full Stack Engineer II - Observability | Elastic | Portugal | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) |
 | Backend Engineer, Trusted Agentic Development | GitLab | Remote, Poland | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8935315002) |
 | Developer Experience Engineer - Paris | H Company | Hybrid Paris, Hybrid London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2/application) |
@@ -35,7 +34,7 @@ These postings name no seniority or years of experience. Check each before apply
 | Full Stack Software Developer - React / Python / PostgreSQL | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101) |
 | Software Engineer, Agent (Swedish speaking) | Sierra | Stockholm | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/64219d65-4f2e-495c-9109-71e6cdacb91a/application) |
 | Software Engineer, Agent (Dutch speaking) | Sierra | Amsterdam | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/8c3f4128-2618-4b92-a148-b9669efd8a48/application) |
-| Full-Stack Engineer - ElevenMusic | ElevenLabs | Remote, Denmark, Poland, United Kingdom… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096/application) |
+| Full-Stack Engineer - ElevenMusic | ElevenLabs | Remote, Denmark, United Kingdom, Nether… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096/application) |
 | Research Engineer, Reinforcement Learning Systems | Mistral AI | Paris, Warsaw, London | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/dff09cb5-0c21-4bec-971b-297225d5fbcd/application) |
 | Threat Research Engineer, Security Factory: Threat Research | GitLab | Remote, Poland | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8891698002) |
 | Frontend Engineer | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/4386a10b-e049-489f-8a5e-ec0643153056/application) |
@@ -60,7 +59,7 @@ These postings name no seniority or years of experience. Check each before apply
 | Security Engineer | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/2aa01d17-a182-46d8-82bc-c28ea99124f9/application) |
 | Full-Stack Engineer (Backend Leaning) | ElevenLabs | United Kingdom, Dublin, United States,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f/application) |
 | Software Engineer - Internal Tooling | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/ceda582e-2513-46da-b038-946258c035e1/application) |
-| Full-Stack Engineer - Creative Agents | ElevenLabs | Remote, Europe, Switzerland, Poland, Un… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe/application) |
+| Full-Stack Engineer - Creative Agents | ElevenLabs | Remote, Europe, Switzerland, United Kin… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe/application) |
 | Product Engineer | Mentimeter | Stockholm | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/mentimeter/jobs/4997702101) |
 | Software Engineer - Simulation Platform | Proxima Fusion | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/proxima-fusion/0186dc7c-d6b1-44e0-aa35-dee6536eac78/application) |
 | Fullstack Engineer - Mid Level - Actions Team | Staffbase | Berlin, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/staffbase/jobs/8819543002) |
@@ -71,7 +70,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Software Test Engineer, Ground Systems (m/f/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4976420101) |
 | System Software Engineer (gn) Cloud &amp; Simulation | Wandelbots | Dresden | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://wandelbots.jobs.personio.de/job/2797384) |
 | Intermediate Backend Engineer, Pipeline Authoring | GitLab | Remote, Poland | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8773028002) |
-| Software Engineer | Wolt | Finland | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8159098) |
 | Security Engineer (m/f/d) | Flix | Warsaw | Not stated | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://flix.careers/job/8783584002?gh_jid=8783584002) |
 | Product Engineer (Backend/AI) &#64;Briink | Merantix | Berlin | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://merantix.jobs.personio.de/job/2777150) |
 | Research Engineer - Web Crawlers | ElevenLabs | United Kingdom, United States, Poland,… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/a89a7892-3d9d-40ab-a3f1-1c6ed1f7b84f/application) |

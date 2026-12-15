@@ -1,6 +1,6 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote
 
-Updated 2026-12-15 04:21 IST. [All regions](README.md)
+Updated 2026-12-16 03:09 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (4)
 
@@ -11,10 +11,11 @@ Updated 2026-12-15 04:21 IST. [All regions](README.md)
 | Internship - Search Machine Learning Engineer | Perplexity | London | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d/application) |
 | Software Engineer, Internship | Palantir | London, United Kingdom | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602/apply) |
 
-## Graduate and junior (10)
+## Graduate and junior (11)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Full Stack Software Engineer - Sovereign AI Platform | Palantir | London, United Kingdom | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878/apply) |
 | Trading Site Reliability Engineer | IMC | London, United Kingdom | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5048625101) |
 | Associate Backend Engineer | GitLab | Remote, United Kingdom | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
 | Forward Deployed Engineer - ML (London) | Modal | London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6/application) |

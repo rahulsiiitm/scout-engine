@@ -1,6 +1,6 @@
 # New York: level not stated
 
-Updated 2026-12-15 04:21 IST. [All regions](README.md)
+Updated 2026-12-16 03:09 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
@@ -8,6 +8,8 @@ These postings name no seniority or years of experience. Check each before apply
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Full Stack Software Engineer, Growth Pricing | OpenAI | San Francisco, New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67/application) |
+| AI Research Scientist, MRS Knowledge | Meta | Menlo Park, California, US, New York, N… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://www.metacareers.com/profile/job_details/1813519376505749/) |
 | Research Engineer, Notion Labs | Notion | San Francisco, California, New York, Ne… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da/application) |
 | Research Engineer / Scientist, Pretraining Alignment | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
 | Applied AI Engineer, Enterprise | OpenAI | San Francisco, New York City, Mountain… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/openai/01091aed-427d-4e10-8cdb-fb500cf55bb9/application) |
@@ -32,7 +34,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Software Engineer, Agent (Spanish speaking) | Sierra | San Francisco, CA, New York, NY, Toronto | Not stated | Software | Not stated | Spanish required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/9d59c96e-e7f7-43cc-8069-bcdf3798fe2b/application) |
 | Software Engineer, Mobile Platform (iOS) | Notion | San Francisco, California, New York, Ne… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/95800771-37a4-4226-b03f-d4fc6ea88f65/application) |
 | Research Engineer / Research Scientist, RL Frontiers | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5438044008) |
-| Machine Learning Engineer | Ramp | New York, NY (HQ), Remote (US) | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/2888b101-b1da-4e53-a02e-1bb9b1b5a951/application) |
 | Software Engineer, Agent - Travel , Transportation &amp; Hospitality | Sierra | San Francisco, CA, New York, NY, Atlant… | Not stated | Software | Not stated | Spanish required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/d2dc9baf-30d4-4708-9227-62a946b4b37e/application) |
 | Software Engineer, Agent - Retail | Sierra | San Francisco, CA, New York, NY, Atlant… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/c729c633-0376-436e-8f2b-1501088b85b0/application) |
 | Software Engineer, Agent - Public Sector | Sierra | San Francisco, CA, New York, NY, Washin… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/7dae2e7c-6556-438c-bf60-509931d8188c/application) |
@@ -47,7 +48,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Site Reliability Engineer, Fleet Health &amp; Delivery | Mistral AI | Palo Alto, New York, San Francisco, Mon… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/5762dbcd-f106-491b-93da-9f4cacc0f26a/application) |
 | Software Engineer, Agent (Brazilian Portuguese speaking) | Sierra | San Francisco, CA, New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/f51d6c09-d767-4e86-bc62-216b2051e318/application) |
 | Cybersecurity Engineer - Vulnerability Management | Jane Street | New York, New York, United States | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8596433002?gh_jid=8596433002) |
-| Data Scientist | Ramp | New York, NY (HQ), San Francisco, CA, R… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/e577622f-6657-4e53-8941-b3a774b04448/application) |
 | Software Engineer, Security Observability | OpenAI | San Francisco, New York City, Seattle,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openai/1e4e9985-babf-4bd9-8fe8-a2016250780d/application) |
 | Software Engineer, ARC Team | Scale AI | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4673771005) |
 | Hardware Machine Learning Engineer | IMC | New York, United States | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4713602101) |

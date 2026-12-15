@@ -1,6 +1,6 @@
 # New York
 
-Updated 2026-12-15 04:21 IST. [All regions](README.md)
+Updated 2026-12-16 03:09 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (14)
 
@@ -21,10 +21,11 @@ Updated 2026-12-15 04:21 IST. [All regions](README.md)
 | Information Security Engineer, Internship | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb/apply) |
 | Data Engineer Intern, Product Analytics (Summer 2027) | Meta | Menlo Park, California, US, Seattle, Wa… | Internship | Software | Not stated | Not stated | Not listed | 2026-11-28 | [Apply](https://www.metacareers.com/profile/job_details/1373603594867455/) |
 
-## Graduate and junior (26)
+## Graduate and junior (27)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Full Stack Software Engineer - Sovereign AI Platform | Palantir | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c/apply) |
 | Infrastructure Software Engineer, Enterprise GenAI | Scale AI | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4665557005) |
 | Research Engineer, Speech Models | Decagon | San Francisco, New York City | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4/application) |
 | Applied AI Engineer, Prototyping, New York | Mistral AI | New York | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90/application) |
@@ -35,7 +36,7 @@ Updated 2026-12-15 04:21 IST. [All regions](README.md)
 | Software Engineer, Solutions Engineering | Justworks | New York, New York | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/justworks/jobs/8286381?gh_jid=8286381) |
 | Enterprise AI Development Strategist | Scale AI | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4741087005) |
 | Software Engineer, Agent (New Grad 2027) | Sierra | San Francisco, CA, New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00/application) |
-| Frontend Engineer, AI Observability &amp; Evals Platform | LangChain | San Francisco, CA, Boston, MA, New York… | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/langchain/f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c/application) |
+| Frontend Engineer, AI Observability &amp; Evals Platform | LangChain | San Francisco, CA, Cambridge, MA, New Y… | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/langchain/f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c/application) |
 | Research Engineer | Decagon | San Francisco, New York City | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/9231a1ba-d9f5-4ddd-b398-158297ea7db9/application) |
 | Applied AI, Forward Deployed Machine Learning Engineer | Mistral AI | Palo Alto, New York, San Francisco | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/2ec2dacd-1117-479b-a4c1-efa9df530798/application) |
 | Software Engineer, Backend, Credit | Ramp | New York, NY (HQ) | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/5598f7b8-4ae2-4105-a2b4-2d0f55c54c40/application) |

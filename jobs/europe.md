@@ -1,6 +1,6 @@
 # European Union, including Germany
 
-Updated 2026-12-15 04:21 IST. [All regions](README.md)
+Updated 2026-12-16 03:09 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (27)
 
@@ -34,7 +34,7 @@ Updated 2026-12-15 04:21 IST. [All regions](README.md)
 | Internship - Software Engineer (Back, Fullstack) | Pigment | Paris | Internship | Software | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a/apply) |
 | Data Scientist Internship | Pigment | Paris | Internship | AI/ML | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf/apply) |
 
-## Graduate and junior (40)
+## Graduate and junior (39)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,6 @@ Updated 2026-12-15 04:21 IST. [All regions](README.md)
 | Forward Deployed Software Engineer - Spain | Palantir | Madrid, Spain | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/53fb4c05-f949-4146-a046-5c063c36a628/apply) |
 | Growth Engineer (Full Stack Engineer) | Pigment | Paris | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/0aede960-d9cd-45c1-92e4-82e3cb3b2ae2/apply) |
 | People AI &amp; Automation Specialist | Pigment | Paris | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/cf495725-e62a-44b6-9dfe-a1ef26b4aca1/apply) |
-| Platform Software Engineer | TomTom | Amsterdam, The Netherlands | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.eu.lever.co/tomtom/14fc90cf-6f25-4f34-90af-906021bdb020/apply) |
 | Android Engineer I, Local Shops - Quick Commerce | Delivery Hero | Barcelona, es | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000164846989-android-engineer-i-local-shops-quick-commerce?oga=true) |
 | AI Engineer - Cybersecurity | Cohere | Prague | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0/application) |
 | Associate AI Deployment Strategist | Mistral AI | Paris | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/16ba2bfe-ddaa-4d0b-98f2-42fe7fc8535d/application) |
