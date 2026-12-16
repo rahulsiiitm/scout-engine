@@ -1,8 +1,3 @@
-{"id": "ashby:openai:7a84a4ec-897e-4bd2-a44e-dd148f5d138d", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:21.357342+00:00"}
-{"id": "ashby:openai:6d1d835d-5882-4191-b78e-fd04a4c05f11", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:21.533917+00:00"}
-{"id": "ashby:openai:ac0922d9-4731-40a1-b8a3-17b912e1a13b", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:21.707802+00:00"}
-{"id": "ashby:openai:83ac3381-99c0-46a0-897c-abcd8699b466", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:21.839965+00:00"}
-{"id": "ashby:openai:3a05c5d7-fdd9-4e0e-823a-2ae08b59958b", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:22.187414+00:00"}
 {"id": "ashby:openai:ca2fe3e4-8377-461f-b6f2-80d127f4b94d", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:22.486180+00:00"}
 {"id": "ashby:openai:d49e3abe-0d02-4b73-a5b2-cc7f1414c1e8", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:22.877186+00:00"}
 {"id": "ashby:openai:0f78e08a-669d-4d87-960f-518c649e6700", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:23.047297+00:00"}
@@ -1998,3 +1993,8 @@
 {"id": "smartrecruiters:Continental:744000167206329", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-15T21:36:09.166599+00:00"}
 {"id": "smartrecruiters:Continental:744000167122653", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-15T21:36:09.169491+00:00"}
 {"id": "career:www.metacareers.com:531e28bf829bb04c", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-15T21:37:25.962520+00:00"}
+{"id": "ashby:elevenlabs:e53c5be6-5c1a-4870-ad85-8397a1f201de", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-16T19:10:46.594455+00:00"}
+{"id": "ashby:doctolib:58cc9b4e-b6d6-45c7-bcdd-c9e2e2e742d9", "reason": "fit score 4.5 below 6.0", "recorded_at": "2026-12-16T19:11:06.073061+00:00"}
+{"id": "ashby:qonto:7a6f2001-83cf-42b9-9e76-dd8f0cc6d17d", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-16T19:11:06.497505+00:00"}
+{"id": "smartrecruiters:Continental:744000167370446", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-16T19:12:27.189945+00:00"}
+{"id": "career:www.metacareers.com:de72df708e92fec2", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-16T19:13:52.010226+00:00"}

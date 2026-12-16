@@ -1,6 +1,6 @@
 # New York: level not stated
 
-Updated 2026-12-16 03:09 IST. [All regions](README.md)
+Updated 2026-12-17 00:45 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
@@ -86,7 +86,7 @@ These postings name no seniority or years of experience. Check each before apply
 | Security Engineer / Research Engineer, RL Security | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5458420008) |
 | Software Engineer, Full Stack — Dots | OpenAI | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445/application) |
 | Research Engineer / Performance Engineer, RL Distributed Systems | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5438030008) |
-| Product Security Engineer, North Security | Cohere | Toronto, Calgary, Boston, Canada, Seatt… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2/application) |
+| Product Security Engineer, North Security | Cohere | Toronto, San Francisco, Canada, New Yor… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2/application) |
 | Security Engineer, Corporate Security | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5397319008) |
 | DevOps / AgentOps Engineer, GTM Systems | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5392856008) |
 | AI Infrastructure Operations, Demand Planning | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5382750008) |

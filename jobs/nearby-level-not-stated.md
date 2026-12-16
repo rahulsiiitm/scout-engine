@@ -1,13 +1,14 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote: level not stated
 
-Updated 2026-12-16 03:09 IST. [All regions](README.md)
+Updated 2026-12-17 00:45 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (59)
+## Level not stated (60)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Full Stack Engineer (Technical Leadership), Product Risk &amp; Compliance | Meta | Remote, GB, London, GB | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-16 | [Apply](https://www.metacareers.com/profile/job_details/1952294135925795/) |
 | Software Engineer, Machine Learning - Central Integrity | Meta | London, GB | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://www.metacareers.com/profile/job_details/1445318067460987/) |
 | Trust Tech - Software Engineer II | Trustpilot | Edinburgh | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://corporate.trustpilot.com/careers/job/8433961?gh_jid=8433961) |
 | Trust Tech - Software Engineer II | Trustpilot | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://corporate.trustpilot.com/careers/job/8402143?gh_jid=8402143) |

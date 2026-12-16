@@ -1,6 +1,6 @@
 # New York
 
-Updated 2026-12-16 03:09 IST. [All regions](README.md)
+Updated 2026-12-17 00:45 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (14)
 

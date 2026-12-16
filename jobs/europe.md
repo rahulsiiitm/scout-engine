@@ -1,27 +1,25 @@
 # European Union, including Germany
 
-Updated 2026-12-16 03:09 IST. [All regions](README.md)
+Updated 2026-12-17 00:45 IST. [All regions](README.md)
 
-## Internships, thesis and working student (27)
+## Internships, thesis and working student (25)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineering Summer Internship 2027 (Helsinki) | Wolt | Helsinki, Finland | Internship | Software | Not stated | Not stated | Not listed | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
 | Praktikum - Robotik, Simulation &amp; Intelligente Automatisierung - REF100837H | Continental | Hannover-Stöcken, NDS, de | Internship | Robotics | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://jobs.smartrecruiters.com/Continental/744000166632035-praktikum-robotik-simulation-intelligente-automatisierung-ref100837h?oga=true) |
 | Software Engineer Intern | Asana | Warsaw | Internship | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | Working Student (f/m/x) Robot Remote Operator | Magazino | München | Working student | Robotics | Not stated | English | Not listed | 2026-12-08 | [Apply](https://magazino.jobs.personio.de/job/2920522) |
-| Software Engineering intern - Fullstack (x/f/m) - Nantes | Doctolib | Nantes | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f/application) |
 | Intern AI &amp; Management Consulting (Agentic Customer Journey) | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) |
 | R&amp;D Intern – Humanoid Robotics &amp; Physical AI | Sereact | Stuttgart Schockenriedstr. 17 | Internship | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8/application) |
 | Intern Demo Experience &amp; Applied AI | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
 | AI Quality &amp; Evaluation Intern | Back Market | Paris | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/backmarket/ae0b69b8-4051-4a31-a11f-f624be54b4e8/application) |
-| Venture Development \| AI Engineering - Internship | Enpal | Berlin | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1/application) |
 | Praktikum KI-Lösungen &amp; Automatisierung im Energiemarkt (m/w/d) | Enpal | Berlin | Internship | AI/ML | Not stated | Posting in German | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/fdb35915-85a7-4616-bc78-c7db06e2411f/application) |
 | Praktikum AI &amp; Automation – Virtual Power Plant (m/w/d) | Enpal | Berlin | Internship | AI/ML | Not stated | Posting in German | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/92a4b0d6-3eeb-414d-b609-7aa2d796734c/application) |
 | Software Engineer Intern | Back Market | Barcelona | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/backmarket/09ecb805-3072-4e44-a66b-17c4bdb738f5/application) |
 | Machine Learning Engineer Intern (x/f/m) | Doctolib | Paris | Internship | AI/ML | Not stated | French required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030/application) |
 | Internship - AI Venture Development (f/m/x) | Marvel Fusion | Munich | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101) |
 | Intern, Data Engineering | Bitpanda | Barcelona, Spain | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101) |
-| Software Engineer Intern - Fullstack (x/f/m) - Amsterdam | Doctolib | Amsterdam | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/f3605428-4d4f-414c-88d1-787b55518e1c/application) |
 | Machine Learning Intern 2027 (Dublin) | Pinterest | Dublin, IE | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
 | Applied Science Intern | Datadog | Paris, France | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) |
 | Software Engineering Intern | Datadog | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
