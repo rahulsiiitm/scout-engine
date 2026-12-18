@@ -1,13 +1,14 @@
 # New York: level not stated
 
-Updated 2026-12-17 00:45 IST. [All regions](README.md)
+Updated 2026-12-18 08:21 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (102)
+## Level not stated (100)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineer | Robinhood | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
 | Full Stack Software Engineer, Growth Pricing | OpenAI | San Francisco, New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67/application) |
 | AI Research Scientist, MRS Knowledge | Meta | Menlo Park, California, US, New York, N… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://www.metacareers.com/profile/job_details/1813519376505749/) |
 | Research Engineer, Notion Labs | Notion | San Francisco, California, New York, Ne… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da/application) |
@@ -45,7 +46,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Software Engineer, Forward Deployed, AI Solutions | Ramp | New York, NY (HQ) | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27/application) |
 | Cybersecurity Engineer | Jane Street | New York, New York, United States | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8632723002?gh_jid=8632723002) |
 | Data Engineer | Jane Street | New York, New York, United States | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8631973002?gh_jid=8631973002) |
-| Site Reliability Engineer, Fleet Health &amp; Delivery | Mistral AI | Palo Alto, New York, San Francisco, Mon… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/mistral.ai/5762dbcd-f106-491b-93da-9f4cacc0f26a/application) |
 | Software Engineer, Agent (Brazilian Portuguese speaking) | Sierra | San Francisco, CA, New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/f51d6c09-d767-4e86-bc62-216b2051e318/application) |
 | Cybersecurity Engineer - Vulnerability Management | Jane Street | New York, New York, United States | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8596433002?gh_jid=8596433002) |
 | Software Engineer, Security Observability | OpenAI | San Francisco, New York City, Seattle,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openai/1e4e9985-babf-4bd9-8fe8-a2016250780d/application) |
@@ -65,7 +65,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Machine Learning Educator | Jane Street | New York, New York, United States | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8056588002?gh_jid=8056588002) |
 | Software Engineer, Research Sandboxing | OpenAI | San Francisco, New York City, London, UK | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openai/c1316397-25bb-4add-9e9d-0e3ea8ba929a/application) |
 | Software Engineer, Agent | Sierra | San Francisco, CA, New York, NY, Atlant… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/e9f5fdb6-91ee-4c55-9230-41ec8865650e/application) |
-| ML Research Engineer, ML Systems | Scale AI | New York, NY | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4534631005) |
 | Security Engineer, Application Security | OpenAI | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openai/ec5a5d98-6314-44d9-9466-8d4d7ee866f6/application) |
 | Software Engineer / Writer | Jane Street | New York, New York, United States | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/7604415002?gh_jid=7604415002) |
 | Software Engineer, Frontier AI Infrastructure | Scale AI | New York, NY | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4363623005) |
@@ -86,7 +85,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Security Engineer / Research Engineer, RL Security | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5458420008) |
 | Software Engineer, Full Stack — Dots | OpenAI | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445/application) |
 | Research Engineer / Performance Engineer, RL Distributed Systems | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5438030008) |
-| Product Security Engineer, North Security | Cohere | Toronto, San Francisco, Canada, New Yor… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2/application) |
 | Security Engineer, Corporate Security | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5397319008) |
 | DevOps / AgentOps Engineer, GTM Systems | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5392856008) |
 | AI Infrastructure Operations, Demand Planning | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5382750008) |

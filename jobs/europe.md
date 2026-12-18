@@ -1,8 +1,8 @@
 # European Union, including Germany
 
-Updated 2026-12-17 00:45 IST. [All regions](README.md)
+Updated 2026-12-18 08:21 IST. [All regions](README.md)
 
-## Internships, thesis and working student (25)
+## Internships, thesis and working student (23)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13,10 +13,8 @@ Updated 2026-12-17 00:45 IST. [All regions](README.md)
 | Intern AI &amp; Management Consulting (Agentic Customer Journey) | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) |
 | R&amp;D Intern – Humanoid Robotics &amp; Physical AI | Sereact | Stuttgart Schockenriedstr. 17 | Internship | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8/application) |
 | Intern Demo Experience &amp; Applied AI | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
-| AI Quality &amp; Evaluation Intern | Back Market | Paris | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/backmarket/ae0b69b8-4051-4a31-a11f-f624be54b4e8/application) |
 | Praktikum KI-Lösungen &amp; Automatisierung im Energiemarkt (m/w/d) | Enpal | Berlin | Internship | AI/ML | Not stated | Posting in German | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/fdb35915-85a7-4616-bc78-c7db06e2411f/application) |
 | Praktikum AI &amp; Automation – Virtual Power Plant (m/w/d) | Enpal | Berlin | Internship | AI/ML | Not stated | Posting in German | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/92a4b0d6-3eeb-414d-b609-7aa2d796734c/application) |
-| Software Engineer Intern | Back Market | Barcelona | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/backmarket/09ecb805-3072-4e44-a66b-17c4bdb738f5/application) |
 | Machine Learning Engineer Intern (x/f/m) | Doctolib | Paris | Internship | AI/ML | Not stated | French required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030/application) |
 | Internship - AI Venture Development (f/m/x) | Marvel Fusion | Munich | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101) |
 | Intern, Data Engineering | Bitpanda | Barcelona, Spain | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101) |
@@ -67,7 +65,7 @@ Updated 2026-12-17 00:45 IST. [All regions](README.md)
 | AI Engineer - Cybersecurity | Cohere | Prague | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0/application) |
 | Associate AI Deployment Strategist | Mistral AI | Paris | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/16ba2bfe-ddaa-4d0b-98f2-42fe7fc8535d/application) |
 | AI Deployment Strategist, Science - EMEA | Mistral AI | Paris, Amsterdam, Munich, London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/ea944567-a5ea-4628-afa1-2c1354807a75/application) |
-| Evaluation Engineer, Applied AI | Mistral AI | Paris | Graduate | AI/ML | Not stated | English | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/5e6f3efd-36a5-48ab-8643-843edaeee578/application) |
+| Applied Scientist - Frontier Evaluations | Mistral AI | Paris | Graduate | AI/ML | Not stated | English | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/5e6f3efd-36a5-48ab-8643-843edaeee578/application) |
 | AI Deployment Strategist, Defense - Paris | Mistral AI | Paris | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/1e616545-2209-4e12-930e-54c5e47c50b5/application) |
 | Applied AI Engineer, Prototyping, Paris | Mistral AI | Paris | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/52e1cc10-dfe0-4361-81c1-227f70f61e20/application) |
 | Applied AI Engineer, ML Infrastructure Engineer / Devops - EMEA | Mistral AI | Paris, Amsterdam, Munich, London | Graduate | AI/ML | Not stated | English | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/0b0c3fab-5c79-43e7-b66c-de7fef7d28b7/application) |
