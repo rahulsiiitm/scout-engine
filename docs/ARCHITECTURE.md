@@ -121,7 +121,7 @@ A `304 Not Modified` restores that normalized set and refreshes verification tim
 
 ECB daily reference rates are cached in `data/fx-rates.json`.
 
-A conversion failure does not guess a rate. The normal full-time compensation gate then suppresses the opportunity.
+A conversion failure does not guess a rate. The pay then counts as unknown, which `matching.require_verified_pay` decides how to treat (see [Scoring](../SCORING.md)).
 
 ## Stale postings
 

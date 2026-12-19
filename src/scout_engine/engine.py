@@ -19,6 +19,7 @@ class EngineConfig:
     high_fit_score: float = 8.0
     confidence_floor: float = 0.55
     minimum_lpa_exclusive: float = 10.0
+    require_verified_compensation: bool = True
     candidate_has_publications: bool = False
     candidate_graduation_year: int | None = None
     max_years_without_override: float = 2.0
@@ -45,6 +46,7 @@ def evaluate(
     gate = apply_hard_gates(
         opportunity,
         minimum_lpa_exclusive=cfg.minimum_lpa_exclusive,
+        require_verified_compensation=cfg.require_verified_compensation,
         candidate_has_publications=cfg.candidate_has_publications,
         max_years_without_override=cfg.max_years_without_override,
         candidate_graduation_year=cfg.candidate_graduation_year,

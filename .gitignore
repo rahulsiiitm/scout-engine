@@ -219,3 +219,6 @@ __marimo__/
 
 # Personal profile override
 config/profile.local.yaml
+
+# Local worktrees made by Claude Code
+.claude/worktrees/
