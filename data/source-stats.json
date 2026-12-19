@@ -111,12 +111,12 @@
     },
     {
       "source": "lever",
-      "known": 118,
-      "surfaced": 35,
+      "known": 122,
+      "surfaced": 36,
       "applied": 0,
       "interviews": 0,
       "stale_or_expired": 18,
-      "qualified_yield": 0.297
+      "qualified_yield": 0.295
     },
     {
       "source": "personio",
@@ -129,8 +129,8 @@
     },
     {
       "source": "greenhouse",
-      "known": 893,
-      "surfaced": 60,
+      "known": 881,
+      "surfaced": 59,
       "applied": 0,
       "interviews": 0,
       "stale_or_expired": 231,
@@ -138,12 +138,12 @@
     },
     {
       "source": "ashby",
-      "known": 1283,
-      "surfaced": 42,
+      "known": 1279,
+      "surfaced": 40,
       "applied": 1,
       "interviews": 0,
-      "stale_or_expired": 388,
-      "qualified_yield": 0.033
+      "stale_or_expired": 413,
+      "qualified_yield": 0.031
     },
     {
       "source": "career_page",
@@ -156,11 +156,11 @@
     },
     {
       "source": "smartrecruiters",
-      "known": 103,
+      "known": 108,
       "surfaced": 0,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 40,
+      "stale_or_expired": 44,
       "qualified_yield": 0.0
     },
     {

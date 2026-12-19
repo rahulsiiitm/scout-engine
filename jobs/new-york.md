@@ -1,11 +1,12 @@
 # New York
 
-Updated 2026-12-18 08:21 IST. [All regions](README.md)
+Updated 2026-12-19 08:18 IST. [All regions](README.md)
 
-## Internships, thesis and working student (13)
+## Internships, thesis and working student (14)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Year at Palantir - Software Engineer, Internship | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-19 | [Apply](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329/apply) |
 | Software Engineering Intern, Android (Summer 2027) | Robinhood | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) |
 | Software Engineering Intern, iOS (Summer 2027) | Notion | New York, New York | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application) |
 | Machine Learning Engineer Intern - Summer 2027 | IMC | New York, United States | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) |
@@ -14,17 +15,16 @@ Updated 2026-12-18 08:21 IST. [All regions](README.md)
 | Software Engineer Intern (Summer 2027) | Notion | San Francisco, California, New York, Ne… | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c/application) |
 | Software Engineer, Internship - Sovereign AI Systems | Palantir | New York, NY | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply) |
 | Forward Deployed Software Engineer, Internship - France | Palantir | New York, NY | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f/apply) |
-| Privacy and Civil Liberties Software Engineer, Internship | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b/apply) |
+| Software Engineer, Internship - Privacy &amp; Civil Liberties Engineering | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b/apply) |
 | Software Engineer, Internship - Connectivity Platform and Product | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743/apply) |
 | Software Engineer, Internship - Production Infrastructure | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116/apply) |
 | Information Security Engineer, Internship | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb/apply) |
 | Data Engineer Intern, Product Analytics (Summer 2027) | Meta | Menlo Park, California, US, Seattle, Wa… | Internship | Software | Not stated | Not stated | Not listed | 2026-11-28 | [Apply](https://www.metacareers.com/profile/job_details/1373603594867455/) |
 
-## Graduate and junior (28)
+## Graduate and junior (27)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| WMS Software Engineer \[OPERATIONS TECHNOLOGY\] | HelloFresh | New York, NY, United States | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://careers.hellofresh.com/global/en/job/8313385?gh_jid=8313385) |
 | Full Stack Software Engineer - Sovereign AI Platform | Palantir | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c/apply) |
 | Infrastructure Software Engineer, Enterprise GenAI | Scale AI | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4665557005) |
 | Research Engineer, Speech Models | Decagon | San Francisco, New York City | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4/application) |
