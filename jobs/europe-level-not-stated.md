@@ -1,13 +1,14 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-20 08:00 IST. [All regions](README.md)
+Updated 2026-12-21 08:19 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (127)
+## Level not stated (128)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Forward Deployed Engineer, Enterprise AI (EMEA) | Meta | Dublin, IE, London, GB | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-21 | [Apply](https://www.metacareers.com/profile/job_details/1954534635924920/) |
 | Full-Stack Engineer (Backend Leaning) - Platform Engineering | ElevenLabs | Remote, Ireland, Europe, United States,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0/application) |
 | Engineer II Backend (Quick Commerce - Content) | Delivery Hero | Berlin, de | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-19 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000167901729-engineer-ii-backend-quick-commerce-content-?oga=true) |
 | Site Reliability Engineer, Fleet Health &amp; Delivery | Mistral AI | Paris, New York, Montreal, Austin, Toro… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8/application) |

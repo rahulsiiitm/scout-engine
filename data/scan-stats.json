@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T02:30:00.610068+00:00",
+  "generated_at": "2026-12-21T02:47:55.616108+00:00",
   "counters": {
     "sources_attempted": 167,
     "sources_succeeded": 162,
-    "fetched": 16451,
+    "fetched": 16447,
     "surfaced": 184,
     "new_qualified": 0,
     "new_conversion": 0,
-    "suppressed": 1613,
-    "duplicates": 324,
+    "suppressed": 1612,
+    "duplicates": 322,
     "errors": 5,
-    "stale_updates": 40,
-    "policy_revalidated": 1879,
+    "stale_updates": 3,
+    "policy_revalidated": 1878,
     "policy_newly_suppressed": 0,
-    "out_of_scope": 14651,
-    "archived": 12
+    "out_of_scope": 14648,
+    "archived": 21
   },
   "suppression_reasons": {
     "full-time compensation is missing or unverified": 1346,
@@ -26,7 +26,7 @@
     "fit score 3.0 below 6.0": 3,
     "title explicitly identifies a non-engineering career track": 43,
     "fit score 5.8 below 6.0": 1,
-    "fit score 4.5 below 6.0": 24,
+    "fit score 4.5 below 6.0": 23,
     "fit score 5.5 below 6.0": 3,
     "minimum experience is 7 years with no new-grad override": 1,
     "fit score 5.6 below 6.0": 1,
