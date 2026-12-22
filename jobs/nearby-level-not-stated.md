@@ -1,6 +1,6 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote: level not stated
 
-Updated 2026-12-21 08:19 IST. [All regions](README.md)
+Updated 2026-12-22 09:54 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
@@ -8,13 +8,13 @@ These postings name no seniority or years of experience. Check each before apply
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Site Reliability Engineer | DeepL | London | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/DeepL/b4166ee6-5fab-4d97-afd2-7d2f3d29848f/application) |
 | Engineer - AI Platform | Xero | AU: Melbourne: (260 Burwood Rd) | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/xero/b1361d81-bee0-48b2-a374-d1f8a3e31aff/application) |
 | Full Stack Engineer (Technical Leadership), Product Risk &amp; Compliance | Meta | Remote, GB, London, GB | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-16 | [Apply](https://www.metacareers.com/profile/job_details/1952294135925795/) |
 | Software Engineer, Machine Learning - Central Integrity | Meta | London, GB | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://www.metacareers.com/profile/job_details/1445318067460987/) |
 | Backend Engineer (Go), Primitives: Workflow Engine | GitLab | Remote, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
 | LLM Researcher | Jane Street | London, England, United Kingdom | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8964333002?gh_jid=8964333002) |
 | Software Engineer, Trust &amp; Safety | Robinhood | London, UK | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383140?t=gh_src=&gh_jid=8383140) |
-| Backend Engineer (Ruby), AI Engineering: AI Catalog | GitLab | Remote, United Kingdom | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8940898002) |
 | Machine Learning Compiler Engineer | Jane Street | London, England, United Kingdom | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8927588002?gh_jid=8927588002) |
 | Backend Engineer, Source Code: Repository Services (Ruby) | GitLab | Remote, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8912709002) |
 | Backend Engineer, Central Integrity | Meta | London, GB | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.metacareers.com/profile/job_details/1852411295782141/) |

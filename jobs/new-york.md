@@ -1,13 +1,12 @@
 # New York
 
-Updated 2026-12-21 08:19 IST. [All regions](README.md)
+Updated 2026-12-22 09:54 IST. [All regions](README.md)
 
-## Internships, thesis and working student (14)
+## Internships, thesis and working student (13)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Year at Palantir - Software Engineer, Internship | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-19 | [Apply](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329/apply) |
-| Software Engineering Intern, Android (Summer 2027) | Robinhood | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) |
 | Software Engineering Intern, iOS (Summer 2027) | Notion | New York, New York | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application) |
 | Machine Learning Engineer Intern - Summer 2027 | IMC | New York, United States | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) |
 | Software Engineering Intern, Frontend | Ramp | New York, NY (HQ) | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74/application) |

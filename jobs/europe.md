@@ -1,8 +1,8 @@
 # European Union, including Germany
 
-Updated 2026-12-21 08:19 IST. [All regions](README.md)
+Updated 2026-12-22 09:54 IST. [All regions](README.md)
 
-## Internships, thesis and working student (21)
+## Internships, thesis and working student (20)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,6 @@ Updated 2026-12-21 08:19 IST. [All regions](README.md)
 | Praktikum AI &amp; Automation – Virtual Power Plant (m/w/d) | Enpal | Berlin | Internship | AI/ML | Not stated | Posting in German | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/92a4b0d6-3eeb-414d-b609-7aa2d796734c/application) |
 | Machine Learning Engineer Intern (x/f/m) | Doctolib | Paris | Internship | AI/ML | Not stated | French required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030/application) |
 | Internship - AI Venture Development (f/m/x) | Marvel Fusion | Munich | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101) |
-| Intern, Data Engineering | Bitpanda | Barcelona, Spain | Internship | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101) |
 | Machine Learning Intern 2027 (Dublin) | Pinterest | Dublin, IE | Internship | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
 | Software Engineering Intern | Datadog | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
 | Software Engineering Intern | Datadog | Madrid, Spain | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
@@ -28,10 +27,11 @@ Updated 2026-12-21 08:19 IST. [All regions](README.md)
 | Internship - Software Engineer (Back, Fullstack) | Pigment | Paris | Internship | Software | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a/apply) |
 | Data Scientist Internship | Pigment | Paris | Internship | AI/ML | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf/apply) |
 
-## Graduate and junior (40)
+## Graduate and junior (41)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Experienced Software Engineer - Search &amp; Reco | Back Market | Barcelona | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/backmarket/19f35d20-9254-4d81-a156-14e0a7cb4cad/application) |
 | Junior Technical Onboarding Engineer – AI Phone Assistant (x/f/m) | Doctolib | Berlin | Graduate | AI/ML | Not stated | German required | Not listed | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/doctolib/ac3a596c-d9a8-4c16-8667-fb393e714cfa/application) |
 | Associate GenAI Engineer | Dataiku | France, Paris | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6271322004) |
 | Project Engineer - Robotic Cells | Sereact | Stuttgart Schockenriedstr. 17 | Graduate | Robotics | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/sereact/425ffeaa-ec37-4a1f-aa8c-e864913546f9/application) |

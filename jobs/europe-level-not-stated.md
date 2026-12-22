@@ -1,13 +1,14 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-21 08:19 IST. [All regions](README.md)
+Updated 2026-12-22 09:54 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (128)
+## Level not stated (126)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Cloud Security Engineer (Azure, AKS) | Enpal | Milan | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/enpal/abbcab4b-509a-4491-94cb-2757264804f0/application) |
 | Forward Deployed Engineer, Enterprise AI (EMEA) | Meta | Dublin, IE, London, GB | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-21 | [Apply](https://www.metacareers.com/profile/job_details/1954534635924920/) |
 | Full-Stack Engineer (Backend Leaning) - Platform Engineering | ElevenLabs | Remote, Ireland, Europe, United States,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0/application) |
 | Engineer II Backend (Quick Commerce - Content) | Delivery Hero | Berlin, de | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-19 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000167901729-engineer-ii-backend-quick-commerce-content-?oga=true) |
@@ -21,10 +22,8 @@ These postings name no seniority or years of experience. Check each before apply
 | AI Scientist - AI4Science (Quantum Physics) | Mistral AI | Paris | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/mistral.ai/e9d8c642-2348-43e3-885e-1d2a765574d5/application) |
 | Recipe Developer (all genders) | HelloFresh | København, Capital RegionDenmark, Denma… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216) |
 | Site Reliability Engineer | ElevenLabs | United Kingdom, Dublin, Spain, Hungary,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/2a99d0a0-adae-41b5-a7ef-f1d3faee60a7/application) |
-| Software Engineer (Platform) | Owkin | France, Germany, Paris | Not stated | Software | Not stated | English | Not listed | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/owkin/2ed52b8a-8786-4013-b018-52a732f6550b/application) |
 | Internal Developer Experience Engineer | ElevenLabs | London, Dublin, Croatia, Spain, Hungary… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104/application) |
 | Flight Control Software Engineer | Helsing | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://helsing.ai/jobs/5057072101?gh_jid=5057072101) |
-| Software Engineer | Delivery Hero | Athens, gr | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000166150779-software-engineer?oga=true) |
 | Safety Critical Embedded Software Engineer, Flight Software | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | English | Not listed | 2026-12-08 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072269101) |
 | Forward Deployed Software Engineer | Palantir | Munich, Germany | Not stated | Software | Not stated | German required | Not listed | 2026-12-08 | [Apply](https://jobs.lever.co/palantir/a8eb96f4-e39b-4c0f-b42e-610165b88f34/apply) |
 | Software Engineer (Compute) | Pigment | France | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-08 | [Apply](https://jobs.lever.co/pigment/87fc3651-cbb0-4236-8bc2-b3e86f238261/apply) |
@@ -74,7 +73,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Intermediate Backend Engineer, Pipeline Authoring | GitLab | Remote, Poland | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8773028002) |
 | Product Engineer (Backend/AI) &#64;Briink | Merantix | Berlin | Not stated | AI/ML | Not stated | English | Not listed | 2026-12-04 | [Apply](https://merantix.jobs.personio.de/job/2777150) |
 | Research Engineer - Web Crawlers | ElevenLabs | United Kingdom, United States, Poland,… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/a89a7892-3d9d-40ab-a3f1-1c6ed1f7b84f/application) |
-| Infrastructure Engineer | Dataiku | France, Remote | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6148066004) |
 | Developer Experience Engineer | ElevenLabs | Remote, Europe, United States, New York… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce/application) |
 | AI Research Engineer - GPU Simulation | Helsing | Munich - Berlin - London - Paris | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://helsing.ai/jobs/4953387101?gh_jid=4953387101) |
 | AI Software Engineer | Legora | Stockholm HQ | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/f81a4b5e-7ef3-4946-a147-f6c0645e98ca/application) |

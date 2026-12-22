@@ -1,13 +1,14 @@
 # New York: level not stated
 
-Updated 2026-12-21 08:19 IST. [All regions](README.md)
+Updated 2026-12-22 09:54 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (100)
+## Level not stated (101)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Machine Learning Engineer, CV | Peloton | New York, New York | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-22 | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629) |
 | Software Engineer | Robinhood | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
 | Full Stack Software Engineer, Growth Pricing | OpenAI | San Francisco, New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67/application) |
 | AI Research Scientist, MRS Knowledge | Meta | Menlo Park, California, US, New York, N… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://www.metacareers.com/profile/job_details/1813519376505749/) |
@@ -35,7 +36,7 @@ These postings name no seniority or years of experience. Check each before apply
 | Software Engineer, Agent (Spanish speaking) | Sierra | San Francisco, CA, New York, NY, Toronto | Not stated | Software | Not stated | Spanish required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/9d59c96e-e7f7-43cc-8069-bcdf3798fe2b/application) |
 | Software Engineer, Mobile Platform (iOS) | Notion | San Francisco, California, New York, Ne… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/notion/95800771-37a4-4226-b03f-d4fc6ea88f65/application) |
 | Research Engineer / Research Scientist, RL Frontiers | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5438044008) |
-| Software Engineer, Agent - Travel , Transportation &amp; Hospitality | Sierra | San Francisco, CA, New York, NY, Atlant… | Not stated | Software | Not stated | Spanish required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/d2dc9baf-30d4-4708-9227-62a946b4b37e/application) |
+| Software Engineer, Agent - Travel, Transportation &amp; Hospitality | Sierra | San Francisco, CA, New York, NY, Atlant… | Not stated | Software | Not stated | Spanish required | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/d2dc9baf-30d4-4708-9227-62a946b4b37e/application) |
 | Software Engineer, Agent - Retail | Sierra | San Francisco, CA, New York, NY, Atlant… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/c729c633-0376-436e-8f2b-1501088b85b0/application) |
 | Software Engineer, Agent - Public Sector | Sierra | San Francisco, CA, New York, NY, Washin… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/7dae2e7c-6556-438c-bf60-509931d8188c/application) |
 | Software Engineer, Agent - Healthcare | Sierra | New York, NY, San Francisco, CA | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Sierra/f3308520-6d7d-45ac-b96d-3f5a5012e6c9/application) |
