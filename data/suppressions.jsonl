@@ -1,13 +1,3 @@
-{"id": "ashby:openai:65bc2ffe-a622-47cd-949c-2ca8b7ec6951", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:29.681263+00:00"}
-{"id": "ashby:openai:90cf64cc-4276-433f-bdf0-7cf69309bbd2", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:29.989692+00:00"}
-{"id": "ashby:openai:d33eec12-e0c3-48a0-bb54-35d1e7aa9ee1", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:30.273369+00:00"}
-{"id": "ashby:openai:832094fd-4d89-4fe4-bc18-9ba88d347a18", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:30.758080+00:00"}
-{"id": "ashby:openai:bfd27251-5a50-4050-aa66-596a8db9a7a8", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:31.285517+00:00"}
-{"id": "ashby:openai:c6b7bcc8-5454-4e6e-844f-c6a55607309a", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:31.591737+00:00"}
-{"id": "ashby:openai:f21b387c-617b-4473-9e84-2fbfa89c27a9", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:31.740034+00:00"}
-{"id": "ashby:openai:dbd5ae8a-7c01-4f17-be39-b8caa8fd95d5", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-09-30T08:26:32.239990+00:00"}
-{"id": "ashby:openai:6c21e5e0-a41c-4936-a278-dd7d2c88f25c", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:32.386587+00:00"}
-{"id": "ashby:openai:9e39d2ba-2076-4f44-9e07-c8520e9d5cdb", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:33.050125+00:00"}
 {"id": "ashby:openai:fa431b48-8f59-4429-85d7-31b84ed2c116", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:33.379732+00:00"}
 {"id": "ashby:openai:dceee17e-1e37-448b-acd3-2f97e41a6af7", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:33.571611+00:00"}
 {"id": "ashby:openai:1098311d-3a07-40ad-8107-6245a492a0b3", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:34.088533+00:00"}
@@ -1998,3 +1988,13 @@
 {"id": "smartrecruiters:deliveryhero:744000168219159", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-22T04:20:00.754298+00:00"}
 {"id": "smartrecruiters:deliveryhero:744000168197254", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-22T04:20:00.757642+00:00"}
 {"id": "smartrecruiters:deliveryhero:744000168167322", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-22T04:20:00.760773+00:00"}
+{"id": "greenhouse:flix:8996673002", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-23T03:41:09.063301+00:00"}
+{"id": "greenhouse:robinhood:8207970", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-23T03:41:16.672088+00:00"}
+{"id": "greenhouse:helsing:5047139101", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-23T03:41:34.079647+00:00"}
+{"id": "greenhouse:isaraerospace:5087091101", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-23T03:41:39.374738+00:00"}
+{"id": "lever:alice-bob:f73b85dd-1d5a-4406-aa81-47c73aa635cd", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-23T03:42:00.561752+00:00"}
+{"id": "lever:quantinuum:86c1e369-e3c1-44e5-80cd-95500b7d5c84", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-23T03:42:02.726025+00:00"}
+{"id": "smartrecruiters:Continental:744000168574089", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-23T03:43:29.848229+00:00"}
+{"id": "smartrecruiters:Continental:744000168557553", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-23T03:43:29.853058+00:00"}
+{"id": "personio:merantix:2946224", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-23T03:43:38.889573+00:00"}
+{"id": "personio:personio:2919693", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-23T03:43:39.419176+00:00"}

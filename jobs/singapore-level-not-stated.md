@@ -1,6 +1,6 @@
 # Singapore: level not stated
 
-Updated 2026-12-22 09:54 IST. [All regions](README.md)
+Updated 2026-12-23 09:17 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 

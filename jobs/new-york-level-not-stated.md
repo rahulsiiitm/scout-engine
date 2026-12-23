@@ -1,10 +1,10 @@
 # New York: level not stated
 
-Updated 2026-12-22 09:54 IST. [All regions](README.md)
+Updated 2026-12-23 09:17 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (101)
+## Level not stated (100)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -89,7 +89,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Security Engineer, Corporate Security | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5397319008) |
 | DevOps / AgentOps Engineer, GTM Systems | Anthropic | New York City, NY | Not stated | Software | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5392856008) |
 | AI Infrastructure Operations, Demand Planning | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5382750008) |
-| Machine Learning Infrastructure Engineer, Safeguards Research | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5364804008) |
 | Software Engineer, Backend | Mistral AI | New York | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/80f8c81d-394f-4892-8f06-97a880563cc7/application) |
 | Software Engineer, Wearables Interfaces Engineering | Meta | Redmond, Washington, US, New York, New… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://www.metacareers.com/profile/job_details/1819250669048060/) |
 | AI Systems Engineer, Codex Agents | OpenAI | San Francisco, New York City, Seattle | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588/application) |

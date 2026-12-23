@@ -1,6 +1,6 @@
 # New York
 
-Updated 2026-12-22 09:54 IST. [All regions](README.md)
+Updated 2026-12-23 09:17 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (13)
 
@@ -20,7 +20,7 @@ Updated 2026-12-22 09:54 IST. [All regions](README.md)
 | Information Security Engineer, Internship | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb/apply) |
 | Data Engineer Intern, Product Analytics (Summer 2027) | Meta | Menlo Park, California, US, Seattle, Wa… | Internship | Software | Not stated | Not stated | Not listed | 2026-11-28 | [Apply](https://www.metacareers.com/profile/job_details/1373603594867455/) |
 
-## Graduate and junior (27)
+## Graduate and junior (26)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -42,7 +42,6 @@ Updated 2026-12-22 09:54 IST. [All regions](README.md)
 | Software Engineer, Production Engineering | Ramp | New York, NY (HQ), Remote (Canada), San… | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/be496b52-cfbf-494e-b862-61fb4a188b24/application) |
 | Software Engineer - C++ | Optiver | New York, New York | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://www.optiver.com/join-us/jobs/8521364002/?gh_jid=8521364002) |
 | Forward Deployed Engineer - ML | Modal | New York, San Francisco, London | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/modal/9fadb51f-ce11-41b1-84d5-470e66cc8ee9/application) |
-| Revenue Strategy Associate - AI Solutions Consulting | Mercury | San Francisco, CA, New York, NY, Portla… | Graduate | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/mercury/jobs/5806201004) |
 | Software Engineer, Backend | Robinhood | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592) |
 | C++ Software Engineer | IMC | New York, United States | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4673650101) |
 | Software Engineer, Android | Ramp | New York, NY (HQ), Remote (Canada), San… | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040/application) |
