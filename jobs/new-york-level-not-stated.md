@@ -1,13 +1,14 @@
 # New York: level not stated
 
-Updated 2026-12-23 09:17 IST. [All regions](README.md)
+Updated 2026-12-24 09:18 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (100)
+## Level not stated (101)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Site Reliability Engineer II | Pinecone | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-24 | [Apply](https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992/application) |
 | Machine Learning Engineer, CV | Peloton | New York, New York | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-22 | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629) |
 | Software Engineer | Robinhood | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
 | Full Stack Software Engineer, Growth Pricing | OpenAI | San Francisco, New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67/application) |
@@ -81,7 +82,7 @@ These postings name no seniority or years of experience. Check each before apply
 | AI Engineer, Specialist - VR | Meta | Redmond, Washington, US, Burlingame, Ca… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-03 | [Apply](https://www.metacareers.com/profile/job_details/3272667389591898/) |
 | Applied AI Engineer, Mid-Market Enterprise | OpenAI | San Francisco, New York City, US - Remo… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4/application) |
 | Software Engineer - Host Networking | Meta | Bellevue, Washington, US, Menlo Park, C… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-22 | [Apply](https://www.metacareers.com/profile/job_details/1746789856394159/) |
-| Software Engineer, Infrastructure | Meta | Sunnyvale, California, US, Bellevue, Wa… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-19 | [Apply](https://www.metacareers.com/profile/job_details/2486789151677735/) |
+| Software Engineer, Infrastructure | Meta | Sunnyvale, California, US, Remote, US,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-19 | [Apply](https://www.metacareers.com/profile/job_details/2486789151677735/) |
 | Research Engineer, Cybersecurity RL | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5459191008) |
 | Security Engineer / Research Engineer, RL Security | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5458420008) |
 | Software Engineer, Full Stack — Dots | OpenAI | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445/application) |

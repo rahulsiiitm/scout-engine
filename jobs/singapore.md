@@ -1,6 +1,6 @@
 # Singapore
 
-Updated 2026-12-23 09:17 IST. [All regions](README.md)
+Updated 2026-12-24 09:18 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (1)
 

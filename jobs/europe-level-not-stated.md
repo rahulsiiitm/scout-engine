@@ -1,13 +1,16 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-23 09:17 IST. [All regions](README.md)
+Updated 2026-12-24 09:18 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (127)
+## Level not stated (125)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Application Software Engineer, Data &amp; Analytics (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-24 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101) |
+| Data &amp; Backend Software Engineer (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-24 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088044101) |
+| Robot Remote Operator (f/m/d) 12 Month Fixed-Term Contract | Magazino | München | Not stated | Robotics | Not stated | English | Not listed | 2026-12-24 | [Apply](https://magazino.jobs.personio.de/job/2947439) |
 | Commercial Co-founder (Stealth Venture: Measuring the ROI of AI in the Enterprise) | Merantix | Berlin | Not stated | AI/ML | Not stated | German required | Not listed | 2026-12-23 | [Apply](https://merantix.jobs.personio.de/job/2946224) |
 | Simulation Backend Engineer | Helsing | Munich - Berlin - London - Paris - Tall… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-23 | [Apply](https://helsing.ai/jobs/5047139101?gh_jid=5047139101) |
 | Cloud Security Engineer (Azure, AKS) | Enpal | Milan | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/enpal/abbcab4b-509a-4491-94cb-2757264804f0/application) |
@@ -49,7 +52,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Data Scientist - Team BusFactor | Flix | Warsaw | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://flix.careers/job/8905383002?gh_jid=8905383002) |
 | Infrastructure Engineer - Cloud Foundations | Legora | Stockholm HQ | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/c489f707-237c-42bf-b0e6-2121da652251/application) |
 | Mobile Engineer - ElevenMusic | ElevenLabs | Remote, Croatia, Hungary, Switzerland,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/1b90a2b2-1352-458d-b2b7-3900f6e02df5/application) |
-| Instrumentation Development Embedded Engineer | Proxima Fusion | Munich | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/proxima-fusion/ebcaf0e7-3def-4b9b-b627-7ea07675cda4/application) |
 | Data Engineer | KAYAK | Berlin Office | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/kayak/9b36be69-e7b5-4a65-bcc2-cd5f563c1081/application) |
 | Android Engineer - Creative App | ElevenLabs | Remote, Hungary, Switzerland, Poland, U… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/b380fb97-bb18-46a5-91db-5132e6693e93/application) |
 | Trading Data Software Engineer | IMC | Amsterdam, Netherlands | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5013526101) |
@@ -77,8 +79,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Developer Experience Engineer | ElevenLabs | Remote, Europe, United States, New York… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce/application) |
 | AI Research Engineer - GPU Simulation | Helsing | Munich - Berlin - London - Paris | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://helsing.ai/jobs/4953387101?gh_jid=4953387101) |
 | AI Software Engineer | Legora | Stockholm HQ | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/legora/f81a4b5e-7ef3-4946-a147-f6c0645e98ca/application) |
-| DevOps Engineer (m/f/d) (Freelance/Service Agreement) | Flix | Wroclaw | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://flix.careers/job/8725185002?gh_jid=8725185002) |
-| DevOps Engineer (m/f/d) (Freelance/Service Agreement) | Flix | Kraków | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://flix.careers/job/8725184002?gh_jid=8725184002) |
 | DevOps Engineer (Service Agreement) | Flix | Warsaw | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://flix.careers/job/8725183002?gh_jid=8725183002) |
 | Data Scientist, Product | Lovable | Stockholm | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/lovable/c5bc3891-8482-4276-816e-fe38302b1a3c/application) |
 | Software Engineer Fullstack Kotlin / React (x/f/m) | Doctolib | Paris | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/d1b6a817-cd8b-4f4b-861c-f32d99d2446a/application) |
@@ -116,14 +116,12 @@ These postings name no seniority or years of experience. Check each before apply
 | Backend Engineer - Business Account | SumUp | Sofia, Bulgaria | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://sumup.com/careers/positions/6651430002?gh_jid=6651430002) |
 | General application as an robotics enthusiast (m/f/x) | Magazino | München | Not stated | Robotics | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://magazino.jobs.personio.de/job/24070) |
 | AI Engineer | TomTom | Madrid, Spain | Not stated | AI/ML | Not stated | Not stated | EUR 42,480-83,050/yr | 2026-12-04 | [Apply](https://jobs.eu.lever.co/tomtom/c915eb8b-6cc3-4093-8294-bb3f9c79f3bf/apply) |
-| Confirmed Backend Engineer - Care | BlaBlaCar | Paris, France | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/blablacar/79578084-f3bc-4aa2-98a5-bc0885bfb8dd/apply) |
 | DevOps Engineer | Nium | Malta | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/nium/3a802f58-972f-4b44-855b-3c60841f0947/apply) |
 | Forward Deployed Software Engineer | Palantir | Vilnius, Lithuania | Not stated | Software | Not stated | English | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/98b81271-9e15-40b7-8dce-0c62f24702f9/apply) |
 | Delivery Quality Specialist – AI | Pigment | Paris | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/7646bb37-af86-4052-a5ac-8932633f1e07/apply) |
 | Backend Engineer - Data Platform | Spotify | Stockholm | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.lever.co/spotify/186b763a-2a61-4563-8813-ff6b40c9c8a7/apply) |
 | IT specialist for simulation software (m/f/d) | Continental | Púchov, Trenčiansky kraj, sk | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Continental/744000163500629-it-specialist-for-simulation-software-m-f-d-?oga=true) |
 | Cloud FinOps Data Engineer - Tires | Continental | Timișoara, TM, ro | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Continental/744000164798260-cloud-finops-data-engineer-tires?oga=true) |
-| R&amp;D Virtual Tire Developer | Continental | Lousado, Braga, pt | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Continental/744000165196889-r-d-virtual-tire-developer?oga=true) |
 | Build Engineer, DevOps | CD PROJEKT RED | Warsaw, Masovian Voivodeship, pl | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000165166489-build-engineer-devops?oga=true) |
 | Backend Engineer (They/She/He) | Delivery Hero | Barcelona, es | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000161830599-backend-engineer-they-she-he-?oga=true) |
 | Software Engineer, ML Ops | Cohere | London, Europe, Berlin, United Kingdom | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/cohere/2a9a9b65-4f1b-4387-aa7f-d58c78e738c4/application) |

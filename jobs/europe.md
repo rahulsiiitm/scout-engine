@@ -1,6 +1,6 @@
 # European Union, including Germany
 
-Updated 2026-12-23 09:17 IST. [All regions](README.md)
+Updated 2026-12-24 09:18 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (20)
 
@@ -27,10 +27,11 @@ Updated 2026-12-23 09:17 IST. [All regions](README.md)
 | Internship - Software Engineer (Back, Fullstack) | Pigment | Paris | Internship | Software | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a/apply) |
 | Data Scientist Internship | Pigment | Paris | Internship | AI/ML | Not stated | Not stated | EUR 2,000/mo | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf/apply) |
 
-## Graduate and junior (42)
+## Graduate and junior (43)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI Solutions Engineer, Business Automation (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-24 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101) |
 | Forward Deployed AI Engineer (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-23 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101) |
 | Experienced Software Engineer - Search &amp; Reco | Back Market | Barcelona | Graduate | Software | Not stated | Not stated | Not listed | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/backmarket/19f35d20-9254-4d81-a156-14e0a7cb4cad/application) |
 | Junior Technical Onboarding Engineer – AI Phone Assistant (x/f/m) | Doctolib | Berlin | Graduate | AI/ML | Not stated | German required | Not listed | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/doctolib/ac3a596c-d9a8-4c16-8667-fb393e714cfa/application) |
