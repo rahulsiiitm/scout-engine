@@ -1,6 +1,3 @@
-{"id": "ashby:openai:c0f0136e-f4e7-43ca-b3d5-4d7aee5eed7f", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:35.393159+00:00"}
-{"id": "ashby:openai:78a49da9-b768-427e-ad01-3e61d80cfea8", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:35.989457+00:00"}
-{"id": "ashby:openai:c442eab0-b8b4-40f6-b0f2-0fc91aea294a", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:36.136672+00:00"}
 {"id": "ashby:openai:9d4df58d-3afe-4076-a4f2-9f4301020392", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:36.302256+00:00"}
 {"id": "ashby:openai:212ea50e-b315-4aef-ba03-5552e66b3129", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:36.467216+00:00"}
 {"id": "ashby:openai:2e209adc-a378-4fcb-8077-d14bb115aea4", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-09-30T08:26:37.340354+00:00"}
@@ -1998,3 +1995,6 @@
 {"id": "ashby:pinecone:0996893f-3913-42d9-9554-a12dcb4ec992", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-24T03:44:37.137228+00:00"}
 {"id": "ashby:sarvam:d473648c-ce2f-4611-b547-5615d50cc531", "reason": "fit score 4.5 below 6.0", "recorded_at": "2026-12-24T03:44:41.206485+00:00"}
 {"id": "personio:magazino:2947439", "reason": "fit score 5.6 below 6.0", "recorded_at": "2026-12-24T03:45:48.676642+00:00"}
+{"id": "greenhouse:wolt:8249071", "reason": "fit score 4.0 below 6.0", "recorded_at": "2026-12-25T03:24:27.433573+00:00"}
+{"id": "ashby:backmarket:d4c08fe7-169d-40ba-ae90-2e73cf9a7f87", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-25T03:25:18.796486+00:00"}
+{"id": "career:www.metacareers.com:717fa475a23602f5", "reason": "full-time compensation is missing or unverified", "recorded_at": "2026-12-25T03:28:25.449967+00:00"}

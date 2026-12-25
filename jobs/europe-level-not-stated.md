@@ -1,6 +1,6 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-24 09:18 IST. [All regions](README.md)
+Updated 2026-12-25 09:00 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
@@ -8,6 +8,7 @@ These postings name no seniority or years of experience. Check each before apply
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Experienced Data Engineer | Back Market | Paris | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-25 | [Apply](https://jobs.ashbyhq.com/backmarket/d4c08fe7-169d-40ba-ae90-2e73cf9a7f87/application) |
 | Application Software Engineer, Data &amp; Analytics (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-24 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101) |
 | Data &amp; Backend Software Engineer (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-24 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088044101) |
 | Robot Remote Operator (f/m/d) 12 Month Fixed-Term Contract | Magazino | München | Not stated | Robotics | Not stated | English | Not listed | 2026-12-24 | [Apply](https://magazino.jobs.personio.de/job/2947439) |
@@ -17,7 +18,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Forward Deployed Engineer, Enterprise AI (EMEA) | Meta | Dublin, IE, London, GB | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-21 | [Apply](https://www.metacareers.com/profile/job_details/1954534635924920/) |
 | Full-Stack Engineer (Backend Leaning) - Platform Engineering | ElevenLabs | Remote, Ireland, Europe, United States,… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0/application) |
 | Engineer II Backend (Quick Commerce - Content) | Delivery Hero | Berlin, de | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-19 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000167901729-engineer-ii-backend-quick-commerce-content-?oga=true) |
-| Site Reliability Engineer, Fleet Health &amp; Delivery | Mistral AI | Paris, New York, Montreal, Austin, Toro… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8/application) |
 | Site Reliability Engineer, Fleet Health &amp; Delivery | Mistral AI | Paris, Stockholm, Zurich, Madrid, Amste… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/9a1fded9-d9a0-46dc-962c-5296da5d82d7/application) |
 | Forward Deployed Software Engineer | Palantir | Warsaw, Poland | Not stated | Software | Not stated | Polish required | Not listed | 2026-12-18 | [Apply](https://jobs.lever.co/palantir/bf718bd3-b2ef-451e-8033-cb4d2d9c094b/apply) |
 | Data Engineer | ElevenLabs | United Kingdom, Spain, Hungary, Bulgari… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/e53c5be6-5c1a-4870-ad85-8397a1f201de/application) |

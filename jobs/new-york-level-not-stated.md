@@ -1,15 +1,17 @@
 # New York: level not stated
 
-Updated 2026-12-24 09:18 IST. [All regions](README.md)
+Updated 2026-12-25 09:00 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (101)
+## Level not stated (103)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineer, Infrastructure - Ads Infra and Ranking | Meta | Sunnyvale, California, US, Bellevue, Wa… | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-25 | [Apply](https://www.metacareers.com/profile/job_details/1805076500545259/) |
 | Site Reliability Engineer II | Pinecone | New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-24 | [Apply](https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992/application) |
 | Machine Learning Engineer, CV | Peloton | New York, New York | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-22 | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629) |
+| Site Reliability Engineer, Fleet Health &amp; Delivery | Mistral AI | New York, Montreal, Austin, Toronto | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8/application) |
 | Software Engineer | Robinhood | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-18 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
 | Full Stack Software Engineer, Growth Pricing | OpenAI | San Francisco, New York City | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67/application) |
 | AI Research Scientist, MRS Knowledge | Meta | Menlo Park, California, US, New York, N… | Not stated | AI/ML | Not stated | Not stated | Not listed | 2026-12-15 | [Apply](https://www.metacareers.com/profile/job_details/1813519376505749/) |

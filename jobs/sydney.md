@@ -1,6 +1,6 @@
 # Sydney
 
-Updated 2026-12-24 09:18 IST. [All regions](README.md)
+Updated 2026-12-25 09:00 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (0)
 
