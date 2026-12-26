@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 
 from .base import SourceAdapter, get_json
 from ..kind import infer_opportunity_kind
-from ..models import Compensation, Opportunity, OpportunityKind
+from ..models import Compensation, Opportunity
 from ..time_utils import to_utc_iso
 
 

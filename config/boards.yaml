@@ -112,8 +112,6 @@ greenhouse:
     board: adyen
   - company: SumUp
     board: sumup
-  - company: xAI
-    board: xai
   # Official employer-owned board; bypasses Anthropic's >2 MB HTML careers index.
   - company: Anthropic
     board: anthropic
