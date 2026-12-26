@@ -1,8 +1,8 @@
 # Jobs and internships
 
-AI, software and robotics roles. Updated 2026-12-25 09:00 IST by the scan.
+AI, software and robotics roles. Updated 2026-12-26 09:00 IST by the scan.
 
-**[New in the last 36 hours: 1](new.md)**
+**[New in the last 36 hours: 0](new.md)**
 
 | Region | Internships, thesis, working student | Graduate and junior | Level not stated |
 | --- | ---: | ---: | ---: |

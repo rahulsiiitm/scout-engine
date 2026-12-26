@@ -1,14 +1,12 @@
 # New jobs and internships
 
-Updated 2026-12-25 09:00 IST. [All regions](README.md)
+Updated 2026-12-26 09:00 IST. [All regions](README.md)
 
 Internships, thesis, working-student, graduate and junior roles first seen in the last 36 hours.
 
-## European Union, including Germany (1)
+## European Union, including Germany (0)
 
-| Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AI Solutions Engineer, Business Automation (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Graduate | AI/ML | Not stated | English | Not listed | 2026-12-24 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101) |
+Nothing right now.
 
 ## New York (0)
 
