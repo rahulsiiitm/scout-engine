@@ -112,11 +112,11 @@
     {
       "source": "lever",
       "known": 126,
-      "surfaced": 34,
+      "surfaced": 33,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 26,
-      "qualified_yield": 0.27
+      "stale_or_expired": 29,
+      "qualified_yield": 0.262
     },
     {
       "source": "greenhouse",
@@ -138,20 +138,20 @@
     },
     {
       "source": "ashby",
-      "known": 1240,
+      "known": 1238,
       "surfaced": 38,
       "applied": 1,
       "interviews": 0,
-      "stale_or_expired": 421,
+      "stale_or_expired": 419,
       "qualified_yield": 0.031
     },
     {
       "source": "career_page",
-      "known": 267,
+      "known": 266,
       "surfaced": 0,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 60,
+      "stale_or_expired": 59,
       "qualified_yield": 0.0
     },
     {
