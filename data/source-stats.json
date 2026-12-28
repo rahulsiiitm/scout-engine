@@ -121,11 +121,11 @@
     {
       "source": "greenhouse",
       "known": 865,
-      "surfaced": 57,
+      "surfaced": 64,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 244,
-      "qualified_yield": 0.066
+      "stale_or_expired": 245,
+      "qualified_yield": 0.074
     },
     {
       "source": "personio",
@@ -138,11 +138,11 @@
     },
     {
       "source": "ashby",
-      "known": 1238,
+      "known": 1237,
       "surfaced": 38,
       "applied": 1,
       "interviews": 0,
-      "stale_or_expired": 419,
+      "stale_or_expired": 418,
       "qualified_yield": 0.031
     },
     {

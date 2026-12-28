@@ -1,6 +1,6 @@
 # New jobs and internships
 
-Updated 2026-12-27 08:31 IST. [All regions](README.md)
+Updated 2026-12-28 08:56 IST. [All regions](README.md)
 
 Internships, thesis, working-student, graduate and junior roles first seen in the last 36 hours.
 

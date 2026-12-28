@@ -1,6 +1,6 @@
 # European Union, including Germany
 
-Updated 2026-12-27 08:31 IST. [All regions](README.md)
+Updated 2026-12-28 08:56 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (20)
 
