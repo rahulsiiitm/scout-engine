@@ -120,7 +120,7 @@
     },
     {
       "source": "greenhouse",
-      "known": 865,
+      "known": 866,
       "surfaced": 64,
       "applied": 0,
       "interviews": 0,
@@ -138,12 +138,12 @@
     },
     {
       "source": "ashby",
-      "known": 1237,
-      "surfaced": 38,
+      "known": 1241,
+      "surfaced": 41,
       "applied": 1,
       "interviews": 0,
       "stale_or_expired": 418,
-      "qualified_yield": 0.031
+      "qualified_yield": 0.033
     },
     {
       "source": "career_page",
@@ -156,11 +156,11 @@
     },
     {
       "source": "smartrecruiters",
-      "known": 115,
+      "known": 116,
       "surfaced": 0,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 59,
+      "stale_or_expired": 60,
       "qualified_yield": 0.0
     },
     {

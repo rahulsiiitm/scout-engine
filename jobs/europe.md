@@ -1,11 +1,12 @@
 # European Union, including Germany
 
-Updated 2026-12-28 08:56 IST. [All regions](README.md)
+Updated 2026-12-29 01:04 IST. [All regions](README.md)
 
-## Internships, thesis and working student (20)
+## Internships, thesis and working student (21)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Intern – Automation, AI &amp; Data Analytics (w/m/d) | Enpal | Berlin | Internship | AI/ML | Not stated | Posting in German | Not listed | 2026-12-28 | [Apply](https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f/application) |
 | Software Engineering Summer Internship 2027 (Helsinki) | Wolt | Helsinki, Finland | Internship | Software | Not stated | Not stated | Not listed | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
 | Software Engineer Intern | Asana | Warsaw | Internship | Software | Not stated | Not stated | Not listed | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | Working Student (f/m/x) Robot Remote Operator | Magazino | München | Working student | Robotics | Not stated | English | Not listed | 2026-12-08 | [Apply](https://magazino.jobs.personio.de/job/2920522) |

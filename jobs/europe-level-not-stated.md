@@ -1,6 +1,6 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-28 08:56 IST. [All regions](README.md)
+Updated 2026-12-29 01:04 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
@@ -8,7 +8,7 @@ These postings name no seniority or years of experience. Check each before apply
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Experienced Data Engineer | Back Market | Paris | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-25 | [Apply](https://jobs.ashbyhq.com/backmarket/d4c08fe7-169d-40ba-ae90-2e73cf9a7f87/application) |
+| Android Engineer: SME | Adyen | Amsterdam | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-28 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/7972410) |
 | Application Software Engineer, Data &amp; Analytics (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-24 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101) |
 | Data &amp; Backend Software Engineer (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Not stated | Software | Not stated | Not stated | Not listed | 2026-12-24 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088044101) |
 | Robot Remote Operator (f/m/d) 12 Month Fixed-Term Contract | Magazino | München | Not stated | Robotics | Not stated | English | Not listed | 2026-12-24 | [Apply](https://magazino.jobs.personio.de/job/2947439) |
