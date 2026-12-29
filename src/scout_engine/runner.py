@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import os
 from collections import Counter, defaultdict
+from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -11,7 +12,7 @@ from .config import load_profile, load_yaml
 from .discovery.registry import load_company_registry
 from .engine import EngineConfig, evaluate
 from .enrich import enrich_opportunity
-from .europe import classify, compact_descriptions
+from .europe import classify, compact_descriptions, in_scope
 from .github_sync import GitHubClient
 from .maintenance import append_to_archive, prune_reports, split_archivable, trim_lines
 from .models import Decision, Opportunity, Stage
@@ -37,6 +38,7 @@ def _engine_config() -> EngineConfig:
         high_fit_score=float(matching.get("high_fit_score", 8)),
         confidence_floor=float(matching.get("confidence_floor", 0.55)),
         minimum_lpa_exclusive=float(constraints.get("full_time_min_lpa_exclusive", 10)),
+        require_verified_compensation=bool(matching.get("require_verified_pay", True)),
         candidate_has_publications=bool(constraints.get("research_publications", False)),
         candidate_graduation_year=int(profile.get("candidate", {}).get("graduation_year"))
         if profile.get("candidate", {}).get("graduation_year") is not None
@@ -108,7 +110,7 @@ def configured_adapters() -> list[SourceAdapter]:
 def _append_run_log(source: str, result: str) -> None:
     path = Path("run-log.md")
     timestamp = datetime.now(IST).strftime("%Y-%m-%d %H:%M")
-    line = f"| {timestamp} | {source} | {result.replace('|', '/')} |\n"
+    line = f"| {timestamp} | {source} | {' '.join(result.split()).replace('|', '/')} |\n"
     with path.open("a", encoding="utf-8") as fh:
         fh.write(line)
 
@@ -226,6 +228,19 @@ def _mark_source_disappearances(
     return changed
 
 
+def _policy_for(opportunity: Opportunity, cfg: EngineConfig) -> EngineConfig:
+    """The gate settings for one posting. Unknown pay is tolerated only for roles the jobs/ tables can show.
+
+    Everything else still needs verified pay, which also keeps thousands of unrelated postings out of the data file.
+    """
+    if not isinstance(cfg, EngineConfig) or cfg.require_verified_compensation:
+        return cfg
+    if in_scope(opportunity, graduation_year=cfg.candidate_graduation_year,
+                has_publications=cfg.candidate_has_publications) is not None:
+        return cfg
+    return replace(cfg, require_verified_compensation=True)
+
+
 def _revalidate_active_policy(
     by_id: dict[str, Opportunity],
     profile: dict,
@@ -255,6 +270,7 @@ def _revalidate_active_policy(
         gate = apply_hard_gates(
             item,
             minimum_lpa_exclusive=cfg.minimum_lpa_exclusive,
+            require_verified_compensation=_policy_for(item, cfg).require_verified_compensation,
             candidate_has_publications=cfg.candidate_has_publications,
             max_years_without_override=cfg.max_years_without_override,
             candidate_graduation_year=cfg.candidate_graduation_year,
@@ -428,7 +444,7 @@ def scan_structured_sources(*, sync_github: bool = True) -> dict[str, int]:
                 raw,
                 profile=profile,
                 existing=list(by_id.values()),
-                config=cfg,
+                config=_policy_for(raw, cfg),
             )
             if old and old.stage in {Stage.APPLIED, Stage.OA, Stage.INTERVIEW, Stage.OFFER, Stage.OFFER_ACCEPTED}:
                 evaluated.stage = old.stage

@@ -36,12 +36,14 @@ def cmd_weekly(_: argparse.Namespace) -> int:
 
 def cmd_table(_: argparse.Namespace) -> int:
     profile = load_profile()
+    source_cfg = load_yaml("config/sources.yaml")
     year = profile.get("candidate", {}).get("graduation_year")
     pages = write_pages(
         OpportunityStore().load(),
         graduation_year=int(year) if year is not None else None,
         has_publications=bool(profile.get("constraints", {}).get("research_publications", False)),
-        regions=load_yaml("config/sources.yaml").get("output", {}).get("regions"),
+        regions=source_cfg.get("output", {}).get("regions"),
+        hide_unseen_after_days=int(source_cfg.get("maintenance", {}).get("hide_unseen_after_days", 14)),
     )
     print(f"wrote {len(pages)} pages under jobs/")
     return 0
@@ -54,6 +56,9 @@ def cmd_health(_: argparse.Namespace) -> int:
         print(f"::warning::{ledger} is {ledger.stat().st_size / 1e6:.0f} MB; GitHub rejects files over 100 MB")
     for key in health.get("broken", []):
         print(f"broken source: {key}")
+    silent = sorted(key for key, state in health.get("sources", {}).items() if not state.get("last_good_count"))
+    if silent:
+        print(f"never returned a posting: {', '.join(silent)}")
     for alert in health.get("alerts", []):
         print(f"::error::{alert}")
     print(f"{len(health.get('alerts', []))} new alerts, {len(health.get('broken', []))} broken sources")

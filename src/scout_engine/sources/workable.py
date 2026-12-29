@@ -5,7 +5,7 @@ import re
 
 from .base import SourceAdapter, get_json
 from ..kind import infer_opportunity_kind
-from ..models import Opportunity, OpportunityKind
+from ..models import Opportunity
 
 
 def _strip_html(value: str) -> str:

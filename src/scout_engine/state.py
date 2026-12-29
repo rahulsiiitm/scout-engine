@@ -120,11 +120,3 @@ class OpportunityStore:
         temporary = self.path.with_suffix(self.path.suffix + ".tmp")
         temporary.write_text(serialized, encoding="utf-8")
         temporary.replace(self.path)
-
-    def upsert(self, opportunity: Opportunity) -> list[Opportunity]:
-        items = self.load()
-        by_id = {item.id: item for item in items}
-        by_id[opportunity.id] = opportunity
-        updated = list(by_id.values())
-        self.save(updated)
-        return updated

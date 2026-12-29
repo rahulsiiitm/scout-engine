@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="jobs/README.md"><strong>Browse the jobs</strong></a> ·
+  <a href="jobs/best.md">Best matches</a> ·
   <a href="jobs/new.md">New today</a> ·
   <a href="#run-your-own-copy">Run your own</a> ·
   <a href="CONTRIBUTING.md">Contribute</a>
@@ -45,6 +46,7 @@ computer can be off.
 | **Regions** | EU (including Germany), New York, Singapore, Sydney, plus UK, Switzerland, Norway, the rest of Australia and worldwide remote |
 | **Roles** | AI/ML, software and robotics; internships, thesis, working-student, graduate and junior |
 | **Tags** | Visa sponsorship, required language, level and pay, read from the posting text |
+| **Ranking** | A 0–10 fit score from your profile, and a best-matches page with Germany first |
 | **Sources** | About 150 company boards (Greenhouse, Lever, Ashby, SmartRecruiters, Personio, Workable) and a career-page crawler that obeys `robots.txt` |
 | **History** | Deduplication, careful closure detection, and archiving of long-closed postings |
 | **Safety** | Refuses unsafe data writes, and fails the run when a working source stops |
@@ -61,7 +63,7 @@ flowchart LR
 ```
 
 A source that fails is never treated as evidence that its jobs closed. A posting is inferred closed only after two
-successful scans without it.
+successful scans without it. A role that no scan has seen for 14 days leaves the tables, but stays open in the data.
 
 ## Run your own copy
 
@@ -96,7 +98,8 @@ Runs you start by hand always scan.
 | --- | --- |
 | `config/profile.yaml` or your private copy | Graduation year, skills, pay floor |
 | `config/sources.yaml` → `output.regions` | Which region pages are built |
-| `config/sources.yaml` → `maintenance` | Archive age and log sizes |
+| `config/sources.yaml` → `matching` | Score thresholds, and whether roles with unknown pay are scored |
+| `config/sources.yaml` → `maintenance` | When unseen roles leave the tables, archive age and log sizes |
 | `config/boards.yaml` | Company job boards to read |
 | `config/companies.yaml` | Career pages to crawl |
 | `.github/workflows/scout-daily.yml` | When it runs |
@@ -118,7 +121,7 @@ Add `".[browser]"` and run `python -m playwright install chromium` to use the br
 | `scout-engine validate` | Checks the data file |
 | `scout-engine scan` | Reads all sources and updates the data (uses the network, takes several minutes) |
 | `scout-engine table` | Rebuilds the `jobs/` pages from the data |
-| `scout-engine health` | Reports sources that stopped working |
+| `scout-engine health` | Reports sources that stopped working or never returned a posting |
 | `scout-engine daily` | The full daily sequence |
 | `scout-engine reset --yes` | **Deletes** collected jobs and history in your copy |
 
@@ -160,7 +163,6 @@ Good places to help:
 - More company boards, especially in Singapore and Sydney
 - Better detection of level, visa and language
 - Marking jobs as applied or skipped so they leave the tables
-- Ranking by fit, not only by date
 - Fetching sources in parallel
 - [Open issues](https://github.com/rahulsiiitm/scout-engine/issues)
 

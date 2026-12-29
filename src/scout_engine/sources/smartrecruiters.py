@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from .base import SourceAdapter, get_json
 from ..kind import infer_opportunity_kind
-from ..models import Opportunity, OpportunityKind
+from ..models import Opportunity
 
 
 _RELEVANT_TITLE_TERMS = (

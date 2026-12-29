@@ -11,12 +11,17 @@ Hard gates run before fit scoring.
 
 ### Full-time compensation
 
-A full-time role is eligible only when:
+Pay that is known to be too low always blocks a role. What happens when pay is **unknown** depends on
+`matching.require_verified_pay` in `config/sources.yaml`:
+
+- `false` (current setting): a role the `jobs/` tables can show is still scored. Roles outside the tables need verified pay.
+- `true`: every full-time role needs verified pay.
+
+Verified pay means:
 
 - base compensation is explicitly published by an official/public source,
-- the salary is verified,
 - a salary range's minimum is used,
-- and the verified minimum is strictly **> ₹10 LPA**.
+- and that minimum is strictly above the profile's floor (**₹10 LPA** by default).
 
 Non-INR compensation is converted to INR using a dated ECB reference-rate table. The original currency, amount, FX rate, date and source are retained.
 
@@ -45,8 +50,9 @@ Fit measures candidate ↔ role alignment only.
 - technical overlap: **0–4**
 - evidence for required skills: **0–2**
 - seniority alignment: **0–2**
-- logistics / location: **0–1**
-- target-role direction: **0–1**
+- logistics / location: **0.5–1**, with the full point for remote roles and for places inside a preferred region
+  (a preferred "Europe" includes Berlin)
+- target-role direction: **0–1**, with half a point when only the role family matches, as for "Praktikum KI"
 
 PPO/conversion does **not** increase fit.
 
@@ -68,7 +74,7 @@ Typical extraction trust:
 - browser-rendered official page: ~0.85
 - heuristic HTML extraction: ~0.68
 
-Final confidence blends source trust with field completeness. Full-time records are additionally penalized when verified compensation is absent, although the salary hard gate will normally reject them first.
+Final confidence blends source trust with field completeness. Full-time records are additionally penalized when verified compensation is absent, so a role with published pay is trusted slightly more.
 
 ## 4. Priority score: 0–10
 

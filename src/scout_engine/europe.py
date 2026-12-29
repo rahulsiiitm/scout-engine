@@ -92,6 +92,32 @@ def classify_location(location: str | None) -> tuple[str | None, str]:
     return (best[1], best[2]) if best else (None, "")
 
 
+def in_germany(location: str | None) -> bool:
+    """True when any of the places named in a posting's location is in Germany."""
+    for part in re.split(r"\s*(?:;|\||/| or | · )\s*", location or ""):
+        code = _COUNTRY_CODE.search(part)
+        if code:
+            if code.group(1) == "de":
+                return True
+        elif _GERMANY.search(_US_PLACE.sub(" ", part)):
+            return True
+    return False
+
+
+def location_matches(location: str | None, wanted: str) -> bool:
+    """Whether a posting's location satisfies a preferred place such as "Europe", "Germany" or "New York"."""
+    if not location or not wanted.strip():
+        return False
+    if _words(re.escape(wanted.strip())).search(location):
+        return True
+    if _EUROPE_WIDE.search(wanted):
+        return classify_location(location)[0] == EU
+    if wanted.strip().lower() in {"germany", "deutschland"}:
+        return in_germany(location)
+    region = classify_location(wanted)[0]
+    return region in {NEW_YORK, SINGAPORE, SYDNEY} and classify_location(location)[0] == region
+
+
 _NON_TECH = _words(
     r"sales|account (?:executive|manager|director)|business development|recruit\w*|talent|marketing|counsel|legal|"
     r"policy|communications|partnerships?|customer (?:success|support|service)|designer|finance|accounting|controller|"
@@ -227,6 +253,7 @@ class Row:
     language: str
     pay: str
     opportunity: Opportunity
+    germany: bool = False
 
 
 _HIDDEN_STAGES = {Stage.APPLIED, Stage.OA, Stage.INTERVIEW, Stage.OFFER, Stage.OFFER_ACCEPTED, Stage.REJECTED,
@@ -261,6 +288,12 @@ def classify(opportunity: Opportunity, *, graduation_year: int | None = None, ha
     """A table row for an open, reachable AI/software/robotics role in scope, otherwise None."""
     if opportunity.source_status != "open" or opportunity.stage in _HIDDEN_STAGES:
         return None
+    return in_scope(opportunity, graduation_year=graduation_year, has_publications=has_publications, now=now)
+
+
+def in_scope(opportunity: Opportunity, *, graduation_year: int | None = None, has_publications: bool = False,
+             now: datetime | None = None) -> Row | None:
+    """Like `classify`, but judges only the posting itself, not whether it is still open or already acted on."""
     if opportunity.kind in {OpportunityKind.HACKATHON, OpportunityKind.COMPETITION}:
         return None
     region, place = classify_location(opportunity.location)
@@ -280,4 +313,4 @@ def classify(opportunity: Opportunity, *, graduation_year: int | None = None, ha
     if visa == "No sponsorship":
         return None
     return Row(region, place, role, level, visa, classify_language(opportunity.title, opportunity.description),
-               format_pay(opportunity), opportunity)
+               format_pay(opportunity), opportunity, in_germany(opportunity.location))
