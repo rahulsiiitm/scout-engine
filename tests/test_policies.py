@@ -122,3 +122,13 @@ def test_translation_intern_is_not_an_engineering_role():
 
 def test_engineer_building_annotation_platform_is_still_allowed():
     assert role_alignment_gate(opp(title="Software Engineer - Data Annotation Platform")).passed is True
+
+
+def test_missing_salary_passes_when_verification_not_required():
+    assert salary_gate(opp(), 10, require_verified=False).passed is True
+    assert salary_gate(opp(), 10, require_verified=True).passed is False
+
+
+def test_verified_low_salary_still_fails_when_verification_not_required():
+    o = opp(compensation=Compensation(currency="INR", min_annual=800_000, verified=True))
+    assert salary_gate(o, 10, require_verified=False).passed is False

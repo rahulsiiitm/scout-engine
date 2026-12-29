@@ -33,6 +33,9 @@ def _engine_config() -> EngineConfig:
         high_fit_score=float(matching.get("high_fit_score", 8)),
         confidence_floor=float(matching.get("confidence_floor", 0.55)),
         minimum_lpa_exclusive=float(constraints.get("full_time_min_lpa_exclusive", 10)),
+        require_verified_compensation=bool(
+            constraints.get("require_verified_full_time_compensation", True)
+        ),
         candidate_has_publications=bool(constraints.get("research_publications", False)),
         candidate_graduation_year=int(profile.get("candidate", {}).get("graduation_year"))
         if profile.get("candidate", {}).get("graduation_year") is not None

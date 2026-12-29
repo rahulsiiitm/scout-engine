@@ -37,9 +37,9 @@ def test_eligibility_is_ordered_and_explains_rejection():
 
 
 def test_eligibility_preserves_strict_v3_pay_floor():
-    assert evaluate_eligibility(_job(compensation={"currency": "INR", "min_annual": 1_000_000, "verified": True})).reason_codes == (
-        "full_time_compensation_not_verified_above_floor",
-    )
+    job = _job(compensation={"currency": "INR", "min_annual": 1_000_000, "verified": True})
+    now = datetime(2026, 10, 29, 1, tzinfo=timezone.utc)
+    assert evaluate_eligibility(job, now=now).reason_codes == ("full_time_compensation_not_verified_above_floor",)
 
 
 def test_repository_is_idempotent_and_dedupes_same_requisition_different_url(tmp_path):

@@ -40,11 +40,12 @@ companies:
     priority: 1
     max_pages: 18
 
-  - name: Google
-    domain: google.com
-    careers_url: https://www.google.com/about/careers/applications/jobs/results/
-    priority: 2
-    max_pages: 12
+  # Disabled 2026-12-06: robots.txt disallows, fails every run (see run-log.md)
+  # - name: Google
+  #   domain: google.com
+  #   careers_url: https://www.google.com/about/careers/applications/jobs/results/
+  #   priority: 2
+  #   max_pages: 12
   - name: Microsoft
     domain: microsoft.com
     careers_url: https://jobs.careers.microsoft.com/global/en/search
@@ -70,21 +71,24 @@ companies:
     careers_url: https://www.atlassian.com/company/careers/all-jobs
     priority: 2
     max_pages: 14
-  - name: Uber
-    domain: uber.com
-    careers_url: https://www.uber.com/careers/list/
-    priority: 2
-    max_pages: 12
-  - name: NVIDIA
-    domain: nvidia.com
-    careers_url: https://jobs.nvidia.com/
-    priority: 2
-    max_pages: 14
-  - name: Qualcomm
-    domain: qualcomm.com
-    careers_url: https://careers.qualcomm.com/careers
-    priority: 2
-    max_pages: 12
+  # Disabled 2026-12-06: HTTP 403, fails every run (see run-log.md)
+  # - name: Uber
+  #   domain: uber.com
+  #   careers_url: https://www.uber.com/careers/list/
+  #   priority: 2
+  #   max_pages: 12
+  # Disabled 2026-12-06: robots.txt disallows, fails every run (see run-log.md)
+  # - name: NVIDIA
+  #   domain: nvidia.com
+  #   careers_url: https://jobs.nvidia.com/
+  #   priority: 2
+  #   max_pages: 14
+  # Disabled 2026-12-06: robots.txt disallows, fails every run (see run-log.md)
+  # - name: Qualcomm
+  #   domain: qualcomm.com
+  #   careers_url: https://careers.qualcomm.com/careers
+  #   priority: 2
+  #   max_pages: 12
   - name: AMD
     domain: amd.com
     careers_url: https://careers.amd.com/careers-home
