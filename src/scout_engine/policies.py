@@ -23,6 +23,13 @@ _NON_ENGINEERING_TITLE = re.compile(
     r"data annotation|content annotation|translator|translation|writer)\b",
     re.IGNORECASE,
 )
+# Sales-development roles are not engineering roles even when their titles
+# include words such as "technical" or "AI".
+_EXPLICIT_NON_ENGINEERING_TITLE = re.compile(
+    r"\b(?:sdr|bdr|sales development representative|business development representative|"
+    r"account executive|sales representative)\b",
+    re.IGNORECASE,
+)
 _TECHNICAL_TITLE = re.compile(
     r"\b(?:engineer(?:ing)?|software|developer|technical|platform|"
     r"machine learning|ml|ai|backend|infrastructure|robotics|"
@@ -33,6 +40,8 @@ _TECHNICAL_TITLE = re.compile(
 
 def role_alignment_gate(opportunity: Opportunity) -> GateResult:
     title = opportunity.title
+    if _EXPLICIT_NON_ENGINEERING_TITLE.search(title):
+        return GateResult(False, "title explicitly identifies a non-engineering career track")
     if _NON_ENGINEERING_TITLE.search(title) and not _TECHNICAL_TITLE.search(title):
         return GateResult(False, "title explicitly identifies a non-engineering career track")
     return GateResult(True)
@@ -43,13 +52,13 @@ def salary_gate(
     minimum_lpa_exclusive: float = 10.0,
     require_verified: bool = True,
 ) -> GateResult:
+    """Reject pay known to be too low. Unknown pay is rejected only when `require_verified` is set."""
     if opportunity.kind != OpportunityKind.FULL_TIME:
         return GateResult(True)
     comp = opportunity.compensation
     if comp is None or not comp.verified:
         if require_verified:
             return GateResult(False, "full-time compensation is missing or unverified")
-        # Most boards (esp. EU) publish no pay; unknown pay is not a reason to drop the role.
         return GateResult(True)
     min_lpa = comp.min_lpa_inr
     if min_lpa is None:
@@ -110,6 +119,14 @@ def graduation_gate(opportunity: Opportunity, candidate_graduation_year: int | N
 
 
 def research_gate(opportunity: Opportunity, candidate_has_publications: bool = False) -> GateResult:
+    # A PhD/doctoral title is explicit eligibility evidence even when upstream
+    # JSON-LD does not populate the research-heavy/publication flags.
+    if re.search(
+        r"\b(?:ph\.?\s*d\.?|phd|doctoral)\b",
+        opportunity.title,
+        flags=re.IGNORECASE,
+    ):
+        return GateResult(False, "role title explicitly targets PhD/doctoral candidates")
     if not opportunity.research_heavy and not opportunity.requires_publications:
         return GateResult(True)
     if opportunity.requires_publications and not candidate_has_publications:

@@ -5,6 +5,7 @@ import re
 from datetime import datetime, timezone
 from typing import Any
 
+from .europe import classify_role, location_matches
 from .models import Opportunity, OpportunityKind
 from .time_utils import days_until
 
@@ -23,6 +24,14 @@ ALIASES: dict[str, tuple[str, ...]] = {
     "faiss": ("faiss",),
     "flask": ("flask",),
     "kubernetes": ("kubernetes", "k8s"),
+}
+
+
+# Profile roles covered by each title family, for titles that match no exact role term (German titles, for example).
+ROLE_FAMILIES: dict[str, set[str]] = {
+    "Robotics": {"robotics_perception"},
+    "AI/ML": {"applied_ai", "ml_engineer"},
+    "Software": {"sde", "backend_engineer"},
 }
 
 
@@ -73,9 +82,10 @@ def fit_score(opportunity: Opportunity, profile: dict[str, Any]) -> float:
     else:
         seniority = 0.0
 
-    preferred_locations = " ".join(profile.get("locations", {}).get("preferred", [])).lower()
-    loc = (opportunity.location or "").lower()
-    logistics = 1.0 if opportunity.remote or any(x and x in preferred_locations for x in (loc, "remote" if opportunity.remote else "")) else 0.5
+    preferred_locations = profile.get("locations", {}).get("preferred", []) or []
+    logistics = 1.0 if opportunity.remote or any(
+        location_matches(opportunity.location, str(place)) for place in preferred_locations
+    ) else 0.5
 
     target_roles = set(profile.get("roles", {}).get("primary", []) or []) | set(profile.get("roles", {}).get("secondary", []) or [])
     title = opportunity.title.lower()
@@ -93,6 +103,8 @@ def fit_score(opportunity: Opportunity, profile: dict[str, Any]) -> float:
         if any(term in title for term in role_terms.get(role, ())):
             direction = 1.0
             break
+    if not direction and target_roles & ROLE_FAMILIES.get(classify_role(opportunity.title) or "", set()):
+        direction = 0.5
     if opportunity.kind in {OpportunityKind.HACKATHON, OpportunityKind.COMPETITION}:
         direction = max(direction, 0.75)
 

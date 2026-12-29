@@ -21,11 +21,6 @@ class Compensation:
         value=self.converted_min_annual_inr
         if value is None and self.currency.upper()=="INR" and self.min_annual is not None: value=float(self.min_annual)*(12.0 if self.period=="month" else 1.0)
         return None if value is None else value/100_000.0
-    @property
-    def max_lpa_inr(self):
-        value=self.converted_max_annual_inr
-        if value is None and self.currency.upper()=="INR" and self.max_annual is not None: value=float(self.max_annual)*(12.0 if self.period=="month" else 1.0)
-        return None if value is None else value/100_000.0
 
 @dataclass
 class Opportunity:

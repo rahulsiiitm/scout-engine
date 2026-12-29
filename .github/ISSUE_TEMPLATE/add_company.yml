@@ -1,0 +1,21 @@
+name: Add a company
+description: Suggest a company whose jobs should be read
+title: "board: "
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: careers
+    attributes:
+      label: Careers page link
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Where it hires
+      placeholder: Berlin, Singapore, remote in Europe

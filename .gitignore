@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal profile override
+config/profile.local.yaml
+
+# Local worktrees made by Claude Code
+.claude/worktrees/

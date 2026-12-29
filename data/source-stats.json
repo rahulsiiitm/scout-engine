@@ -11,15 +11,6 @@
       "qualified_yield": 1.0
     },
     {
-      "source": "optiver",
-      "known": 2,
-      "surfaced": 2,
-      "applied": 0,
-      "interviews": 0,
-      "stale_or_expired": 0,
-      "qualified_yield": 1.0
-    },
-    {
       "source": "certa",
       "known": 1,
       "surfaced": 1,
@@ -29,34 +20,7 @@
       "qualified_yield": 1.0
     },
     {
-      "source": "domino",
-      "known": 1,
-      "surfaced": 1,
-      "applied": 0,
-      "interviews": 0,
-      "stale_or_expired": 0,
-      "qualified_yield": 1.0
-    },
-    {
       "source": "flam",
-      "known": 1,
-      "surfaced": 1,
-      "applied": 0,
-      "interviews": 0,
-      "stale_or_expired": 0,
-      "qualified_yield": 1.0
-    },
-    {
-      "source": "gc",
-      "known": 1,
-      "surfaced": 1,
-      "applied": 0,
-      "interviews": 0,
-      "stale_or_expired": 0,
-      "qualified_yield": 1.0
-    },
-    {
-      "source": "greenboard",
       "known": 1,
       "surfaced": 1,
       "applied": 0,
@@ -75,15 +39,6 @@
     },
     {
       "source": "nevonai",
-      "known": 1,
-      "surfaced": 1,
-      "applied": 0,
-      "interviews": 0,
-      "stale_or_expired": 0,
-      "qualified_yield": 1.0
-    },
-    {
-      "source": "scale",
       "known": 1,
       "surfaced": 1,
       "applied": 0,
@@ -137,6 +92,15 @@
       "qualified_yield": 0.833
     },
     {
+      "source": "optiver",
+      "known": 2,
+      "surfaced": 1,
+      "applied": 0,
+      "interviews": 0,
+      "stale_or_expired": 0,
+      "qualified_yield": 0.5
+    },
+    {
       "source": "wellfound",
       "known": 3,
       "surfaced": 1,
@@ -146,31 +110,58 @@
       "qualified_yield": 0.333
     },
     {
-      "source": "ashby",
-      "known": 1034,
-      "surfaced": 16,
-      "applied": 1,
-      "interviews": 0,
-      "stale_or_expired": 233,
-      "qualified_yield": 0.015
-    },
-    {
-      "source": "career_page",
-      "known": 232,
-      "surfaced": 1,
+      "source": "lever",
+      "known": 126,
+      "surfaced": 33,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 176,
-      "qualified_yield": 0.004
+      "stale_or_expired": 29,
+      "qualified_yield": 0.262
     },
     {
       "source": "greenhouse",
-      "known": 707,
-      "surfaced": 3,
+      "known": 866,
+      "surfaced": 64,
       "applied": 0,
       "interviews": 0,
-      "stale_or_expired": 140,
-      "qualified_yield": 0.004
+      "stale_or_expired": 245,
+      "qualified_yield": 0.074
+    },
+    {
+      "source": "personio",
+      "known": 16,
+      "surfaced": 1,
+      "applied": 0,
+      "interviews": 0,
+      "stale_or_expired": 1,
+      "qualified_yield": 0.062
+    },
+    {
+      "source": "ashby",
+      "known": 1241,
+      "surfaced": 41,
+      "applied": 1,
+      "interviews": 0,
+      "stale_or_expired": 418,
+      "qualified_yield": 0.033
+    },
+    {
+      "source": "career_page",
+      "known": 266,
+      "surfaced": 0,
+      "applied": 0,
+      "interviews": 0,
+      "stale_or_expired": 59,
+      "qualified_yield": 0.0
+    },
+    {
+      "source": "smartrecruiters",
+      "known": 116,
+      "surfaced": 0,
+      "applied": 0,
+      "interviews": 0,
+      "stale_or_expired": 60,
+      "qualified_yield": 0.0
     },
     {
       "source": "kaggle",
@@ -184,6 +175,42 @@
     {
       "source": "devpost",
       "known": 2,
+      "surfaced": 0,
+      "applied": 0,
+      "interviews": 0,
+      "stale_or_expired": 0,
+      "qualified_yield": 0.0
+    },
+    {
+      "source": "domino",
+      "known": 1,
+      "surfaced": 0,
+      "applied": 0,
+      "interviews": 0,
+      "stale_or_expired": 0,
+      "qualified_yield": 0.0
+    },
+    {
+      "source": "gc",
+      "known": 1,
+      "surfaced": 0,
+      "applied": 0,
+      "interviews": 0,
+      "stale_or_expired": 0,
+      "qualified_yield": 0.0
+    },
+    {
+      "source": "greenboard",
+      "known": 1,
+      "surfaced": 0,
+      "applied": 0,
+      "interviews": 0,
+      "stale_or_expired": 0,
+      "qualified_yield": 0.0
+    },
+    {
+      "source": "scale",
+      "known": 1,
       "surfaced": 0,
       "applied": 0,
       "interviews": 0,

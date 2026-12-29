@@ -1,0 +1,679 @@
+{
+  "alerts": [],
+  "broken": [
+    "ashby:alephalpha",
+    "ashby:forto",
+    "lever:spotify"
+  ],
+  "sources": {
+    "ashby:airwallex": {
+      "bad_runs": 0,
+      "last_good_count": 519
+    },
+    "ashby:aistudio": {
+      "bad_runs": 0,
+      "last_good_count": 1
+    },
+    "ashby:alan": {
+      "bad_runs": 0,
+      "last_good_count": 119
+    },
+    "ashby:alephalpha": {
+      "bad_runs": 11,
+      "last_good_count": 5
+    },
+    "ashby:apify": {
+      "bad_runs": 0,
+      "last_good_count": 16
+    },
+    "ashby:applied": {
+      "bad_runs": 0,
+      "last_good_count": 234
+    },
+    "ashby:atlan": {
+      "bad_runs": 0,
+      "last_good_count": 6
+    },
+    "ashby:babbel": {
+      "bad_runs": 0,
+      "last_good_count": 13
+    },
+    "ashby:backmarket": {
+      "bad_runs": 0,
+      "last_good_count": 23
+    },
+    "ashby:decagon": {
+      "bad_runs": 0,
+      "last_good_count": 86
+    },
+    "ashby:deepgram": {
+      "bad_runs": 0,
+      "last_good_count": 36
+    },
+    "ashby:deepl": {
+      "bad_runs": 0,
+      "last_good_count": 6
+    },
+    "ashby:docplanner": {
+      "bad_runs": 0,
+      "last_good_count": 26
+    },
+    "ashby:doctolib": {
+      "bad_runs": 0,
+      "last_good_count": 116
+    },
+    "ashby:dust": {
+      "bad_runs": 0,
+      "last_good_count": 29
+    },
+    "ashby:elevenlabs": {
+      "bad_runs": 0,
+      "last_good_count": 63
+    },
+    "ashby:enpal": {
+      "bad_runs": 0,
+      "last_good_count": 196
+    },
+    "ashby:fireworks": {
+      "bad_runs": 0,
+      "last_good_count": 101
+    },
+    "ashby:forto": {
+      "bad_runs": 12,
+      "last_good_count": 5
+    },
+    "ashby:gecko-robotics": {
+      "bad_runs": 0,
+      "last_good_count": 22
+    },
+    "ashby:getyourguide": {
+      "bad_runs": 0,
+      "last_good_count": 76
+    },
+    "ashby:harvey": {
+      "bad_runs": 0,
+      "last_good_count": 325
+    },
+    "ashby:hcompany": {
+      "bad_runs": 0,
+      "last_good_count": 28
+    },
+    "ashby:hostinger": {
+      "bad_runs": 0,
+      "last_good_count": 29
+    },
+    "ashby:humanoid": {
+      "bad_runs": 0,
+      "last_good_count": 80
+    },
+    "ashby:kayak": {
+      "bad_runs": 0,
+      "last_good_count": 47
+    },
+    "ashby:langchain": {
+      "bad_runs": 0,
+      "last_good_count": 100
+    },
+    "ashby:legora": {
+      "bad_runs": 0,
+      "last_good_count": 325
+    },
+    "ashby:linear": {
+      "bad_runs": 0,
+      "last_good_count": 30
+    },
+    "ashby:lovable": {
+      "bad_runs": 0,
+      "last_good_count": 72
+    },
+    "ashby:modal": {
+      "bad_runs": 0,
+      "last_good_count": 73
+    },
+    "ashby:mollie": {
+      "bad_runs": 0,
+      "last_good_count": 37
+    },
+    "ashby:n8n": {
+      "bad_runs": 0,
+      "last_good_count": 78
+    },
+    "ashby:notion": {
+      "bad_runs": 0,
+      "last_good_count": 174
+    },
+    "ashby:openai": {
+      "bad_runs": 0,
+      "last_good_count": 875
+    },
+    "ashby:owkin": {
+      "bad_runs": 0,
+      "last_good_count": 8
+    },
+    "ashby:parloa": {
+      "bad_runs": 0,
+      "last_good_count": 25
+    },
+    "ashby:perplexity": {
+      "bad_runs": 0,
+      "last_good_count": 153
+    },
+    "ashby:photoroom": {
+      "bad_runs": 0,
+      "last_good_count": 7
+    },
+    "ashby:pinecone": {
+      "bad_runs": 0,
+      "last_good_count": 10
+    },
+    "ashby:proxima-fusion": {
+      "bad_runs": 0,
+      "last_good_count": 57
+    },
+    "ashby:qonto": {
+      "bad_runs": 0,
+      "last_good_count": 47
+    },
+    "ashby:ramp": {
+      "bad_runs": 0,
+      "last_good_count": 178
+    },
+    "ashby:robco": {
+      "bad_runs": 0,
+      "last_good_count": 24
+    },
+    "ashby:sarvam": {
+      "bad_runs": 0,
+      "last_good_count": 50
+    },
+    "ashby:satispay": {
+      "bad_runs": 0,
+      "last_good_count": 65
+    },
+    "ashby:sereact": {
+      "bad_runs": 0,
+      "last_good_count": 50
+    },
+    "ashby:sierra": {
+      "bad_runs": 0,
+      "last_good_count": 195
+    },
+    "ashby:skydio": {
+      "bad_runs": 0,
+      "last_good_count": 197
+    },
+    "ashby:suno": {
+      "bad_runs": 0,
+      "last_good_count": 44
+    },
+    "ashby:supabase": {
+      "bad_runs": 0,
+      "last_good_count": 77
+    },
+    "ashby:supercell": {
+      "bad_runs": 0,
+      "last_good_count": 32
+    },
+    "ashby:synthesia": {
+      "bad_runs": 0,
+      "last_good_count": 14
+    },
+    "ashby:tacto": {
+      "bad_runs": 0,
+      "last_good_count": 30
+    },
+    "ashby:writer": {
+      "bad_runs": 0,
+      "last_good_count": 46
+    },
+    "ashby:xero": {
+      "bad_runs": 0,
+      "last_good_count": 117
+    },
+    "career:adobe.com": {
+      "bad_runs": 0,
+      "last_good_count": 12
+    },
+    "career:amazon.jobs": {
+      "bad_runs": 0,
+      "last_good_count": 1
+    },
+    "career:amd.com": {
+      "bad_runs": 12,
+      "last_good_count": 0
+    },
+    "career:atlassian.com": {
+      "bad_runs": 0,
+      "last_good_count": 0
+    },
+    "career:cohere.com": {
+      "bad_runs": 0,
+      "last_good_count": 141
+    },
+    "career:google.com": {
+      "bad_runs": 27,
+      "last_good_count": 0
+    },
+    "career:kawaspace.com": {
+      "bad_runs": 0,
+      "last_good_count": 0
+    },
+    "career:metacareers.com": {
+      "bad_runs": 0,
+      "last_good_count": 12
+    },
+    "career:microsoft.com": {
+      "bad_runs": 0,
+      "last_good_count": 0
+    },
+    "career:mistral.ai": {
+      "bad_runs": 0,
+      "last_good_count": 289
+    },
+    "career:nvidia.com": {
+      "bad_runs": 27,
+      "last_good_count": 0
+    },
+    "career:paralleldots.com": {
+      "bad_runs": 0,
+      "last_good_count": 0
+    },
+    "career:patched.codes": {
+      "bad_runs": 0,
+      "last_good_count": 0
+    },
+    "career:qualcomm.com": {
+      "bad_runs": 27,
+      "last_good_count": 0
+    },
+    "career:retellai.com": {
+      "bad_runs": 0,
+      "last_good_count": 0
+    },
+    "career:uber.com": {
+      "bad_runs": 0,
+      "last_good_count": 0
+    },
+    "greenhouse:adyen": {
+      "bad_runs": 0,
+      "last_good_count": 195
+    },
+    "greenhouse:akunacapital": {
+      "bad_runs": 0,
+      "last_good_count": 31
+    },
+    "greenhouse:anthropic": {
+      "bad_runs": 0,
+      "last_good_count": 738
+    },
+    "greenhouse:asana": {
+      "bad_runs": 0,
+      "last_good_count": 117
+    },
+    "greenhouse:assemblyai": {
+      "bad_runs": 0,
+      "last_good_count": 22
+    },
+    "greenhouse:bitpanda": {
+      "bad_runs": 0,
+      "last_good_count": 18
+    },
+    "greenhouse:brex": {
+      "bad_runs": 0,
+      "last_good_count": 283
+    },
+    "greenhouse:catawiki": {
+      "bad_runs": 0,
+      "last_good_count": 19
+    },
+    "greenhouse:celonis": {
+      "bad_runs": 0,
+      "last_good_count": 254
+    },
+    "greenhouse:coinbase": {
+      "bad_runs": 0,
+      "last_good_count": 213
+    },
+    "greenhouse:commercetools": {
+      "bad_runs": 0,
+      "last_good_count": 17
+    },
+    "greenhouse:contentful": {
+      "bad_runs": 0,
+      "last_good_count": 12
+    },
+    "greenhouse:databricks": {
+      "bad_runs": 0,
+      "last_good_count": 710
+    },
+    "greenhouse:datadog": {
+      "bad_runs": 0,
+      "last_good_count": 374
+    },
+    "greenhouse:dataiku": {
+      "bad_runs": 0,
+      "last_good_count": 32
+    },
+    "greenhouse:dexory": {
+      "bad_runs": 0,
+      "last_good_count": 25
+    },
+    "greenhouse:druva": {
+      "bad_runs": 0,
+      "last_good_count": 19
+    },
+    "greenhouse:elastic": {
+      "bad_runs": 0,
+      "last_good_count": 312
+    },
+    "greenhouse:figma": {
+      "bad_runs": 0,
+      "last_good_count": 152
+    },
+    "greenhouse:flix": {
+      "bad_runs": 0,
+      "last_good_count": 161
+    },
+    "greenhouse:flowtraders": {
+      "bad_runs": 0,
+      "last_good_count": 42
+    },
+    "greenhouse:gitlab": {
+      "bad_runs": 0,
+      "last_good_count": 244
+    },
+    "greenhouse:gostudent": {
+      "bad_runs": 0,
+      "last_good_count": 22
+    },
+    "greenhouse:groww": {
+      "bad_runs": 0,
+      "last_good_count": 8
+    },
+    "greenhouse:gusto": {
+      "bad_runs": 0,
+      "last_good_count": 87
+    },
+    "greenhouse:hackerrank": {
+      "bad_runs": 0,
+      "last_good_count": 31
+    },
+    "greenhouse:hellofresh": {
+      "bad_runs": 0,
+      "last_good_count": 329
+    },
+    "greenhouse:helsing": {
+      "bad_runs": 0,
+      "last_good_count": 150
+    },
+    "greenhouse:highradius": {
+      "bad_runs": 0,
+      "last_good_count": 60
+    },
+    "greenhouse:imc": {
+      "bad_runs": 0,
+      "last_good_count": 139
+    },
+    "greenhouse:inmobi": {
+      "bad_runs": 0,
+      "last_good_count": 55
+    },
+    "greenhouse:intercom": {
+      "bad_runs": 0,
+      "last_good_count": 171
+    },
+    "greenhouse:isaraerospace": {
+      "bad_runs": 0,
+      "last_good_count": 184
+    },
+    "greenhouse:janestreet": {
+      "bad_runs": 0,
+      "last_good_count": 212
+    },
+    "greenhouse:justworks": {
+      "bad_runs": 0,
+      "last_good_count": 89
+    },
+    "greenhouse:konux": {
+      "bad_runs": 0,
+      "last_good_count": 2
+    },
+    "greenhouse:marvelfusion": {
+      "bad_runs": 0,
+      "last_good_count": 20
+    },
+    "greenhouse:mentimeter": {
+      "bad_runs": 0,
+      "last_good_count": 17
+    },
+    "greenhouse:mercury": {
+      "bad_runs": 0,
+      "last_good_count": 54
+    },
+    "greenhouse:mongodb": {
+      "bad_runs": 0,
+      "last_good_count": 436
+    },
+    "greenhouse:n26": {
+      "bad_runs": 0,
+      "last_good_count": 16
+    },
+    "greenhouse:observeai": {
+      "bad_runs": 0,
+      "last_good_count": 6
+    },
+    "greenhouse:optiverus": {
+      "bad_runs": 0,
+      "last_good_count": 131
+    },
+    "greenhouse:peloton": {
+      "bad_runs": 0,
+      "last_good_count": 57
+    },
+    "greenhouse:pinterest": {
+      "bad_runs": 0,
+      "last_good_count": 135
+    },
+    "greenhouse:raisin": {
+      "bad_runs": 0,
+      "last_good_count": 26
+    },
+    "greenhouse:razorpaysoftwareprivatelimited": {
+      "bad_runs": 0,
+      "last_good_count": 24
+    },
+    "greenhouse:relex": {
+      "bad_runs": 0,
+      "last_good_count": 32
+    },
+    "greenhouse:robinhood": {
+      "bad_runs": 0,
+      "last_good_count": 215
+    },
+    "greenhouse:rubrik": {
+      "bad_runs": 0,
+      "last_good_count": 233
+    },
+    "greenhouse:scaleai": {
+      "bad_runs": 0,
+      "last_good_count": 151
+    },
+    "greenhouse:solarisbank": {
+      "bad_runs": 0,
+      "last_good_count": 15
+    },
+    "greenhouse:staffbase": {
+      "bad_runs": 0,
+      "last_good_count": 27
+    },
+    "greenhouse:stripe": {
+      "bad_runs": 0,
+      "last_good_count": 723
+    },
+    "greenhouse:sumup": {
+      "bad_runs": 0,
+      "last_good_count": 311
+    },
+    "greenhouse:thunes": {
+      "bad_runs": 0,
+      "last_good_count": 39
+    },
+    "greenhouse:togetherai": {
+      "bad_runs": 0,
+      "last_good_count": 81
+    },
+    "greenhouse:traderepublicbank": {
+      "bad_runs": 0,
+      "last_good_count": 37
+    },
+    "greenhouse:trustpilot": {
+      "bad_runs": 0,
+      "last_good_count": 37
+    },
+    "greenhouse:vercel": {
+      "bad_runs": 0,
+      "last_good_count": 81
+    },
+    "greenhouse:waymo": {
+      "bad_runs": 0,
+      "last_good_count": 297
+    },
+    "greenhouse:wolt": {
+      "bad_runs": 0,
+      "last_good_count": 190
+    },
+    "greenhouse:xai": {
+      "bad_runs": 27,
+      "last_good_count": 0
+    },
+    "greenhouse:zenoti": {
+      "bad_runs": 0,
+      "last_good_count": 56
+    },
+    "lever:alice-bob": {
+      "bad_runs": 0,
+      "last_good_count": 31
+    },
+    "lever:anybotics": {
+      "bad_runs": 0,
+      "last_good_count": 26
+    },
+    "lever:blablacar": {
+      "bad_runs": 0,
+      "last_good_count": 9
+    },
+    "lever:cred": {
+      "bad_runs": 0,
+      "last_good_count": 15
+    },
+    "lever:fampay": {
+      "bad_runs": 0,
+      "last_good_count": 9
+    },
+    "lever:hevodata": {
+      "bad_runs": 0,
+      "last_good_count": 39
+    },
+    "lever:meesho": {
+      "bad_runs": 0,
+      "last_good_count": 63
+    },
+    "lever:mindtickle": {
+      "bad_runs": 0,
+      "last_good_count": 16
+    },
+    "lever:nium": {
+      "bad_runs": 0,
+      "last_good_count": 41
+    },
+    "lever:palantir": {
+      "bad_runs": 0,
+      "last_good_count": 315
+    },
+    "lever:paytm": {
+      "bad_runs": 0,
+      "last_good_count": 187
+    },
+    "lever:pigment": {
+      "bad_runs": 0,
+      "last_good_count": 117
+    },
+    "lever:quantinuum": {
+      "bad_runs": 0,
+      "last_good_count": 121
+    },
+    "lever:spotify": {
+      "bad_runs": 20,
+      "last_good_count": 104
+    },
+    "lever:tomtom": {
+      "bad_runs": 0,
+      "last_good_count": 19
+    },
+    "lever:zeta": {
+      "bad_runs": 0,
+      "last_good_count": 31
+    },
+    "personio:appliedai": {
+      "bad_runs": 0,
+      "last_good_count": 6
+    },
+    "personio:circus": {
+      "bad_runs": 0,
+      "last_good_count": 10
+    },
+    "personio:magazino": {
+      "bad_runs": 0,
+      "last_good_count": 14
+    },
+    "personio:merantix": {
+      "bad_runs": 0,
+      "last_good_count": 10
+    },
+    "personio:personio": {
+      "bad_runs": 0,
+      "last_good_count": 67
+    },
+    "personio:prewave": {
+      "bad_runs": 0,
+      "last_good_count": 8
+    },
+    "personio:tozero": {
+      "bad_runs": 0,
+      "last_good_count": 2
+    },
+    "personio:twaice": {
+      "bad_runs": 0,
+      "last_good_count": 1
+    },
+    "personio:wandelbots": {
+      "bad_runs": 0,
+      "last_good_count": 6
+    },
+    "smartrecruiters:Continental": {
+      "bad_runs": 0,
+      "last_good_count": 60
+    },
+    "smartrecruiters:Freshworks": {
+      "bad_runs": 0,
+      "last_good_count": 28
+    },
+    "smartrecruiters:Swiggy": {
+      "bad_runs": 0,
+      "last_good_count": 2
+    },
+    "smartrecruiters:cdprojektred": {
+      "bad_runs": 0,
+      "last_good_count": 16
+    },
+    "smartrecruiters:deliveryhero": {
+      "bad_runs": 0,
+      "last_good_count": 60
+    },
+    "smartrecruiters:grab": {
+      "bad_runs": 0,
+      "last_good_count": 60
+    }
+  },
+  "version": 1
+}

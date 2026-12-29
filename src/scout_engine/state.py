@@ -8,6 +8,19 @@ from .models import Opportunity
 
 
 _RECOVERY_MIGRATION = "recovery-2026-09-24.json"
+# GitHub rejects files over 100 MB; stop well before a push would fail.
+SIZE_WARNING_BYTES = 50_000_000
+SIZE_LIMIT_BYTES = 95_000_000
+
+
+def _read_ledger(path: Path) -> dict[str, Any]:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise RuntimeError(
+            f"{path} is not valid JSON (line {exc.lineno}, column {exc.colno}: {exc.msg}). "
+            f"Restore the last good version; see: git log -- {path.as_posix()}"
+        ) from exc
 
 
 def _record_id(item: dict[str, Any]) -> str:
@@ -81,7 +94,7 @@ class OpportunityStore:
     def load(self) -> list[Opportunity]:
         if not self.path.exists():
             return []
-        raw = json.loads(self.path.read_text(encoding="utf-8"))
+        raw = _read_ledger(self.path)
         items = list(raw.get("opportunities", []))
         applied = set(raw.get("applied_recovery_migrations", []) or [])
 
@@ -99,14 +112,21 @@ class OpportunityStore:
         self._applied_recovery_migrations = applied
         return [Opportunity.from_dict(item) for item in items]
 
-    def save(self, opportunities: list[Opportunity]) -> None:
+    def save(self, opportunities: list[Opportunity], *, archived_ids: set[str] | None = None) -> None:
+        """Write the ledger atomically. It may only lose records that are named in `archived_ids`."""
+        ids = [o.id for o in opportunities]
+        if len(ids) != len(set(ids)):
+            raise RuntimeError("refusing to save a ledger with duplicate opportunity IDs")
         self.path.parent.mkdir(parents=True, exist_ok=True)
         existing_markers: set[str] = set()
         if self.path.exists():
-            existing = json.loads(self.path.read_text(encoding="utf-8"))
-            previous_count = len(existing.get("opportunities", []))
+            existing = _read_ledger(self.path)
+            previous = existing.get("opportunities", [])
+            previous_count = len(previous)
             existing_markers = set(existing.get("applied_recovery_migrations", []) or [])
-            if previous_count and len(opportunities) < previous_count:
+            allowed = archived_ids or set()
+            unexplained = {_record_id(item) for item in previous} - set(ids) - allowed
+            if previous_count and len(opportunities) < previous_count and (not allowed or unexplained):
                 raise RuntimeError(
                     f"refusing to shrink canonical opportunity ledger from {previous_count} to {len(opportunities)} records"
                 )
@@ -120,14 +140,9 @@ class OpportunityStore:
             payload["applied_recovery_migrations"] = markers
 
         serialized = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+        size = len(serialized.encode("utf-8"))
+        if size > SIZE_LIMIT_BYTES:
+            raise RuntimeError(f"refusing to save a {size / 1e6:.0f} MB ledger; GitHub rejects files over 100 MB")
         temporary = self.path.with_suffix(self.path.suffix + ".tmp")
         temporary.write_text(serialized, encoding="utf-8")
         temporary.replace(self.path)
-
-    def upsert(self, opportunity: Opportunity) -> list[Opportunity]:
-        items = self.load()
-        by_id = {item.id: item for item in items}
-        by_id[opportunity.id] = opportunity
-        updated = list(by_id.values())
-        self.save(updated)
-        return updated

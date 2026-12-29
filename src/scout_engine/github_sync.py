@@ -7,7 +7,7 @@ import urllib.request
 from dataclasses import dataclass
 from typing import Any
 
-from .models import Opportunity, Stage
+from .models import Opportunity
 
 
 @dataclass(slots=True)
@@ -92,12 +92,6 @@ class GitHubClient:
         ]
         labels.extend(desired)
         self._request("PATCH", f"/issues/{issue_number}", {"labels": sorted(set(labels))})
-
-    def update_issue_stage_label(self, issue_number: int, stage: Stage) -> None:
-        issue = self._request("GET", f"/issues/{issue_number}")
-        labels = [x["name"] for x in issue.get("labels", []) if not x["name"].startswith("stage/")]
-        labels.append(f"stage/{stage.value}")
-        self._request("PATCH", f"/issues/{issue_number}", {"labels": labels})
 
     def create_issue_for(self, opportunity: Opportunity, labels: list[str]) -> int:
         title = f"[Score {opportunity.fit_score or 0:.1f}/10] {opportunity.company} — {opportunity.title}"

@@ -41,6 +41,28 @@ def test_research_publication_gate_blocks_without_evidence():
     assert research_gate(opp(research_heavy=True, requires_publications=True), candidate_has_publications=False).passed is False
 
 
+def test_phd_research_internship_is_blocked_without_publication_requirement():
+    role = opp(
+        title="Research Scientist Intern, Generative AI (PhD)",
+        kind=OpportunityKind.INTERNSHIP,
+        research_heavy=True,
+        requires_publications=False,
+    )
+    result = research_gate(role, candidate_has_publications=False)
+    assert result.passed is False
+    assert result.reason == "role title explicitly targets PhD/doctoral candidates"
+
+
+def test_research_internship_without_phd_or_publication_requirement_remains_allowed():
+    role = opp(
+        title="Research Engineer Intern",
+        kind=OpportunityKind.INTERNSHIP,
+        research_heavy=True,
+        requires_publications=False,
+    )
+    assert research_gate(role, candidate_has_publications=False).passed is True
+
+
 def test_seniority_gate_blocks_three_plus_years():
     assert seniority_gate(opp(experience_min=3)).passed is False
 
@@ -78,6 +100,21 @@ def test_procurement_contract_lead_is_not_an_engineering_role():
 def test_ip_licensing_intern_is_not_an_engineering_role():
     result = role_alignment_gate(opp(title="IP & Licensing - Intern", kind=OpportunityKind.INTERNSHIP))
     assert result.passed is False
+
+
+def test_founding_technical_sdr_is_not_an_engineering_role():
+    role = opp(
+        title="Founding Technical SDR",
+        kind=OpportunityKind.CONTRACT,
+        description="LLM orchestration, RAG and AI workflow experience.",
+    )
+    result = role_alignment_gate(role)
+    assert result.passed is False
+    assert result.reason == "title explicitly identifies a non-engineering career track"
+
+
+def test_solutions_engineer_remains_an_engineering_role():
+    assert role_alignment_gate(opp(title="Solutions Engineer")).passed is True
 
 
 def test_engineer_building_procurement_software_is_still_allowed():
@@ -124,11 +161,14 @@ def test_engineer_building_annotation_platform_is_still_allowed():
     assert role_alignment_gate(opp(title="Software Engineer - Data Annotation Platform")).passed is True
 
 
-def test_missing_salary_passes_when_verification_not_required():
-    assert salary_gate(opp(), 10, require_verified=False).passed is True
-    assert salary_gate(opp(), 10, require_verified=True).passed is False
 
-
-def test_verified_low_salary_still_fails_when_verification_not_required():
-    o = opp(compensation=Compensation(currency="INR", min_annual=800_000, verified=True))
-    assert salary_gate(o, 10, require_verified=False).passed is False
+def test_phd_targeted_title_is_blocked_when_jsonld_research_flags_are_false():
+    role = opp(
+        title="Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)",
+        kind=OpportunityKind.INTERNSHIP,
+        research_heavy=False,
+        requires_publications=False,
+    )
+    result = research_gate(role, candidate_has_publications=False)
+    assert result.passed is False
+    assert result.reason == "role title explicitly targets PhD/doctoral candidates"

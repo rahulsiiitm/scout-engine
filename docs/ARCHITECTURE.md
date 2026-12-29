@@ -1,8 +1,10 @@
-# Scout Engine V3 Architecture
+# Scout Engine Architecture
 
 ## Principle
 
-GitHub Issues are the cockpit. `data/opportunities.json` is the database.
+`data/opportunities.json` is the database. The pages under `jobs/` are the main view, built by `table.py` with its own
+region, role, level, visa and language rules (`europe.py`), which keep roles whose pay is not stated. Per-job GitHub
+Issues are optional and off by default (`output.create_issues`).
 
 Discovery systems may change. Eligibility and lifecycle semantics should not.
 
@@ -119,7 +121,7 @@ A `304 Not Modified` restores that normalized set and refreshes verification tim
 
 ECB daily reference rates are cached in `data/fx-rates.json`.
 
-A conversion failure does not guess a rate. The normal full-time compensation gate then suppresses the opportunity.
+A conversion failure does not guess a rate. The pay then counts as unknown, which `matching.require_verified_pay` decides how to treat (see [Scoring](../SCORING.md)).
 
 ## Stale postings
 
