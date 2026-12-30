@@ -443,3 +443,4 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 | 2026-12-29 01:02 | career:google.com | adapter error: Google: robots.txt disallows https://www.google.com/about/careers/applications/jobs/results/ |
 | 2026-12-29 01:02 | career:nvidia.com | adapter error: NVIDIA: robots.txt disallows https://jobs.nvidia.com/ |
 | 2026-12-29 01:02 | career:qualcomm.com | adapter error: Qualcomm: robots.txt disallows https://careers.qualcomm.com/careers |
+| 2026-12-30 09:19 | career:amd.com | adapter error: AMD: robots.txt unavailable; fail closed: timed out |
