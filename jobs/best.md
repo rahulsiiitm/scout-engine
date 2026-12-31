@@ -1,6 +1,6 @@
 # Best matches
 
-Updated 2026-12-30 09:20 IST. [All regions](README.md)
+Updated 2026-12-31 09:31 IST. [All regions](README.md)
 
 Internships, thesis, working-student, graduate and junior roles with the highest fit scores in each region, at most 3 per company.
 
@@ -30,11 +30,11 @@ Internships, thesis, working-student, graduate and junior roles with the highest
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
 | Machine Learning Intern 2027 (Dublin) | Pinterest | Dublin, IE | Internship | AI/ML | Not stated | Not stated | Not listed | 9.2 | 2026-12-04 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
 | Associate GenAI Engineer | Dataiku | France, Paris | Graduate | AI/ML | Not stated | Not stated | Not listed | 9.0 | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6271322004) |
-| Intern AI &amp; Management Consulting (Agentic Customer Journey) | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) |
 | Intern Demo Experience &amp; Applied AI | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
 | Machine Learning Engineer Intern (x/f/m) | Doctolib | Paris | Internship | AI/ML | Not stated | French required | Not listed | 8.5 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030/application) |
 | Applied Scientist - Frontier Evaluations | Mistral AI | Paris, Seoul, London | Graduate | AI/ML | Not stated | English | Not listed | 8.5 | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/5e6f3efd-36a5-48ab-8643-843edaeee578/application) |
 | Applied AI Engineer, Prototyping, Paris | Mistral AI | Paris | Graduate | AI/ML | Not stated | Not stated | Not listed | 8.5 | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/52e1cc10-dfe0-4361-81c1-227f70f61e20/application) |
+| Junior Defensive Security Engineer | Satispay | Milan, Italy | Graduate | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-31 | [Apply](https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f/application) |
 | Experienced Software Engineer - Search &amp; Reco | Back Market | Barcelona | Graduate | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/backmarket/19f35d20-9254-4d81-a156-14e0a7cb4cad/application) |
 | Software Engineering Summer Internship 2027 (Helsinki) | Wolt | Helsinki, Finland | Internship | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
 | Data Scientist, Growth | Apify | Prague | Graduate | AI/ML | Not stated | Not stated | Not listed | 8.0 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/apify/b311d2b7-43ee-4eeb-ad3a-a469f7f3e0db/application) |
@@ -44,7 +44,7 @@ Internships, thesis, working-student, graduate and junior roles with the highest
 | Graduate Software Engineer (2027) | IMC | Aarhus, Central Denmark Region, Denmark | Graduate | Software | Not stated | Not stated | Not listed | 7.8 | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4667814101) |
 | Forward Deployed Software Engineer, Internship | Palantir | Paris, France | Internship | Software | Not stated | Not stated | Not listed | 7.8 | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a/apply) |
 
-## New York (best 15 of 30)
+## New York (best 15 of 31)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | Fit | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -57,12 +57,12 @@ Internships, thesis, working-student, graduate and junior roles with the highest
 | Frontend Engineer, AI Observability &amp; Evals Platform | LangChain | San Francisco, CA, Cambridge, MA, New Y… | Graduate | AI/ML | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/langchain/f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c/application) |
 | Software Engineer, Android | Ramp | New York, NY (HQ), Remote (Canada), San… | Graduate | Software | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040/application) |
 | Software Engineer, Internship - Sovereign AI Systems | Palantir | New York, NY | Internship | AI/ML | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply) |
+| Backend Software Engineer, Credit Cards &amp; Banking | Robinhood | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-31 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) |
 | Software Engineer, Solutions Engineering | Justworks | New York, New York | Graduate | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-04 | [Apply](https://boards.greenhouse.io/justworks/jobs/8286381?gh_jid=8286381) |
 | Research Engineer | Decagon | San Francisco, New York City | Graduate | AI/ML | Not stated | Not stated | Not listed | 8.0 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/9231a1ba-d9f5-4ddd-b398-158297ea7db9/application) |
 | Software Engineer, Production Engineering | Ramp | New York, NY (HQ), Remote (Canada), San… | Graduate | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/be496b52-cfbf-494e-b862-61fb4a188b24/application) |
 | AI Deployment Strategist | Pigment | New York | Graduate | AI/ML | Not stated | Not stated | USD 164,000-205,000/yr | 8.0 | 2026-12-04 | [Apply](https://jobs.lever.co/pigment/27d0415e-b9fe-446f-bf45-aa95c660b0a8/apply) |
 | Year at Palantir - Software Engineer, Internship | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | 7.8 | 2026-12-19 | [Apply](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329/apply) |
-| Machine Learning Engineer Intern - Summer 2027 | IMC | New York, United States | Internship | AI/ML | Not stated | Not stated | Not listed | 7.8 | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) |
 
 ## Singapore (best 3 of 3)
 

@@ -1,8 +1,8 @@
 # European Union, including Germany
 
-Updated 2026-12-30 09:20 IST. [All regions](README.md)
+Updated 2026-12-31 09:31 IST. [All regions](README.md)
 
-## Internships, thesis and working student (21)
+## Internships, thesis and working student (20)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | Fit | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -10,7 +10,6 @@ Updated 2026-12-30 09:20 IST. [All regions](README.md)
 | Software Engineering Summer Internship 2027 (Helsinki) | Wolt | Helsinki, Finland | Internship | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
 | Software Engineer Intern | Asana | Warsaw | Internship | Software | Not stated | Not stated | Not listed | 3.0 | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | Working Student (f/m/x) Robot Remote Operator | Magazino | München | Working student | Robotics | Not stated | English | Not listed | 6.1 | 2026-12-08 | [Apply](https://magazino.jobs.personio.de/job/2920522) |
-| Intern AI &amp; Management Consulting (Agentic Customer Journey) | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) |
 | R&amp;D Intern – Humanoid Robotics &amp; Physical AI | Sereact | Stuttgart Schockenriedstr. 17 | Internship | Robotics | Not stated | Not stated | Not listed | 9.3 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8/application) |
 | Intern Demo Experience &amp; Applied AI | Celonis | Madrid, Spain | Internship | AI/ML | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
 | Praktikum KI-Lösungen &amp; Automatisierung im Energiemarkt (m/w/d) | Enpal | Berlin | Internship | AI/ML | Not stated | Posting in German | Not listed | 7.5 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/enpal/fdb35915-85a7-4616-bc78-c7db06e2411f/application) |
@@ -32,6 +31,7 @@ Updated 2026-12-30 09:20 IST. [All regions](README.md)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | Fit | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
+| Junior Defensive Security Engineer | Satispay | Milan, Italy | Graduate | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-31 | [Apply](https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f/application) |
 | AI Solutions Engineer, Business Automation (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Graduate | AI/ML | Not stated | English | Not listed | 7.5 | 2026-12-24 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101) |
 | Forward Deployed AI Engineer (f/m/d) | Isar Aerospace | Parsdorf, Bavaria, Germany | Graduate | AI/ML | Not stated | English | Not listed | 8.0 | 2026-12-23 | [Apply](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101) |
 | Experienced Software Engineer - Search &amp; Reco | Back Market | Barcelona | Graduate | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/backmarket/19f35d20-9254-4d81-a156-14e0a7cb4cad/application) |
@@ -45,7 +45,6 @@ Updated 2026-12-30 09:20 IST. [All regions](README.md)
 | JAVA Software Engineer, Flights | KAYAK | Kaunas Office | Graduate | Software | Not stated | Not stated | Not listed | 6.0 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/kayak/8ee20bcc-9bce-4392-99da-ebe82ccf0a83/application) |
 | Product ML Engineer | Photoroom | Paris | Graduate | AI/ML | Sponsors | English | Not listed | 7.5 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59/application) |
 | Associate Applied (AI) Value Engineer (DACH) - Orbit Program | Celonis | Munich, Germany | Graduate | AI/ML | Not stated | German required | Not listed | 9.0 | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8199112003?gh_jid=8199112003) |
-| Associate (AI) Solution Consultant - Orbit Program | Celonis | Madrid, Spain | Graduate | AI/ML | Not stated | German required | Not listed | - | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8199108003?gh_jid=8199108003) |
 | AI Associate (m/f/x) | appliedAI | Heilbronn | Graduate | AI/ML | Not stated | German required | Not listed | - | 2026-12-04 | [Apply](https://appliedai.jobs.personio.de/job/2846435) |
 | Site Reliability Engineer | IMC | Aarhus, Central Denmark Region, Denmark | Graduate | Software | Not stated | Not stated | Not listed | 5.5 | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5006975101) |
 | Data Engineer | Flix | Warsaw | Graduate | Software | Not stated | English | Not listed | 6.2 | 2026-12-04 | [Apply](https://flix.careers/job/8870130002?gh_jid=8870130002) |

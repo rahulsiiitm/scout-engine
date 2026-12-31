@@ -1,6 +1,6 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote
 
-Updated 2026-12-30 09:20 IST. [All regions](README.md)
+Updated 2026-12-31 09:31 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (4)
 

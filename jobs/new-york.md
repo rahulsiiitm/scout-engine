@@ -1,6 +1,6 @@
 # New York
 
-Updated 2026-12-30 09:20 IST. [All regions](README.md)
+Updated 2026-12-31 09:31 IST. [All regions](README.md)
 
 ## Internships, thesis and working student (12)
 
@@ -19,10 +19,11 @@ Updated 2026-12-30 09:20 IST. [All regions](README.md)
 | Software Engineer, Internship - Production Infrastructure | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | - | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116/apply) |
 | Information Security Engineer, Internship | Palantir | New York, NY | Internship | Software | Not stated | Not stated | Not listed | - | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb/apply) |
 
-## Graduate and junior (26)
+## Graduate and junior (27)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | Fit | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
+| Backend Software Engineer, Credit Cards &amp; Banking | Robinhood | New York, NY | Graduate | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-31 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) |
 | Full Stack Software Engineer - Sovereign AI Platform | Palantir | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 7.5 | 2026-12-15 | [Apply](https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c/apply) |
 | Infrastructure Software Engineer, Enterprise GenAI | Scale AI | New York, NY | Graduate | AI/ML | Not stated | Not stated | Not listed | 7.2 | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4665557005) |
 | Research Engineer, Speech Models | Decagon | San Francisco, New York City | Graduate | AI/ML | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4/application) |

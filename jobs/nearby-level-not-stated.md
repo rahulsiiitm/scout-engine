@@ -1,22 +1,21 @@
 # UK, Switzerland, Norway, rest of Australia and worldwide remote: level not stated
 
-Updated 2026-12-30 09:20 IST. [All regions](README.md)
+Updated 2026-12-31 09:31 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (49)
+## Level not stated (48)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | Fit | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
+| Cybersecurity Engineer - Vulnerability Management | Jane Street | London, England, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 7.5 | 2026-12-31 | [Apply](https://www.janestreet.com/join-jane-street/apply/8633246002?gh_jid=8633246002) |
 | Site Reliability Engineer | DeepL | London | Not stated | Software | Not stated | Not stated | Not listed | 6.5 | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/DeepL/b4166ee6-5fab-4d97-afd2-7d2f3d29848f/application) |
 | Engineer - AI Platform | Xero | AU: Melbourne: (260 Burwood Rd) | Not stated | AI/ML | Not stated | Not stated | Not listed | 8.0 | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/xero/b1361d81-bee0-48b2-a374-d1f8a3e31aff/application) |
-| Full Stack Engineer (Technical Leadership), Product Risk &amp; Compliance | Meta | Remote, GB, London, GB | Not stated | Software | Not stated | Not stated | Not listed | - | 2026-12-16 | [Apply](https://www.metacareers.com/profile/job_details/1952294135925795/) |
 | Backend Engineer (Go), Primitives: Workflow Engine | GitLab | Remote, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 7.7 | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
 | LLM Researcher | Jane Street | London, England, United Kingdom | Not stated | AI/ML | Not stated | English | Not listed | 7.5 | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8964333002?gh_jid=8964333002) |
 | Software Engineer, Trust &amp; Safety | Robinhood | London, UK | Not stated | Software | Not stated | Not stated | Not listed | 8.0 | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383140?t=gh_src=&gh_jid=8383140) |
 | Machine Learning Compiler Engineer | Jane Street | London, England, United Kingdom | Not stated | AI/ML | Not stated | English | Not listed | 8.5 | 2026-12-04 | [Apply](https://www.janestreet.com/join-jane-street/apply/8927588002?gh_jid=8927588002) |
 | Backend Engineer, Source Code: Repository Services (Ruby) | GitLab | Remote, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8912709002) |
-| Backend Engineer, Central Integrity | Meta | London, GB | Not stated | Software | Not stated | Not stated | Not listed | - | 2026-12-04 | [Apply](https://www.metacareers.com/profile/job_details/1852411295782141/) |
 | Data Scientist | KAYAK | Zurich Office | Not stated | AI/ML | Not stated | Not stated | Not listed | 8.5 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/kayak/b50015a4-b1c0-4220-b098-f752cfec826c/application) |
 | Forward Deployed Engineer - Software Engineer - United Kingdom | ElevenLabs | London, United Kingdom | Not stated | Software | Not stated | Not stated | Not listed | 9.0 | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/2d0016e0-3cc2-4ec7-b164-bc2b83990fb6/application) |
 | Research Engineer, Cybersecurity RL (Reinforcement Learning) | Anthropic | Zürich, CH | Not stated | AI/ML | Sponsors | Not stated | Not listed | 7.5 | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5412334008) |
