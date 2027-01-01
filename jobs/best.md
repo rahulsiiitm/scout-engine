@@ -1,6 +1,6 @@
 # Best matches
 
-Updated 2026-12-31 09:31 IST. [All regions](README.md)
+Updated 2027-01-01 09:41 IST. [All regions](README.md)
 
 Internships, thesis, working-student, graduate and junior roles with the highest fit scores in each region, at most 3 per company.
 

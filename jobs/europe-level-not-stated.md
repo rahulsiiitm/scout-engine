@@ -1,10 +1,10 @@
 # European Union, including Germany: level not stated
 
-Updated 2026-12-31 09:31 IST. [All regions](README.md)
+Updated 2027-01-01 09:41 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (121)
+## Level not stated (120)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | Fit | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -16,7 +16,6 @@ These postings name no seniority or years of experience. Check each before apply
 | Simulation Backend Engineer | Helsing | Munich - Berlin - London - Paris - Tall… | Not stated | Software | Not stated | Not stated | Not listed | 8.5 | 2026-12-23 | [Apply](https://helsing.ai/jobs/5047139101?gh_jid=5047139101) |
 | Cloud Security Engineer (Azure, AKS) | Enpal | Milan | Not stated | Software | Not stated | Not stated | Not listed | 3.0 | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/enpal/abbcab4b-509a-4491-94cb-2757264804f0/application) |
 | Forward Deployed Engineer, Enterprise AI (EMEA) | Meta | Dublin, IE, London, GB | Not stated | AI/ML | Not stated | Not stated | Not listed | - | 2026-12-21 | [Apply](https://www.metacareers.com/profile/job_details/1954534635924920/) |
-| Full-Stack Engineer (Backend Leaning) - Platform Engineering | ElevenLabs | Remote, Ireland, Europe, United States,… | Not stated | Software | Not stated | Not stated | Not listed | 7.7 | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0/application) |
 | Engineer II Backend (Quick Commerce - Content) | Delivery Hero | Berlin, de | Not stated | Software | Not stated | Not stated | Not listed | 5.0 | 2026-12-19 | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000167901729-engineer-ii-backend-quick-commerce-content-?oga=true) |
 | Site Reliability Engineer, Fleet Health &amp; Delivery | Mistral AI | Paris, Stockholm, Zurich, Madrid, Amste… | Not stated | Software | Not stated | Not stated | Not listed | 6.0 | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/mistral.ai/9a1fded9-d9a0-46dc-962c-5296da5d82d7/application) |
 | Forward Deployed Software Engineer | Palantir | Warsaw, Poland | Not stated | Software | Not stated | Polish required | Not listed | 7.8 | 2026-12-18 | [Apply](https://jobs.lever.co/palantir/bf718bd3-b2ef-451e-8033-cb4d2d9c094b/apply) |

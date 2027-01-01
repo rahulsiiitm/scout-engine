@@ -445,3 +445,4 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 | 2026-12-29 01:02 | career:qualcomm.com | adapter error: Qualcomm: robots.txt disallows https://careers.qualcomm.com/careers |
 | 2026-12-30 09:19 | career:amd.com | adapter error: AMD: robots.txt unavailable; fail closed: timed out |
 | 2026-12-31 09:29 | career:amd.com | adapter error: AMD: robots.txt unavailable; fail closed: timed out |
+| 2027-01-01 09:38 | career:amd.com | adapter error: AMD: robots.txt unavailable; fail closed: timed out |
