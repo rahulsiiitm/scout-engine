@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: scout-secret-pii-scan
+        name: Scout secret and PII scan
+        entry: python scripts/precommit_scan.py
+        language: system
+        pass_filenames: false
+        always_run: true

@@ -35,6 +35,7 @@ computer can be off.
 - [Configuration](#configuration)
 - [Local development](#local-development)
 - [Project layout](#project-layout)
+- [V4 applicant tool (dry-run)](#v4-applicant-tool-dry-run)
 - [Known limits](#known-limits)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
@@ -139,6 +140,7 @@ src/scout_engine/
 ├── table.py          builds the jobs/ pages
 ├── policies.py       hard eligibility gates
 ├── runner.py         the daily scan
+├── applications/     V4 applicant tool (dry-run)
 ├── maintenance.py    archiving and log trimming
 └── source_health.py  broken-source detection
 config/               profile, boards, companies, settings
@@ -149,13 +151,22 @@ tests/                test suite
 More detail: [Architecture](docs/ARCHITECTURE.md), [Source intelligence](docs/SOURCE_INTELLIGENCE.md) and
 [Scoring](SCORING.md).
 
+## V4 applicant tool (dry-run)
+`scout-applicant` reads `data/opportunities.json` and helps prepare and track applications. It does not submit them:
+`run --live` always refuses, and its form adapters have only been run on local test pages. Keep its profile, database,
+reports and backups in a private `APPLICANT_DATA_DIR` outside this repository. Start with `doctor`, then `ingest`,
+`queue` and `report`.
+
+See [V4 operations](docs/V4_OPERATIONS.md), [platform policy](docs/PLATFORM_POLICY.md) and
+[V4 status](docs/V4_STATUS.md).
+
 ## Known limits
 - **Tags can be wrong.** They come from text patterns. Always confirm on the employer's page.
 - **"Not stated" is common**, for level, visa and language. It is not a promise either way.
 - **Coverage is uneven.** Singapore and Sydney have few sources.
 - **Some employers disallow crawling** in `robots.txt`. Scout respects that and records the failure.
 - **The data file grows.** Archiving slows it, but a very large source list will need real storage.
-- **Scout does not apply to jobs.** [Applying with Instinct](docs/INSTINCT.md) describes handing the list to a
+- **Scout does not apply to jobs.** The [V4 applicant tool](#v4-applicant-tool-dry-run) only prepares and tracks. [Applying with Instinct](docs/INSTINCT.md) describes handing the list to a
   third-party assistant with your approval. That hand-off is untested.
 
 ## Roadmap

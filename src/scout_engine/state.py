@@ -65,6 +65,27 @@ def _merge_recovery(base_items: list[dict[str, Any]], recovery_items: list[dict[
     return list(by_id.values())
 
 
+def _merge_application_reconciliation(base_items: list[dict[str, Any]], reconciliation: dict[str, Any]) -> list[dict[str, Any]]:
+    """Apply only minimal records with explicit L1/L2 confirmation, idempotently."""
+    by_id = {_record_id(item): dict(item) for item in base_items if _record_id(item)}
+    for record in reconciliation.get("applications", []) if isinstance(reconciliation, dict) else []:
+        if not isinstance(record, dict) or record.get("status") != "applied" or record.get("confirmation_level") not in {"L1", "L2"}:
+            continue
+        item = by_id.get(str(record.get("opportunity_id") or ""))
+        if item is None:
+            continue
+        stage = str(item.get("stage") or "")
+        if stage in {"qualified", "reviewing"}:
+            item["stage"] = "applied"
+            item["decision"] = "surfaced"
+        metadata = dict(item.get("metadata") or {})
+        metadata["application_confirmation_level"] = record["confirmation_level"]
+        metadata["application_confirmed_utc"] = record.get("timestamp")
+        item["metadata"] = metadata
+        by_id[str(record["opportunity_id"])] = item
+    return list(by_id.values())
+
+
 class OpportunityStore:
     def __init__(self, path: str | Path = "data/opportunities.json") -> None:
         self.path = Path(path)
@@ -82,6 +103,11 @@ class OpportunityStore:
             recovery = json.loads(recovery_path.read_text(encoding="utf-8"))
             items = _merge_recovery(items, list(recovery.get("opportunities", [])))
             applied.add(_RECOVERY_MIGRATION)
+
+        reconciliation_path = self.path.parent / "applications-reconciliation.json"
+        if reconciliation_path.exists():
+            reconciliation = json.loads(reconciliation_path.read_text(encoding="utf-8"))
+            items = _merge_application_reconciliation(items, reconciliation)
 
         self._applied_recovery_migrations = applied
         return [Opportunity.from_dict(item) for item in items]

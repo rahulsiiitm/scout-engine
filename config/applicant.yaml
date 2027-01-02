@@ -1,0 +1,8 @@
+version: 1
+mode: DRY_RUN
+max_live_submissions_per_day: 10
+max_active_per_company: 1
+per_host_per_minute: 2
+per_ats_per_minute: 2
+adapter_failure_threshold: 3
+authorization_default_days: 14

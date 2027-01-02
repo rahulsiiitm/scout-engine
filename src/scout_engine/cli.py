@@ -14,6 +14,7 @@ from .source_health import load_health
 from .source_stats import calculate_source_stats
 from .state import SIZE_WARNING_BYTES, OpportunityStore
 from .table import write_pages
+from .applications.doctor import inspect_v3_ledger
 
 
 def cmd_validate(_: argparse.Namespace) -> int:
@@ -26,6 +27,12 @@ def cmd_validate(_: argparse.Namespace) -> int:
             raise SystemExit(f"{item.id}: applied opportunity cannot be suppressed")
     print(f"validated {len(items)} canonical opportunities")
     return 0
+
+
+def cmd_applicant_doctor(args: argparse.Namespace) -> int:
+    report = inspect_v3_ledger(args.path, max_age_hours=args.max_age_hours)
+    print(json.dumps(report, sort_keys=True))
+    return 0 if report["ok"] else 1
 
 
 def cmd_weekly(_: argparse.Namespace) -> int:
@@ -139,6 +146,12 @@ def cmd_daily(_: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="scout-engine")
     sub = parser.add_subparsers(dest="command", required=True)
+    applicant = sub.add_parser("applicant", help="V4 application subsystem checks")
+    applicant_sub = applicant.add_subparsers(dest="applicant_command", required=True)
+    doctor = applicant_sub.add_parser("doctor", help="validate V3 ledger freshness and open status")
+    doctor.add_argument("--path", default="data/opportunities.json")
+    doctor.add_argument("--max-age-hours", type=float, default=None)
+    doctor.set_defaults(handler=cmd_applicant_doctor)
     commands = {
         "validate": cmd_validate,
         "weekly": cmd_weekly,

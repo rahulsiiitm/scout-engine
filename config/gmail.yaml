@@ -1,0 +1,9 @@
+version: 1
+application_label: ScoutApplications
+search_query: label:ScoutApplications newer_than:365d
+max_results_per_sync: 100
+max_snippet_chars: 240
+ats_domains:
+  - greenhouse.io
+  - lever.co
+  - ashbyhq.com
