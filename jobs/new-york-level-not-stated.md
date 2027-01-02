@@ -1,10 +1,10 @@
 # New York: level not stated
 
-Updated 2027-01-01 09:41 IST. [All regions](README.md)
+Updated 2027-01-02 09:18 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
-## Level not stated (92)
+## Level not stated (91)
 
 | Role | Company | City | Type | Area | Visa | Language | Pay | Fit | First seen | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -77,9 +77,8 @@ These postings name no seniority or years of experience. Check each before apply
 | Backend Software Engineer - Application Development | Palantir | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 7.7 | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb/apply) |
 | Forward Deployed Infrastructure Engineer - US Government | Palantir | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 7.5 | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/b57f08e9-546c-4b9b-8d21-db0ebbc11363/apply) |
 | Software Engineer - Apollo Platform | Palantir | New York, NY | Not stated | Software | Not stated | Not stated | Not listed | 6.7 | 2026-12-04 | [Apply](https://jobs.lever.co/palantir/8f308f3e-43d2-49c9-accd-cc7af0f1565c/apply) |
-| AI Engineer, Specialist - VR | Meta | Redmond, Washington, US, Burlingame, Ca… | Not stated | AI/ML | Not stated | Not stated | Not listed | - | 2026-12-03 | [Apply](https://www.metacareers.com/profile/job_details/3272667389591898/) |
 | Applied AI Engineer, Mid-Market Enterprise | OpenAI | San Francisco, New York City, US - Remo… | Not stated | AI/ML | Not stated | Not stated | Not listed | 9.0 | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4/application) |
-| Software Engineer, Infrastructure | Meta | Sunnyvale, California, US, Remote, US,… | Not stated | Software | Not stated | Not stated | Not listed | - | 2026-11-19 | [Apply](https://www.metacareers.com/profile/job_details/2486789151677735/) |
+| Software Engineer, Infrastructure | Meta | Sunnyvale, California, US, Bellevue, Wa… | Not stated | Software | Not stated | Not stated | Not listed | 5.5 | 2026-11-19 | [Apply](https://www.metacareers.com/profile/job_details/2486789151677735/) |
 | Research Engineer, Cybersecurity RL | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 5.0 | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5459191008) |
 | Security Engineer / Research Engineer, RL Security | Anthropic | New York City, NY | Not stated | AI/ML | Sponsors | Not stated | Not listed | 7.7 | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5458420008) |
 | Software Engineer, Full Stack — Dots | OpenAI | New York City | Not stated | Software | Not stated | Not stated | Not listed | 8.5 | 2026-11-18 | [Apply](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445/application) |

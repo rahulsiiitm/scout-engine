@@ -446,3 +446,5 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 | 2026-12-30 09:19 | career:amd.com | adapter error: AMD: robots.txt unavailable; fail closed: timed out |
 | 2026-12-31 09:29 | career:amd.com | adapter error: AMD: robots.txt unavailable; fail closed: timed out |
 | 2027-01-01 09:38 | career:amd.com | adapter error: AMD: robots.txt unavailable; fail closed: timed out |
+| 2027-01-02 09:17 | career:amd.com | adapter error: AMD: robots.txt unavailable; fail closed: timed out |
+| 2027-01-02 09:17 | policy_revalidation | re-applied current hard gates to 1817 active career records; newly suppressed 10 |

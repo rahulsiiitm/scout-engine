@@ -1,6 +1,6 @@
 # Germany: level not stated
 
-Updated 2027-01-01 09:41 IST. [All regions](README.md)
+Updated 2027-01-02 09:18 IST. [All regions](README.md)
 
 These postings name no seniority or years of experience. Check each before applying.
 
